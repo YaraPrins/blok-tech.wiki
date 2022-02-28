@@ -7,7 +7,7 @@
 
 ## Configuration
 * [Version Control]()
-* [Text Editor]()
+* [Text Editor](https://github.com/YaraPrins/blok-tech/wiki/editor)
 * [Command Line](https://github.com/YaraPrins/blok-tech/wiki/cli)
 * [Coding standards]()
 * [Linters]()
