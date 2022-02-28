@@ -3,7 +3,7 @@
 * [Job Stories](https://github.com/YaraPrins/blok-tech/wiki/story)
 * [Requirements](https://github.com/YaraPrins/blok-tech/wiki/requirements)
 * [Interface]()
-* [Design & Styling]()
+* [Design & Styling](https://github.com/YaraPrins/blok-tech/wiki/design)
 
 ## Configuration
 * [Version Control]()
