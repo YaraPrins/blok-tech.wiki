@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept]()
+* [Ideas & Concept](https://github.com/YaraPrins/blok-tech/wiki/concept)
 * [Job Stories]()
 * [Requirements]()
 * [Interface]()
