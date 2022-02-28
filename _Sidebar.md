@@ -22,6 +22,6 @@
 * [Component]()
 
 ## Meta 
-* [Feedback]()
+* [Feedback](https://github.com/YaraPrins/blok-tech/wiki/feedback)
 * [Progress]()
 * [Resources]()
