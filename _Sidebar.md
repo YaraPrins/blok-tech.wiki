@@ -23,5 +23,5 @@
 
 ## Meta 
 * [Feedback](https://github.com/YaraPrins/blok-tech/wiki/feedback)
-* [Progress]()
+* [Progress](https://github.com/YaraPrins/blok-tech/wiki/progress)
 * [Resources]()
