@@ -2,7 +2,7 @@
 * [Ideas & Concept](https://github.com/YaraPrins/blok-tech/wiki/concept)
 * [Job Stories](https://github.com/YaraPrins/blok-tech/wiki/story)
 * [Requirements](https://github.com/YaraPrins/blok-tech/wiki/requirements)
-* [Interface]()
+* [Interface](https://github.com/YaraPrins/blok-tech/wiki/interface)
 * [Design & Styling](https://github.com/YaraPrins/blok-tech/wiki/design)
 
 ## Configuration
