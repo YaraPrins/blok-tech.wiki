@@ -14,7 +14,7 @@
 * [Deployment]()
 
 ## Server-side
-* [Templating engine]()
+* [Templating engine](https://github.com/YaraPrins/blok-tech/wiki/templating)
 * [Database structure](https://github.com/YaraPrins/blok-tech/wiki/database)
 
 ## Client-side
