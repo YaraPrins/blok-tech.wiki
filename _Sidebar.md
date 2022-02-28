@@ -18,7 +18,7 @@
 * [Database structure](https://github.com/YaraPrins/blok-tech/wiki/database)
 
 ## Client-side
-* [JavaScript concepts]()
+* [JavaScript concepts](https://github.com/YaraPrins/blok-tech/wiki/javascript)
 * [Component](https://github.com/YaraPrins/blok-tech/wiki/component)
 
 ## Meta 
