@@ -6,7 +6,7 @@
 * [Design & Styling](https://github.com/YaraPrins/blok-tech/wiki/design)
 
 ## Configuration
-* [Version Control]()
+* [Version Control](https://github.com/YaraPrins/blok-tech/wiki/git)
 * [Text Editor](https://github.com/YaraPrins/blok-tech/wiki/editor)
 * [Command Line](https://github.com/YaraPrins/blok-tech/wiki/cli)
 * [Coding standards](https://github.com/YaraPrins/blok-tech/wiki/standards)
