@@ -19,7 +19,7 @@
 
 ## Client-side
 * [JavaScript concepts]()
-* [Component]()
+* [Component](https://github.com/YaraPrins/blok-tech/wiki/component)
 
 ## Meta 
 * [Feedback](https://github.com/YaraPrins/blok-tech/wiki/feedback)
