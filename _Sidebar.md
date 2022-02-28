@@ -15,7 +15,7 @@
 
 ## Server-side
 * [Templating engine]()
-* [Database structure]()
+* [Database structure](https://github.com/YaraPrins/blok-tech/wiki/database)
 
 ## Client-side
 * [JavaScript concepts]()
