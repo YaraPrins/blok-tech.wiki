@@ -11,7 +11,7 @@
 * [Command Line](https://github.com/YaraPrins/blok-tech/wiki/cli)
 * [Coding standards]()
 * [Linters]()
-* [Deployment]()
+* [Deployment](https://github.com/YaraPrins/blok-tech/wiki/deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/YaraPrins/blok-tech/wiki/templating)
