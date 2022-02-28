@@ -10,7 +10,7 @@
 * [Text Editor](https://github.com/YaraPrins/blok-tech/wiki/editor)
 * [Command Line](https://github.com/YaraPrins/blok-tech/wiki/cli)
 * [Coding standards]()
-* [Linters]()
+* [Linters](https://github.com/YaraPrins/blok-tech/wiki/linters)
 * [Deployment](https://github.com/YaraPrins/blok-tech/wiki/deployment)
 
 ## Server-side
