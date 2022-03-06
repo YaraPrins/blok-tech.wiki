@@ -30,6 +30,9 @@ Uiteindelijk heb ik gekozen voor Handlebars.js (hbs.js), vanwege dat ik de synta
 
 ## Week 3
 
+Ik merkte dat ik toch nog niet helemaal op het juiste niveau was qua kennis van de leerstof, dus ben ik in eerste instantie terug gaan kijken en lezen over alle stof die we al hebben gehad. Ik ben als het waren even opnieuw begonnen, en stap voor stap alles door gaan nemen. Dit hielp me wel erg, want ik was toch wel erg in verwarring van sommige dingen (zoals wat middleware was, hoe je moest routen met express, wat de templating engines precies doen, etc).
+Ik ben nu (hopelijk) wel op het niveau van begin week drie, maar ik loop dus op dit moment ietsjes achter.
+
 ## Week 4
 
 ## Week 5
