@@ -4,4 +4,6 @@ Ik heb mijn Requirement List in eerste instantie gemaakt in Adobe XD, aangezien 
 
 Dus, hierbij de afbeelding voor mijn Requirement List.
 
+## Afbeelding
+
 ![Afbeelding Requirement List](https://github.com/YaraPrins/blok-tech/blob/4b3bc2c07714067fb43423c0f4bf11897b664599/Assets/img/Custom%20Size%20%E2%80%93%2012.png)
