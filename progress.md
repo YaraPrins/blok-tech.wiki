@@ -32,7 +32,8 @@ Uiteindelijk heb ik gekozen voor Handlebars.js (hbs.js), vanwege dat ik de synta
 
 Ik merkte dat ik toch nog niet helemaal op het juiste niveau was qua kennis van de leerstof, dus ben ik in eerste instantie terug gaan kijken en lezen over alle stof die we al hebben gehad. Ik ben als het waren even opnieuw begonnen, en stap voor stap alles door gaan nemen. Dit hielp me wel erg, want ik was toch wel erg in verwarring van sommige dingen (zoals wat middleware was, hoe je moest routen met express, wat de templating engines precies doen, etc). Ik heb de YouTube videos van [Blok Tech](https://www.youtube.com/channel/UCnatfVfgim0QIuwjx8-PnEQ/featured) bekeken, waaronder de uitleg videos van Danny, en de opnames van Sonja van vorig jaar. Deze hielpen mij erg veel met het begrijpen van de stof.
 
-Ik ben nu (hopelijk) wel op het niveau van begin week drie, maar ik loop dus op dit moment ietsjes achter.
+Ik liep alleen vast bij het gebruiken van de Templating Engine van Handlebars. <br>
+Ik had de [uitleg video](https://youtu.be/ffKynpftYJY) gevolgd van Sonja over Templating Engines, maar toen ik haar volgde lukte het me niet om hbs te 'verbinden' als het waren met mijn server. Ik kreeg steeds alleen maar de statische html te zien, en niet de hbs code. Ik heb vervolgens erg lang gezocht naar een oplossing, een stuk code wat ik waarschijnlijk miste of iets dergelijks, maar alles wat ik kon vinden over het gebruik van handlebars was of verouderd (2019 ish, toen nog handlebars-express ), en de uitleg op de website van handlebars zelf kon ik helaas ook niet echt volgen. Ik vond dus veel informatie, maar die allemaal verschillend waren en niet hoe Sonja het deed in ieder geval in haar uitleg video. Daarom ga ik bij de volgende BE les hier nog even wat vragen over stellen.
 
 ## Week 4
 
