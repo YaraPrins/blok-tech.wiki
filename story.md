@@ -1,1 +1,12 @@
 # Job Stories
+
+Ik heb mijn Job Stories in eerste instantie gemaakt in Adobe XD, aangezien ik ook een stukje vormgeving erbij wilde hebben. Ook was ik nadat ik het al gemaakt had, op de hoogte dat het de bedoeling was dat alles in één repository moest staan, zonder sub-mapjes of iets dergelijks. 
+Om deze reden heb ik besloten om alles wat ik gemaakt heb in Adobe XD (Req list, job stories, concept, features, brainstorm) als afbeelding in te voegen bij de wiki.
+
+Dus, hierbij de afbeeldingen voor mijn Job Stories en degene die ik heb gekozen in het rood.
+
+## Afbeeldingen
+
+![Lijst job stories deel 1](Assets/img/Custom Size – 6.png)
+![Lijst job stories deel 2](Assets/img/Custom Size – 7.png)
+![Lijst job stories deel 3](Assets/img/Custom Size – 11.png)
