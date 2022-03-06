@@ -7,6 +7,6 @@ Dus, hierbij de afbeeldingen voor mijn Job Stories en degene die ik heb gekozen 
 
 ## Afbeeldingen
 
-![Lijst job stories deel 1](Assets/img/Custom Size – 6.png)
-![Lijst job stories deel 2](Assets/img/Custom Size – 7.png)
-![Lijst job stories deel 3](Assets/img/Custom Size – 11.png)
+![Lijst job stories deel 1](https://github.com/YaraPrins/blok-tech/blob/4b3bc2c07714067fb43423c0f4bf11897b664599/Assets/img/Custom%20Size%20%E2%80%93%206.png)
+![Lijst job stories deel 2](https://github.com/YaraPrins/blok-tech/blob/4b3bc2c07714067fb43423c0f4bf11897b664599/Assets/img/Custom%20Size%20%E2%80%93%207.png)
+![Lijst job stories deel 3](https://github.com/YaraPrins/blok-tech/blob/4b3bc2c07714067fb43423c0f4bf11897b664599/Assets/img/Custom%20Size%20%E2%80%93%2011.png)
