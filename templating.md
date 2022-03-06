@@ -7,3 +7,5 @@
 > — **[javascriptissexy.com](https://javascriptissexy.com/handlebars-js-tutorial-learn-everything-about-handlebars-js-javascript-templating/)**
 
 Handlebars is dus een compiler gemaakt met JavaScript en pakt ieder HTML en Handlebars expression, en zet het om in een JS functie. Deze afgeleide JS functie neemt dan één parameter, een object, en geeft het vervolgens weer terug in een HTML string met ingevoerde data, de object eigenschappen en hun waardes. Dit zodat je dan uiteindelijk overblijft met een HTML string die je vervolgens weer ergens anders (op een relevante plek) kan invoeren.
+
+Ook maakt handlebars gebruik van Partials, waardoor je stukken code op kan splitsen en kan ophalen door een paar regels code te schrijven, in plaats van alles op één plek te schrijven. Dit is dus overzichtelijker en scheelt tijd.
