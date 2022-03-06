@@ -16,6 +16,18 @@ Oh, en mijzelf natuurlijk, veel proberen (trial and error style).
 
 ## Week 2
 
+Bij lezen en leren over Express, Routing en Templating, had ik wat moeite in het begin met het Routing gedeelte.
+Ik kon goed bijhouden wat er gedaan werd, en ik heb zelf ook een aantal verschillende routes aangemaakt, maar bij het maken van een 404 pagina of een 500 server error pagina, wist ik niet zo goed hoe ik deze tevoorschijn kon halen op de server zelf (om ze te testen). Ik weet dus niet of het gelukt is, en moet denk ik nog wel een paar keer goed me inlezen over hoe dat precies moet.
+Ik kreeg namelijk de hele tijd een cannot GET error in plaats van mijn 404 pagina.
+
+Wel is het mij gelukt om te werken met Static Files en deze te koppelen.
+Voor het gedeelte van de parameters Req en Res, kan ik het volgen, maar ik zou het nog niet goed uit kunnen leggen ben ik bang, dus ik wil me daar nog even extra op inlezen.
+
+Verder heb ik nog een beetje gezocht voor templating engines, maar ik merkte in eerste instantie dat ik het helemaal niet prettig vond om deze te gebruiken (bijvoorbeeld bij PUG, dat je je html op een andere manier schrijft, zonder tags).
+Ik vroeg me daarom af of het gebruiken van een templating engine verplicht was, en in de les heb ik hier een antwoord op gekregen dat dat wel in de les stof zat, en dus inderdaad verplicht was. Maar, dat het echt wel heel erg prettig is om mee te werken. Hierna waren er wat voorbeelden laten zien wat je bijvoorbeeld allemaal kon met zo'n templating engine, en hierna was ik iets meer te spreken over het gebruik hiervan.
+
+Uiteindelijk heb ik gekozen voor Handlebars.js (hbs.js), vanwege dat ik de syntax duidelijk en fijn vindt om mee te werken. Ook is HBS een pre-compiler en een logic-less templating engine, wat het sneller maakt om mee te werken en de loaden.
+
 ## Week 3
 
 ## Week 4
