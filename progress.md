@@ -49,8 +49,6 @@ Toen ben ik vervolgens veel onderzoek gaan doen naar express-handlebars en heb u
 
 Deze verandering heeft mij geholpen, en toen werkte het test mapje helemaal (inclusief partials). Hierna heb ik de dingen die ik bij de youtube tutorial heb gedaan, over gedaan in mijn Blok-Tech repo. Het werkte in eerste instantie niet, maar dat bleek een typo te zijn. Hierna deed hij het (na 3 volle dagen er aan werken) gelukkig wel!!
 
-***
-
 Na eindelijk een werkende Template Engine te hebben, ben ik gelijk aan de slag gegaan met het maken van de pagina's voor mijn Matching Applicatie.
 Ik heb de pagina layout gemaakt en in de weer gegaan met de header (incl navigatie, hamburger menu en interactief met JS). Ik ben best trots op mezelf, heb binnen een half uur een werkende hamburger menu gemaakt in express-handlebars en JS!
 Nu nog de rest van de pagina haha!
