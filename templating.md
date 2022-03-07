@@ -9,3 +9,8 @@
 Handlebars is dus een compiler gemaakt met JavaScript en pakt ieder HTML en Handlebars expression, en zet het om in een JS functie. Deze afgeleide JS functie neemt dan één parameter, een object, en geeft het vervolgens weer terug in een HTML string met ingevoerde data, de object eigenschappen en hun waardes. Dit zodat je dan uiteindelijk overblijft met een HTML string die je vervolgens weer ergens anders (op een relevante plek) kan invoeren.
 
 Ook maakt handlebars gebruik van Partials, waardoor je stukken code op kan splitsen en kan ophalen door een paar regels code te schrijven, in plaats van alles op één plek te schrijven. Dit is dus overzichtelijker en scheelt tijd.
+
+===
+
+Ik ben er uiteindelijk achter gekomen dat ik de verkeerde handlebars gebruikte. Hij werkte een tijd lang niet namelijk, maar naar veel onderzoek (en een andere handlebars te gebruiken, namelijk express-handlebars), is het uiteindelijk wel gelukt om dit te laten werken. <br>
+Ik merk dat ik (nu het eindelijk werkt) het heel erg prettig werkt, de syntax is fijn, en het is vrij logisch hoe alles werkt (als je het eenmaal weet).
