@@ -37,6 +37,18 @@ Ik had de [uitleg video](https://youtu.be/ffKynpftYJY) gevolgd van Sonja over Te
 
 ## Week 4
 
+Ik heb uiteindelijk de zondag voor week 4 (6 maart), en in mijn les van maandag (project tech, 7 maart) en in mijn tussenuur gewerkt aan mijn templating engine handlebars. 
+
+Ik ben uiteindelijk ben ik er achter gekomen dat er niet 1, niet 2 maar 3 versies van handlebars zijn. Ik gebruikte hiervoor handlebars maar werd hier in eerste instantie stapel gek van. Met hulp van Melvin (die aangaf dat handlebars niet met express werkt, maar hbs wel (ik dacht dat dat hetzelfde was)) en heel. erg. veel. onderzoek (artikelen, youtube videos), heb ik er uiteindelijk ervoor gekozen om niet te werken met handlebars, maar met express-handlebars.
+
+Toen ben ik vervolgens veel onderzoek gaan doen naar express-handlebars en heb uiteindelijk een nieuwe (test) map aangemaakt, een [deze](https://youtu.be/HxJzZ7fmUDQ) video gevolgd van de YouTuber Wael Yasmina. Deze heb ik 1 op 1 gevolgd, precies gedaan wat hij deed, maar ik kreeg het nog niet voor elkaar omdat ik de error `TypeError: handlebars is not a function` kreeg. Deze error heb ik uiteindelijk verholpen door een van de comments op die video te volgen, die zei:
+
+> I also got that same error.  I found if I changed "const handlebars = require('express-handlebars');" to "const { engine } =  require('express-handlebars');" and changed the engine at set.engine from handlebars to engine, then the code worked.  Hope that helps :)
+>
+> — Daniel H, responding to Snus Fika
+
+Deze verandering heeft mij geholpen, en toen werkte het test mapje helemaal (inclusief partials). Hierna heb ik de dingen die ik bij de youtube tutorial heb gedaan, over gedaan in mijn Blok-Tech repo. Het werkte in eerste instantie niet, maar dat bleek een typo te zijn. Hierna deed hij het (na 3 volle dagen er aan werken) gelukkig wel!!
+
 ## Week 5
 
 ## Week 6
