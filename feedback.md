@@ -13,6 +13,15 @@ Samanthavz
 
 ### Week 2
 
+**Feedback door**
+Samanthavz
+
+> Hi Yara!
+> Vervelend dat je wat achter loopt. Je kan jezelf goed verdiepen jouw gekozen templating engine, dit gaat je veel tijd besparen als je hier al veel mee aan de slag gaat. Voor je wiki gaat het er om dat je het goed blijft aanvullen, je hebt in ieder geval een mooi begin gemaakt.
+> Je readme is goed opgevuld! Je zou nog kunnen toevoegen hoe iemand jouw app zelf kan installen en bekijken, kijk bijvoorbeeld naar grotere repo's van anderen op github voor inspiratie :)
+> Leg vooral nu de focus op het bouwen van je app, zodat je daar zo veel mogelijk feedback op kan krijgen. De rest kan je later nog toevoegen. Natuurlijk gaan prive omstandigheden voor dus push jezelf niet te veel ;)
+> Succes! 😊
+
 ### Week 3
 
 ## Back-End Development
