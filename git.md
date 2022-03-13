@@ -22,7 +22,7 @@ Maar, deze setup heeft ook serieuze nadelen. De meest duidelijke is dat wanneer 
 Dit is waar Distributed Version Control Systems (DVCSs) in het spel komen. In een DVCS (zoals Git), kunnen klanten niet zomaar de laatste snapshot van de bestanden ophalen, maar weerspiegelen ze de volledige repository, inclusief de volledige geschiedenis ervan. Dus, als er een server down gaat en de samenwerking ging volledig via die server, kan elk van de klant zijn repositories naar de server worden gekopieerd om deze te herstellen. Elke kloon is dus eigenlijk een volledige back-up van alle gegevens.  
 Bovendien gaan veel van deze systemen redelijk goed om met het hebben van verschillende externe repositories waarmee ze kunnen werken, zodat je met verschillende groepen mensen tegelijkertijd op verschillende manieren binnen hetzelfde project kunt samenwerken. Hiermee kan je verschillende soorten workflows instellen die niet mogelijk zijn in CVCSs, zoals hiërarchische modellen
 
-
+>
 > Bron
 > Git-Scm
 > Git - About Version Control. (z.d.). Git-Scm. Geraadpleegd op 13 maart 2022, van https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
