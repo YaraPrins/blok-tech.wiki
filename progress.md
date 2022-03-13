@@ -53,6 +53,8 @@ Na eindelijk een werkende Template Engine te hebben, ben ik gelijk aan de slag g
 Ik heb de pagina layout gemaakt en in de weer gegaan met de header (incl navigatie, hamburger menu en interactief met JS). Ik ben best trots op mezelf, heb binnen een half uur een werkende hamburger menu gemaakt in express-handlebars en JS!
 Nu nog de rest van de pagina haha!
 
+Ik heb deze week een klein feedback gesprekje gehad met Samantha van Zandwijk, en ik had al bij haar aangegeven dat ik aardig achter liep met alles. Ze gaf me toen te tip om voor m'n wiki er nog even voor te zitten, deze bij te vullen, en eventueel me te focussen op 1 of 2 vakken en de rest bij de herkansing te pakken. Ze gaf me voor de rest nog de tip om mijn README aan te vullen met nog een "how to install" stukje, om aan te geven hoe mensen mijn code en mijn programma kunnen zien, en eventueel een afbeelding van hoe mijn database er achter de schermen uitziet. Mocht ik er tijd voor hebben zei ze dat het misschien ook leuk is om een kleine banner te maken voor mijn readme, maar alleen als ik er nog aan toe kom. Verder heb ik deze week gewerkt aan het bijvullen aan mijn wiki.
+
 ## Week 5
 
 ## Week 6
