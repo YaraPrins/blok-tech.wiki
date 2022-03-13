@@ -19,5 +19,6 @@
 > Bron
 > Scripto, D. (2019, 18 februari). Table of Basic PowerShell Commands. Scripting Blog. Geraadpleegd op 13 maart 2022, van https://devblogs.microsoft.com/scripting/table-of-basic-powershell-commands/
 
+## Verschil Mac en Windows CLI
 
 ![image](https://user-images.githubusercontent.com/27287809/158083065-ff654ac2-da38-4d79-ae70-66f21d797dc5.png)
