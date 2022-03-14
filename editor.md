@@ -24,6 +24,6 @@ Vervolgens ben ik opzoek gegaan naar een font wat ik fijn vond om mee te werken.
 
 Hieronder de verschillen te zien met het standaard font (Consolas) en het nieuwe font (Fira Code)
 
-<img src="https://user-images.githubusercontent.com/27287809/158173753-d68d4f66-4623-40be-bc8e-a9f747d3dab4.png" width="400" align="right" alt="Standaard font Consolas"/>
+<img src="https://user-images.githubusercontent.com/27287809/158173753-d68d4f66-4623-40be-bc8e-a9f747d3dab4.png" width="400" alt="Standaard font Consolas"/>
 
-<img src="https://user-images.githubusercontent.com/27287809/158174262-2a57913a-9edf-4bef-9a08-ce9d1a16efc2.png" width="400" align="left" alt="Nieuw font Fira Code"/>
+<img src="https://user-images.githubusercontent.com/27287809/158174262-2a57913a-9edf-4bef-9a08-ce9d1a16efc2.png" width="400" alt="Nieuw font Fira Code"/>
