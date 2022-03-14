@@ -9,6 +9,6 @@ Oorspronkelijk werkte ik met het default Dark thema van VS Code, maar na de opdr
 
 Hieronder de twee thema's naast elkaar te zien:
 
-<img src="https://user-images.githubusercontent.com/27287809/158170377-35763ad7-9b46-456b-b460-62980e91f5e7.png" width="600" align="left" alt="Thema Default Dark"/>
+<img src="https://user-images.githubusercontent.com/27287809/158170377-35763ad7-9b46-456b-b460-62980e91f5e7.png" width="500" align="left" alt="Thema Default Dark"/>
 
-<img src="https://user-images.githubusercontent.com/27287809/158170662-18aa7bef-f2f1-4ace-8fcf-603a574ad415.png" width="600" align="right" alt="Thema Dracula At Night"/>
+<img src="https://user-images.githubusercontent.com/27287809/158170662-18aa7bef-f2f1-4ace-8fcf-603a574ad415.png" width="500" align="right" alt="Thema Dracula At Night"/>
