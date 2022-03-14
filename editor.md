@@ -26,4 +26,4 @@ Hieronder de verschillen te zien met het standaard font (Consolas) en het nieuwe
 
 <img src="https://user-images.githubusercontent.com/27287809/158176130-208a975e-dcc6-4ad6-ad97-ab20a9cc0a51.png" width="400" alt="Standaard font Consolas"/>
 
-<img src="https://user-images.githubusercontent.com/27287809/158174262-2a57913a-9edf-4bef-9a08-ce9d1a16efc2.png" width="400" alt="Nieuw font Fira Code"/>
+<img src="https://user-images.githubusercontent.com/27287809/158176265-6b6bc8a7-1372-4b0b-acd5-a4c3d882e47b.png" width="400" alt="Nieuw font Fira Code"/>
