@@ -9,12 +9,25 @@ Oorspronkelijk werkte ik met het default Dark thema van VS Code, maar na de opdr
 
 Hieronder de twee thema's onder elkaar te zien:
 
-<img src="https://user-images.githubusercontent.com/27287809/158170377-35763ad7-9b46-456b-b460-62980e91f5e7.png" alt="Thema Default Dark"/>
+![Thema Default Dark]("https://user-images.githubusercontent.com/27287809/158170377-35763ad7-9b46-456b-b460-62980e91f5e7.png)
 
 > Thema Default Dark
 
 ***
-
-<img src="https://user-images.githubusercontent.com/27287809/158170662-18aa7bef-f2f1-4ace-8fcf-603a574ad415.png" alt="Thema Dracula At Night"/>
+![Thema Dracula At Night](https://user-images.githubusercontent.com/27287809/158170662-18aa7bef-f2f1-4ace-8fcf-603a574ad415.png)
 
 > Thema Dracula At Night
+
+***
+
+Vervolgens ben ik opzoek gegaan naar een font wat ik fijn vond om mee te werken. Ik heb onderzoek gedaan naar hoe je precies een font veranderd in VS Code en heb uiteindelijk de font-family 'Fire Code' geïnstalleerd.
+
+Hieronder de verschillen te zien met het standaard font (Consolas) en het nieuwe font (Fira Code)
+
+![image](https://user-images.githubusercontent.com/27287809/158174262-2a57913a-9edf-4bef-9a08-ce9d1a16efc2.png)
+
+> Font standaard Consolas
+
+![image](https://user-images.githubusercontent.com/27287809/158173753-d68d4f66-4623-40be-bc8e-a9f747d3dab4.png)
+
+> Font nieuw Fira Code
