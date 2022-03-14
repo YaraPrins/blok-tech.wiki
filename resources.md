@@ -9,6 +9,8 @@ Oh, en mijzelf natuurlijk, veel proberen (trial and error style).
 
 ## Week 2
 
+## Week 3
+
 ## Week 4
 
 1. https://techstacker.com/change-vscode-code-font/
