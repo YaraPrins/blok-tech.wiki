@@ -8,3 +8,8 @@ Oh, en mijzelf natuurlijk, veel proberen (trial and error style).
 1. Git - About Version Control. (z.d.). Git-Scm. Geraadpleegd op 13 maart 2022, van https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 
 ## Week 2
+
+## Week 4
+
+1. https://techstacker.com/change-vscode-code-font/
+2. https://github.com/tonsky/FiraCode
