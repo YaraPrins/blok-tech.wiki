@@ -40,5 +40,9 @@ of
 
 Ik zal mijn code schrijven op een logische volgorde, onderverdeeld in gedeeltes, werkend van boven naar onder. Bijvoorbeeld als ik een pagina aan het stylen ben in CSS, zal ik eerst de algemene styling maken, vervolgens de header, de main en onderaan de footer. In die gedeeltes werk ik ook zo goed mogelijk op een (voor mij) logische volgorde, maar zal ook werken met comments om het overzichtelijk te houden voor andere personen die mijn code bekijken.
 
+Bij mijn CSS code zal ik zo veel mogelijk gebruik maken van een logische volgorde van selectoren. Ik zal bijvoorbeeld als ik de link van de tweede div in de derde sectie van mijn main wil stylen, zal ik werken met `main section:nth-of-type(3) div:nth-of-type(2) a` , of zal ik werken met classes met duidelijke benamingen. ID's vermijdt ik zo veel mogelijk, tenzij ik niet anders kan.
+
+Ik zal bij benamingen werken met camelCase.
+
 Ik zal zo vaak mogelijk opslaan en goede back-ups maken, door per keer als ik iets belangrijks af heb gekregen of als ik klaar ben voor die dag op te slaan met een duidelijke beschrijving van wat ik gedaan heb of wat ik de volgende keer moet doen.
 Ik zal mijn bestanden of lokaal opslaan met kopieën genaamd met versies en de datum wanneer ik die heb opgeslagen, of zal werken met GitHub om het online op te slaan.
