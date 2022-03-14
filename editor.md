@@ -7,8 +7,8 @@ Je kan gemakkelijk nieuwe bestanden en folders aanmaken, openen, en je hebt veel
 
 Oorspronkelijk werkte ik met het default Dark thema van VS Code, maar na de opdracht van Project Tech ben ik opzoek gegaan naar andere thema's. Uiteindelijk ben ik het thema "Dracula At Night". Dit Thema vond ik zelf erg prettig vanwege het duidelijke contrast met bepaalde termen, en de kleuren vond ik zelf ook prettig en duidelijk om mee te werken.
 
-Hieronder de twee thema's naast elkaar te zien:
+Hieronder de twee thema's onder elkaar te zien:
 
-<img src="https://user-images.githubusercontent.com/27287809/158170377-35763ad7-9b46-456b-b460-62980e91f5e7.png" align="left" alt="Thema Default Dark"/>
+<img src="https://user-images.githubusercontent.com/27287809/158170377-35763ad7-9b46-456b-b460-62980e91f5e7.png" alt="Thema Default Dark"/>
 
-<img src="https://user-images.githubusercontent.com/27287809/158170662-18aa7bef-f2f1-4ace-8fcf-603a574ad415.png" align="right" alt="Thema Dracula At Night"/>
+<img src="https://user-images.githubusercontent.com/27287809/158170662-18aa7bef-f2f1-4ace-8fcf-603a574ad415.png" alt="Thema Dracula At Night"/>
