@@ -15,3 +15,23 @@ Om een comment neer te zetten gebruik ik grote stukken comments met veel = teken
     =========================================================
 */
 ```
+
+Ik zal overal werken met comments, om mijn HTML, CSS en JS overzichtelijk te houden en aan te duiden waar het gedeelte voor is. Als ik binnen dat stuk nog een onder verdeling moet maken, zal ik gebruik maken van kleinere stukken comments, zoals:
+
+```
+/* 
+    ====================================
+    =============== NAV ================
+    ====================================
+*/
+```
+
+of
+
+```
+/* 
+    ====================
+        Programma's
+    ====================
+*/
+```
