@@ -57,6 +57,8 @@ Ik heb deze week een klein feedback gesprekje gehad met Samantha van Zandwijk, e
 
 ## Week 5
 
+Deze week ga ik kei hard werken het nog te proberen om alles af te krijgen. Ik ga mijn wiki volledig aanvullen en probeer zo veel mogelijk te werken aan mijn applicatie. Wel heb ik tijdens de laatste les van Project Tech voor de eerste deadline (individuele opdracht), het voor elkaar gekregen om mijn applicatie live te deployen met Heroku.
+
 ## Week 6
 
 ## Week 7
