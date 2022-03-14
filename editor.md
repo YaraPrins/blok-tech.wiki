@@ -22,6 +22,8 @@ Hieronder de twee thema's onder elkaar te zien:
 
 Vervolgens ben ik opzoek gegaan naar een font wat ik fijn vond om mee te werken. Ik heb onderzoek gedaan naar hoe je precies een font veranderd in VS Code en heb uiteindelijk de font-family 'Fire Code' geïnstalleerd.
 
+> bron: https://techstacker.com/change-vscode-code-font/
+
 Hieronder de verschillen te zien met het standaard font (Consolas) en het nieuwe font (Fira Code)
 
 <img src="https://user-images.githubusercontent.com/27287809/158176130-208a975e-dcc6-4ad6-ad97-ab20a9cc0a51.png" width="400" align="left" alt="Standaard font Consolas"/>
