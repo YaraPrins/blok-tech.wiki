@@ -8,8 +8,10 @@ Dit doe ik door eerst een map te maken, deze te openen in mijn code editor, en m
 
 Om een comment neer te zetten gebruik ik grote stukken comments met veel = tekens. Bijvoorbeeld:
 
-`/*   `
-    `=========================================================`
-    `=================== ALGEMENE STYLING ====================`
-    `=========================================================`
-`*/`
+```
+/*
+    =========================================================
+    =================== ALGEMENE STYLING ====================
+    =========================================================
+*/
+```
