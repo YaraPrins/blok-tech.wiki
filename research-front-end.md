@@ -37,6 +37,12 @@ Elk voorstel voor een standaard versie moet verschillende fases doorlopen voorda
 | ES1 | ES1 | June 1997 |
 
 
+#### Herkomst van de naam JavaScript
+
+De naam JavaScript komt niet, zoals veel mensen denken, van Java af.
+De naam komt eigenlijk van een marketing plan af, waarin de taal origineel gezien ontworpen was om op Java programmeurs aan te spreken en het woord "script" was populair in die tijd om te verwijzen naar een lichtgewicht programma. Deze lichtgewicht scripts zouden de eerste paginas zijn die gebruikt zou worden op het web.
+
+
 > bronnen
 >
 > Copes, F. (2020, 7 maart). The Complete ECMAScript 2015–2019 Guide. Flavio Copes. Geraadpleegd op 17 maart 2022, van https://flaviocopes.com/ecmascript/
