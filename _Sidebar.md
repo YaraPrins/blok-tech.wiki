@@ -5,6 +5,11 @@
 * [Interface](https://github.com/YaraPrins/blok-tech/wiki/interface)
 * [Design & Styling](https://github.com/YaraPrins/blok-tech/wiki/design)
 
+## Research
+* [Research Project Tech](https://github.com/YaraPrins/blok-tech/wiki/research-project-tech)
+* [Research Front-End Development](https://github.com/YaraPrins/blok-tech/wiki/research-front-end)
+* [Research Back-End Development](https://github.com/YaraPrins/blok-tech/wiki/research-back-end)
+
 ## Configuration
 * [Version Control](https://github.com/YaraPrins/blok-tech/wiki/git)
 * [Text Editor](https://github.com/YaraPrins/blok-tech/wiki/editor)
