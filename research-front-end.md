@@ -48,11 +48,17 @@ Backwards Compatibility houdt in dat wanneer iets geaccepteerds is als valide JS
 
 Forward Compatibility houdt in dat het opnemen van een nieuwe toevoeging aan de taal in een programma, er niet voor zou zorgen dat dat programma kapot zou gaan als het in een oudere JS machine zou uitgevoerd worden. JS is niet forward compatible. HTML en CSS zijn daarentegen wel forward compatible, maar niet backwards compatible. 
 
+### ES6 JavaScript Features
+
+#### Var, let & const
+
+
+
 > bronnen
 >
-> Copes, F. (2020, 7 maart). The Complete ECMAScript 2015–2019 Guide. Flavio Copes. Geraadpleegd op 17 maart 2022, van https://flaviocopes.com/ecmascript/
+> Copes, F. (2020, 7 maart). The Complete ECMAScript 2015–2019 Guide. Flavio Copes. Geraadpleegd op 5 maart 2022, van https://flaviocopes.com/ecmascript/
 >
-> Simpson, K., Sonnerberg, R., Tassia, J., & Molina, C. (z.d.). You don’t know JS yet: Get started - 2nd edition. GitHub. Geraadpleegd op 17 maart 2022, van https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/get-started/ch1.md
+> Simpson, K., Sonnerberg, R., Tassia, J., & Molina, C. (z.d.). You don’t know JS yet: Get started - 2nd edition. GitHub. Geraadpleegd op 5 maart 2022, van https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/get-started/ch1.md
 
 ## Week 2
 
