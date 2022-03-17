@@ -42,6 +42,11 @@ Elk voorstel voor een standaard versie moet verschillende fases doorlopen voorda
 De naam JavaScript komt niet, zoals veel mensen denken, van Java af.
 De naam komt eigenlijk van een marketing plan af, waarin de taal origineel gezien ontworpen was om op Java programmeurs aan te spreken en het woord "script" was populair in die tijd om te verwijzen naar een lichtgewicht programma. Deze lichtgewicht scripts zouden de eerste paginas zijn die gebruikt zou worden op het web.
 
+#### Backwards & Forwards Compatibility
+
+Backwards Compatibility houdt in dat wanneer iets geaccepteerds is als valide JS code, er niet in de toekomst een verandering aan de taal komt waardoor die code opeens invalide JS wordt. Ofwel, code geschreven in de jaren negentig, zou nog steeds moeten werken op de dag van vandaag. Het idee daarvan is dat JS developers code kunnen schrijven met het vertrouwen  dat hun code niet spontaan stopt met werken omdat er een browser update is geweest. Dit maakt de beslissing om voor JS te kiezen, jarenlang een verstandige en veilige investering.
+
+Forward Compatibility houdt in dat het opnemen van een nieuwe toevoeging aan de taal in een programma, er niet voor zou zorgen dat dat programma kapot zou gaan als het in een oudere JS machine zou uitgevoerd worden. JS is niet forward compatible. HTML en CSS zijn daarentegen wel forward compatible, maar niet backwards compatible. 
 
 > bronnen
 >
