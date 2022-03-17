@@ -38,7 +38,9 @@ Elk voorstel voor een standaard versie moet verschillende fases doorlopen voorda
 
 
 > bronnen
+>
 > Copes, F. (2020, 7 maart). The Complete ECMAScript 2015–2019 Guide. Flavio Copes. Geraadpleegd op 17 maart 2022, van https://flaviocopes.com/ecmascript/
+>
 > Simpson, K., Sonnerberg, R., Tassia, J., & Molina, C. (z.d.). You don’t know JS yet: Get started - 2nd edition. GitHub. Geraadpleegd op 17 maart 2022, van https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/get-started/ch1.md
 
 ## Week 2
