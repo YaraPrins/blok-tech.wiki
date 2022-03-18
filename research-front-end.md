@@ -98,8 +98,73 @@ Om bijvoorbeeld het getal 13 uit te beelden in bits, werkt het op dezelfde manie
  |---|---|---|---|---|---|---|---|
  | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
 
-#### 
+#### Arithmetic | Rekenkunde
 
+In JS heb je een aantal rekenkundige symbolen: `+` `-` `*` `/` en `%` . 
+
+De `+` staat voor opsommen, de `-` voor aftrekken, de `*` voor vermenigvuldigen, de `/` voor delen en de `%` voor restant ( `x % y` geeft het restant van x gedeeld door y, dus bijv `314 % 100` geeft 14, en `144 % 12` geeft 0).
+
+In JS zijn er drie speciale waardes die beschouwd worden als nummers, maar zich niet gedragen als normale nummers. De eerste twee daarvan zijn `Infinity` en `-Infinity`, die de positieve en negatieve waardes van oneindigheid voorstellen. De derde speciale waarde in JS is `NaN`, wat staat voor "not a number".  
+
+#### Strings
+
+Strings zijn ook een basis data type in JavaScript. Strings vertegenwoordigen teksten en zijn geschreven tussen `` , '', of "". Je kan bijna alles tussen deze tekens zetten en JS maakt er een string van. Maar, er zijn ook moeilijkheden met strings, bijvoorbeeld als je een quote of apostrof wilt gebruiken. Om ervoor te zorgen dat je wel kan werken met deze tekens zonder de string af te sluiten, is er een oplossing bedacht. Wanneer je een `\` voor een speciaal teken ( bijv ' " of ` zet, geeft dat aan dat het teken een speciale betekenis heeft. Dit heet "escaping" het teken. Wanneer er een \n na een gedeelte staat, wordt dat beschouwd als een nieuwe regel en een \t na een gedeelte, wordt beschouwd als een tab.
+
+Strings kunnen ook omgezet worden in een reeks van bits om te kunnen leven in een computer. De manier waarop JS dat doet is gebaseerd op _Unicode_ standaarden. Deze standaard geeft een bepaalde waarde aan bijna elk teken die je ooit nodig zal hebben.
+
+Strings kunnen niet gedeeld, vermenigvuldigt of afgetrokken worden, maar de `+` operator kan wel gebruikt worden. Dit somt de strings niet op, maar gaat ze aan elkaar plakken (concatenate). Bijvoorbeeld: `"con" + "cat" + "e" + "nate"` wordt gewoon `"concatenate"`.
+
+Strings geschreven in '' of "" gedragen zich nagenoeg hetzelfde, maar strings geschreven in `` (ook wel _template literals_ genoemd), kunnen iets meer. Behalve dat ze een aantal regels in beslag kunnen nemen, kunnen ze ook andere waardes in zich hebben. Wanneer je iets schrijft in `${}` in een template literal, wordt het resultaat berekend, omgezet naar een string en wordt ingevoegd in de positie van `${}`. 
+
+#### Boolean waardes
+
+Dit datatype heeft maar twee mogelijke waardes (eigenlijk net als bit). Deze waardes kunnen `false` of `true` zijn, als een soort van "yes" or "no" of bijvoorbeeld "on" or "off".
+
+Bij boolean waardes komen er een aantal andere operators bij. Namelijk de `>` (groter dan), `<` (kleiner dan), `>=` (groter dan of gelijk aan), `<=` (kleiner dan of gelijk aan), `==` (gelijk aan), en `!=` (niet gelijk aan).
+
+Strings kunnen ook vergeleken worden, en die worden gelezen van links naar rechts, en worden vergelijkt met hun Unicode. Hoofdletters zijn altijd kleiner dan kleine letters, en niet-alfabetische karakters (!, -, ?, etc), worden ook in deze volgorde opgenomen. 
+
+De enige waarde in JS die niet gelijk is aan zichzelf is `NaN`.  
+
+#### Logical Operators
+
+Er zijn ook een aantal bewerkingen die toegepast kunnen worden op Boolean waardes zelf. JavaScript ondersteunt drie logical operators: _and_, _or_, en _not_. 
+
+De `&&` operators representeert de logical operator _and_. De uitkomst zal alleen _true_ zijn, als alle twee de gegeven waardes waar zijn. Bijvoorbeeld:
+
+```
+console.log(true && false)
+// → false
+console.log(true && true)
+// → true
+```
+
+De `||` operator representeert de logical operator _or_. De uitkomst zal _true_ zijn als één of meer van de waardes waar zijn.  Zoals bijvoorbeeld:
+
+```
+console.log(false || true)
+// → true
+console.log(false || false)
+// → false
+```
+
+De logical operator _not_ wordt weergegeven als een `!`. Het is een unary operator die de waarde die het gekregen heeft, omdraait (!true wordt false, en !false wordt true).
+
+#### Lege waardes
+
+Er zijn twee speciale waardes, `null` en `undefined`, die gebruikt worden om de afwezigheid van een betekenisvolle waarde aan te duiden. Op zichzelf zijn het waardes, maar bevatten geen informatie.
+
+Het verschil tussen _undefined_ en _null_ is dat iets alleen een waarde van _null_ krijgt, als die specifiek aangeduid wordt als iets met de waarde van _null_. Anders, heeft het, ondanks dat het net als null geen informatie bevat, een waarde van _undefined_.
+
+#### Automatic type conversion
+
+Wanneer je in JavaScript een operator een 'verkeerde' waarde meegeeft, zal JS het ongemerkt omzetten naar een waarde die het nodig heeft. Dit wordt _"type coercion"_ genoemd.
+
+`console.log("5" - 1)` geeft `4`, ondanks dat `"5"` een string is, en `1` een numerieke waarde.
+
+Wanneer er waardes die het zelfde type zijn vergeleken worden met `==`, is de uitkomst vaak vrij gemakkelijk te voorspellen. Je zou `true` moeten krijgen als alle twee de waardes hetzelfde zijn, behalve met `NaN`. Maar, wanneer het type verschilt, ligt het iets ingewikkelder. In veel van de gevallen probeert JS een van de waardes om te zetten naar het type van de andere waarde. Wanneer _null_ of _undefined_ aan een van de kanten van de operator staat, komt er alleen _true_ uit wanneer aan alle twee de kanten _null_ of _undefined_ staat.
+
+Om te voorkomen dat je fouten maakt met het vergelijken met twee verschillende soorten types, zijn er de volgende operators bedacht: `===` (strictly equal to), en `!==` (strictly not equal to). 
 
 > bronnen
 >
@@ -108,6 +173,8 @@ Om bijvoorbeeld het getal 13 uit te beelden in bits, werkt het op dezelfde manie
 > Fun Fun Function. (2016, 11 juli). var, let and const - What, why and how - ES6 JavaScript Features. YouTube. Geraadpleegd op 18 maart 2022, van https://www.youtube.com/watch?v=sjyJBL5fkp8&feature=youtu.be
 >
 > Simpson, K., Sonnerberg, R., Tassia, J., & Molina, C. (z.d.). You don’t know JS yet: Get started - 2nd edition. GitHub. Geraadpleegd op 5 maart 2022, van https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/get-started/ch1.md
+>
+> Values, Types, and Operators :: Eloquent JavaScript. (z.d.). Eloquent JavaScript. Geraadpleegd op 18 maart 2022, van https://eloquentjavascript.net/01_values.html
 
 ## Week 2
 
