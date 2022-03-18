@@ -95,6 +95,7 @@ Om bijvoorbeeld het getal 13 uit te beelden in bits, werkt het op dezelfde manie
 13 schrijf je in binaire taal als 00001101 
 
  | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 1 |
+ |---|---|---|---|---|---|---|---|
  | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
 
 #### 
