@@ -199,6 +199,28 @@ De Document Object Model (DOM), is een programmering interface voor web document
 
 Alle eigenschappen, methoden en events die beschikbaar zijn voor het manipuleren en maken van webpagina's zijn geordend in objecten. De DOM is gebouwd met behulp van meerdere API's die samenwerken. 
 
+### Events
+
+Events in JS zijn acties of gebeurtenissen die gebeuren in het systeem dat je programmeert, waar het systeem je over vertelt, zodat je code erop kan reageren. 
+Bijvoorbeeld als de gebruiker op een knop klikt, kan er misschien een actie gebeurt (het openen van een informatie box bijv).
+
+Op het web gebeuren de signalen van de events binnen in de browser window, vaak geplakt aan een specifiek item die daar in zit. Dit kan één, of meerdere elementen zijn, gebeurt in het huidige tablad of over de gehele browser window.
+
+Voorbeelden van events die kunnen gebeuren:
+
+- De gebruiker hovert met zijn muis boven een bepaald element
+- De gebruiker toets een bepaalde toets in op hun toestenbord
+- De gebruiker resized of sluit zijn window
+- De pagina is klaar met laden
+- Het formulier is verstuurd
+- Er is een foutmelding
+- etc.
+
+Om te reageren op een event, voeg je er een _event handler_ aan toe. Dit is een stuk code dat uitgevoerd wordt wanneer er een event gebeurd.
+
+Vaak wordt er gebruik gemaakt van `document.querySelector()` op een bepaald element uit de DOM te selecteren, en met de `addEventListener()` methode, kan er vervolgens een event handler en een gebeurtenis aan toe worden gevoegd.
+
+Bij `addEventListener()` komen er binnen de (), minimaal twee soorten argumenten te staan. Als eerste de event zelf (bijvoorbeeld "click"), en als tweede wat er gebeurd wanneer het event uitgevoerd wordt (bijvoorbeeld naam van een functie, of met een arrow functie code geschreven in die addEventListener zelf).
 
 
 > bronnen
