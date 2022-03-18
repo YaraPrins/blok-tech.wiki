@@ -86,6 +86,20 @@ geeft
 
 Gebruik zo veel mogelijk `const` , tenzij je zeker weet dat je de waarde later nog moet kunnen veranderen, gebruik dan `let` . Dit, omdat we de mutable state (verandelijke states), willen minimaliseren. 
 
+### JS Values, Types en Operators
+
+In de computer wereld is er alleen data. Deze data is bewaard in een lange reeksen van bits en is dus op fundamentele basis gelijk. Bits kunnen maar twee soorten waardes hebben, 0 en 1. Deze nemen vorm in de computer zelf als bijvoorbeeld een hoge of lage elektrische lading, een sterk of zwak signaal of een glimmend of dof stukje op oppervlakte van een CD. 
+
+Om bijvoorbeeld het getal 13 uit te beelden in bits, werkt het op dezelfde manier als een decimaal getal, maar in plaats van tien verschillende cijfers, gebruik je er maar 2, en het gewicht van elk neemt met een factor 2 toe van rechts naar links. 
+
+13 schrijf je in binaire taal als 00001101 
+
+ | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 1 |
+ | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+
+#### 
+
+
 > bronnen
 >
 > Copes, F. (2020, 7 maart). The Complete ECMAScript 2015–2019 Guide. Flavio Copes. Geraadpleegd op 5 maart 2022, van https://flaviocopes.com/ecmascript/
