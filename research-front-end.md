@@ -166,9 +166,24 @@ Wanneer er waardes die het zelfde type zijn vergeleken worden met `==`, is de ui
 
 Om te voorkomen dat je fouten maakt met het vergelijken met twee verschillende soorten types, zijn er de volgende operators bedacht: `===` (strictly equal to), en `!==` (strictly not equal to). 
 
+### Progressive Enhancement
+
+Het woord _progressive_ in _progressive enhancement_ betekent het creëren van een ontwerp dat een eenvoudigere, maar nog steeds bruikbare, ervaring biedt voor gebruikers van oudere browsers en apparaten met beperkte mogelijkheden, terwijl het tegelijkertijd een ontwerp is dat de user experience verbetert naar een meer boeiende, volledig uitgeruste ervaring voor gebruikers van nieuwere browsers en apparaten met uitgebreidere mogelijkheden.
+
+![voorbeeld progressive enhancement](https://user-images.githubusercontent.com/27287809/159024351-2f779404-b37e-4c56-bf87-c8385177f70c.png)
+
+### JavaScript Data types
+
+Zoals al eerder benoemd zijn er verschillende soorten datatypes binnen JS. Een aantal heb ik hierboven al benoemd en een uitleg bij gegeven, maar er zijn nog een paar andere datatypes die ik nog niet benoemd heb, zoals `object`, `array`, en `function`. 
+
+Deze laatste drie data types worden gezien als _"Non-Primitive Data Types"_. De andere data types (number, string, boolean, undefined en null), zijn _"Primitive Data Types"_.
+
+
 > bronnen
 >
 > Copes, F. (2020, 7 maart). The Complete ECMAScript 2015–2019 Guide. Flavio Copes. Geraadpleegd op 5 maart 2022, van https://flaviocopes.com/ecmascript/
+>
+> De Vries, D. A., & Spier, R. (z.d.). Front-End lab 1, 21–22. GitHub. Geraadpleegd op 18 maart 2022, van https://github.com/cmda-bt/fe-course-21-22/blob/main/slides/fe_lab-1_21-22.pdf
 >
 > Fun Fun Function. (2016, 11 juli). var, let and const - What, why and how - ES6 JavaScript Features. YouTube. Geraadpleegd op 18 maart 2022, van https://www.youtube.com/watch?v=sjyJBL5fkp8&feature=youtu.be
 >
