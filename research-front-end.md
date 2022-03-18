@@ -222,7 +222,7 @@ Vaak wordt er gebruik gemaakt van `document.querySelector()` op een bepaald elem
 
 Bij `addEventListener()` komen er binnen de (), minimaal twee soorten argumenten te staan. Als eerste de event zelf (bijvoorbeeld "click"), en als tweede wat er gebeurd wanneer het event uitgevoerd wordt (bijvoorbeeld naam van een functie, of met een arrow functie code geschreven in die addEventListener zelf).
 
-
+Een andere manier van events afvuren is door de property `on` gevolgd door het event ( bijv `onclick` ).
 > bronnen
 >
 > MDN contributors. (2022, 18 februari). Introduction to the DOM - Web APIs | MDN. Mozilla Developer. Geraadpleegd op 18 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
