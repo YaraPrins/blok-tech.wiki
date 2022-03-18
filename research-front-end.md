@@ -52,11 +52,45 @@ Forward Compatibility houdt in dat het opnemen van een nieuwe toevoeging aan de 
 
 #### Var, let & const
 
+In ES5 was er maar één manier om variabelen te declareren, namelijk `var`. Met ES6 zijn er twee bij gekomen: `let` en `const`. 
 
+In ES5 is er maar één type variabele scope, de functie scope. Variabelen die gedeclareerd zijn in een functie, kunnen niet buiten die functie opnieuw worden aangeroepen. Dit kan dus nogal voor problemen zorgen, en vaak zie je in JS code iets vergelijkbaars als dit:
+
+```
+(function () {
+ for (var i=0; i < 10; i++) {
+  console.log(i)
+}
+})()
+```
+
+Dit is een functie die gedeclareerd is en onmiddellijk aangeroepen wordt. Dit wordt een "immediately Invoked Function Expression", ofwel IIFE genoemd.
+
+Hoisting: Declaraties van variabelen worden omhoog getrokken naar de top van hun functie. Als er geen variabelen gedeclareerd is in de functie zelf, zoekt JS omhoog in de scope totdat hij er een tegenkomt, en plaatst de variabelen declaratie daar. 
+
+Dit kan erg gevaarlijk zijn omdat je per ongeluk zonder dat je het zou willen globale variabelen zou kunnen declareren. Om fouten daarmee te voorkomen is de "use strict" statement erbij gekomen.
+
+Met het introduceren van `let` is het probleem van de functie scope verholpen.  Met `let` is er namelijk een andere scope bij gekomen, de block scope. In de block scope wordt er alleen maar gekeken in bijvoorbeeld een `for` loop of een ìf` statement.
+
+Met de komst van `let` en `const` , is er bijna geen enkele reden meer om `var` te gebruiken. `let` kan je her-declareren (net als var), maar `const` niet (het is een constante). Maar, const is niet onveranderlijk. Bijvoorbeeld:
+
+```
+const x = {
+ y: 5
+}
+x.y = 6
+console.log(x)
+```
+geeft
+`{ y: 6 }`
+
+Gebruik zo veel mogelijk `const` , tenzij je zeker weet dat je de waarde later nog moet kunnen veranderen, gebruik dan `let` . Dit, omdat we de mutable state (verandelijke states), willen minimaliseren. 
 
 > bronnen
 >
 > Copes, F. (2020, 7 maart). The Complete ECMAScript 2015–2019 Guide. Flavio Copes. Geraadpleegd op 5 maart 2022, van https://flaviocopes.com/ecmascript/
+>
+> Fun Fun Function. (2016, 11 juli). var, let and const - What, why and how - ES6 JavaScript Features. YouTube. Geraadpleegd op 18 maart 2022, van https://www.youtube.com/watch?v=sjyJBL5fkp8&feature=youtu.be
 >
 > Simpson, K., Sonnerberg, R., Tassia, J., & Molina, C. (z.d.). You don’t know JS yet: Get started - 2nd edition. GitHub. Geraadpleegd op 5 maart 2022, van https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/get-started/ch1.md
 
