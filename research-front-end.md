@@ -193,6 +193,18 @@ Deze laatste drie data types worden gezien als _"Non-Primitive Data Types"_. De 
 
 ## Week 2
 
+### De DOM
+
+De Document Object Model (DOM), is een programmering interface voor web documenten. Het representeert de pagina zodat programma's de structuur van het document, de stijl, en de content kunnen aanpassen. Een web pagina is een document dat kan weergegeven worden in een web browser, of als de HTML bron.
+
+Alle eigenschappen, methoden en events die beschikbaar zijn voor het manipuleren en maken van webpagina's zijn geordend in objecten. De DOM is gebouwd met behulp van meerdere API's die samenwerken. 
+
+
+
+> bronnen
+>
+> MDN contributors. (2022, 18 februari). Introduction to the DOM - Web APIs | MDN. Mozilla Developer. Geraadpleegd op 18 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
+
 ## Week 3
 
 ## Week 4
