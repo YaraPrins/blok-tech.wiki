@@ -23,7 +23,9 @@ Oh, en mijzelf natuurlijk, veel proberen (trial and error style).
 
 ## Week 2
 
-1. MDN contributors. (2022, 18 februari). Introduction to the DOM - Web APIs | MDN. Mozilla Developer. Geraadpleegd op 18 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
+1. MDN contributors. (2022a, februari 18). Introduction to the DOM - Web APIs | MDN. Mozilla Developer. Geraadpleegd op 18 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
+
+2. MDN contributors. (2022b, maart 19). Introduction to events - Learn web development | MDN. Mozilla Developer. Geraadpleegd op 22 maart 2022, van https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events
 
 ## Week 3
 
