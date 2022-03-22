@@ -5,13 +5,25 @@
 GitHub repo van alle vakken (Project Tech, Back-End + de gegeven bronnen bij de opdrachten). Ook heb ik Bram een beetje gevraagd om hulp met het opzetten van Git en de .gitignore en dergelijke, omdat hij eerder klaar was dan ik.
 Oh, en mijzelf natuurlijk, veel proberen (trial and error style).
 
-1. Git - About Version Control. (z.d.). Git-Scm. Geraadpleegd op 13 maart 2022, van https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+1. Copes, F. (2020, 7 maart). The Complete ECMAScript 2015–2019 Guide. Flavio Copes. Geraadpleegd op 5 maart 2022, van https://flaviocopes.com/ecmascript/
 
-2. Git - A Short History of Git. (z.d.). Git Scm. Geraadpleegd op 22 maart 2022, van https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git
+2. De Vries, D. A., & Spier, R. (z.d.). Front-End lab 1, 21–22. GitHub. Geraadpleegd op 18 maart 2022, van https://github.com/cmda-bt/fe-course-21-22/blob/main/slides/fe_lab-1_21-22.pdf
 
-2. Git - What is Git? (z.d.). Git Scm. Geraadpleegd op 22 maart 2022, van https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+3. Fun Fun Function. (2016, 11 juli). var, let and const - What, why and how - ES6 JavaScript Features. YouTube. Geraadpleegd op 18 maart 2022, van https://www.youtube.com/watch?v=sjyJBL5fkp8&feature=youtu.be
+
+4. Git - About Version Control. (z.d.). Git-Scm. Geraadpleegd op 13 maart 2022, van https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+
+5. Git - A Short History of Git. (z.d.). Git Scm. Geraadpleegd op 22 maart 2022, van https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git
+
+6. Git - What is Git? (z.d.). Git Scm. Geraadpleegd op 22 maart 2022, van https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+
+7. Simpson, K., Sonnerberg, R., Tassia, J., & Molina, C. (z.d.). You don’t know JS yet: Get started - 2nd edition. GitHub. Geraadpleegd op 5 maart 2022, van https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/get-started/ch1.md
+
+8. Values, Types, and Operators :: Eloquent JavaScript. (z.d.). Eloquent JavaScript. Geraadpleegd op 18 maart 2022, van https://eloquentjavascript.net/01_values.html
 
 ## Week 2
+
+1. MDN contributors. (2022, 18 februari). Introduction to the DOM - Web APIs | MDN. Mozilla Developer. Geraadpleegd op 18 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
 
 ## Week 3
 
