@@ -237,15 +237,15 @@ Om het standaard gedrag van een event tegen te gaan, kan er gebruik gemaakt word
 
 ## Week 3
 
+### Coding Principles
+
+### Clean Code
+
 ### Scope & Hoisting
 
 ### Object Literals
 
 ### Progressive Enhancement: What It Is, And How To Use It?
-
-### Coding Principles
-
-### Clean Code
 
 ## Week 4
 
