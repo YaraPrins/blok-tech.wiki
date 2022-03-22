@@ -17,15 +17,15 @@ Oh, en mijzelf natuurlijk, veel proberen (trial and error style).
  
 3. Guimarães, G. (2021, 23 september). What is a linter and why your team should use it? SourceLevel. Geraadpleegd op 22 maart 2022, van https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
 
-4. The Coding Train. (2018, 13 maart). Linting with ESLint. YouTube. Geraadpleegd op 22 maart 2022, van https://www.youtube.com/watch?v=clzTwZgMlqE&feature=youtu.be
+4. How to Change Your Code Font in VSCode. (2020, 19 december). TechStacker. Geraadpleegd op 18 maart 2022, van https://techstacker.com/change-vscode-code-font/
 
-5. What is Prettier? · Prettier. (z.d.). Prettier. Geraadpleegd op 22 maart 2022, van https://prettier.io/docs/en/index.html
+5. The Coding Train. (2018, 13 maart). Linting with ESLint. YouTube. Geraadpleegd op 22 maart 2022, van https://www.youtube.com/watch?v=clzTwZgMlqE&feature=youtu.be
 
-6. Wikipedia contributors. (2021, 19 april). Linter. Wikipedia. Geraadpleegd op 18 maart 2022, van https://en.wikipedia.org/wiki/Linter
+6. tonsky. (z.d.). GitHub - tonsky/FiraCode: Free monospaced font with programming ligatures. GitHub. Geraadpleegd op 18 maart 2022, van https://github.com/tonsky/FiraCode
+
+7. What is Prettier? · Prettier. (z.d.). Prettier. Geraadpleegd op 22 maart 2022, van https://prettier.io/docs/en/index.html
+
+8. Wikipedia contributors. (2021, 19 april). Linter. Wikipedia. Geraadpleegd op 18 maart 2022, van https://en.wikipedia.org/wiki/Linter
 
 
 ## Week 4
-
-1. How to Change Your Code Font in VSCode. (2020, 19 december). TechStacker. Geraadpleegd op 18 maart 2022, van https://techstacker.com/change-vscode-code-font/
-
-2. tonsky. (z.d.). GitHub - tonsky/FiraCode: Free monospaced font with programming ligatures. GitHub. Geraadpleegd op 18 maart 2022, van https://github.com/tonsky/FiraCode
