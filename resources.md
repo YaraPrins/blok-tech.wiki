@@ -21,11 +21,11 @@ Oh, en mijzelf natuurlijk, veel proberen (trial and error style).
 
 5. What is Prettier? · Prettier. (z.d.). Prettier. Geraadpleegd op 22 maart 2022, van https://prettier.io/docs/en/index.html
 
-6. Wikipedia contributors. (2021, 19 april). Linter. Wikipedia. Geraadpleegd op 22 maart 2022, van https://en.wikipedia.org/wiki/Linter
+6. Wikipedia contributors. (2021, 19 april). Linter. Wikipedia. Geraadpleegd op 18 maart 2022, van https://en.wikipedia.org/wiki/Linter
 
 
 ## Week 4
 
-1. How to Change Your Code Font in VSCode. (2020, 19 december). TechStacker. Geraadpleegd op 22 maart 2022, van https://techstacker.com/change-vscode-code-font/
+1. How to Change Your Code Font in VSCode. (2020, 19 december). TechStacker. Geraadpleegd op 18 maart 2022, van https://techstacker.com/change-vscode-code-font/
 
-2. tonsky. (z.d.). GitHub - tonsky/FiraCode: Free monospaced font with programming ligatures. GitHub. Geraadpleegd op 22 maart 2022, van https://github.com/tonsky/FiraCode
+2. tonsky. (z.d.). GitHub - tonsky/FiraCode: Free monospaced font with programming ligatures. GitHub. Geraadpleegd op 18 maart 2022, van https://github.com/tonsky/FiraCode
