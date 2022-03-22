@@ -2,9 +2,6 @@
 
 ## Week 1
 
-GitHub repo van alle vakken (Project Tech, Back-End + de gegeven bronnen bij de opdrachten). Ook heb ik Bram een beetje gevraagd om hulp met het opzetten van Git en de .gitignore en dergelijke, omdat hij eerder klaar was dan ik.
-Oh, en mijzelf natuurlijk, veel proberen (trial and error style).
-
 1. Copes, F. (2020, 7 maart). The Complete ECMAScript 2015–2019 Guide. Flavio Copes. Geraadpleegd op 5 maart 2022, van https://flaviocopes.com/ecmascript/
 
 2. De Vries, D. A., & Spier, R. (z.d.). Front-End lab 1, 21–22. GitHub. Geraadpleegd op 18 maart 2022, van https://github.com/cmda-bt/fe-course-21-22/blob/main/slides/fe_lab-1_21-22.pdf
