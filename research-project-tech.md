@@ -74,6 +74,39 @@ Als een bepaalde versie van een bestand in de Git directory staat, wordt het bes
 
 ### Open Source
 
+Als een project 'open source' is, betekend dat dat iedereen vrij is om het te gebruiken, te bestuderen, aan te passen en te verder te verspreiden. 
+
+Er zijn een veel verschillende redenen waarom iemand of waarom een organisatie ervoor kiest om hun project open source te maken, zoals: 
+
+- Collaboration: projecten met open source kunnen aanpassingen accepteren van iedereen in de wereld
+
+- Adoption & remixing: open source projecten kunnen door iedereen gebruikt worden voor bijna elk doeleinde, en mensen kunnen het ook gebruiken om andere dingen mee te bouwen
+
+- Transparency: Iedereen kan een open source project inspecteren voor fouten of inconsistenties. Dit is vaak belangrijk voor overheidsinstanties, banken, de zorg, etc.
+
+De term open source is niet specifiek voor software, maar kan ook gaan over boeken, muziek, groepen van data, en nog meer.
+
+Open source is vooral aantrekkelijk omdat het geen geld kost. Maar, dit betekend niet dat het geen geld _mag_ kosten, het is alleen zo door de waarde van open source, dat iedereen het mag gebruiken en een gratis versie aan kan bieden. Hierdoor zijn veelal open source projecten en dergelijke gratis, omdat er anders toch verlies geleden kan worden.
+
+Ieder open source project moet het volgende hebben staan in de documentatie:
+
+- Open source licentie
+- README
+- Contributing guideline
+- Code of Conduct
+
+Als je een open source project begint, _moet_ je een licentie kiezen. Er zijn een aantal verschillende open source licenties, waarvan MIT, Apache 2.0 en GPLv3 de bekendste zijn.
+
+Ook heeft je project, zoals al eerde benoemd, een README nodig. READMEs doen meer dan alleen je project uitleggen. Ze leggen ook uit waarom je project uit maakt en wat gebruikers er mee kunnen doen. Je kan in je README vragen beantwoorden zoals wat doet dit project? Waarom is dit project nuttig? Hoe begin ik? Als ik hulp nodig heb, waar moet ik dan zijn?
+
+In je contributing guidelines kan je je publiek vertellen hoe ze kunnen deelnemen aan je project. Dit kan bijvoorbeeld informatie bevatten over hoe je een bug report moet sturen of hoe je een suggestie aangeeft voor een nieuwe feature, maar kan ook een mogelijkheid zijn om je verwachtingen voor bijdragen aan dit project op te stellen zoals wat voor soort bijdrage zoek je, een roadmap of visie voor het project en hoe bijdragers juist wel of niet in contact met je kunnen komen. 
+
+In het begin kan je contributing guidelines vrij simpel zijn, zoals het uitleggen hoe je een bug report moet sturen of een issue moet filen, maar je kan na verloop van tijd ook wat FAQs er in zetten als je steeds dezelfde vragen krijgt.
+
+In een Code of Conduct beschrijf je de gedragsregels voor het deelnamen aan je project. Dit kan erg waardevol zijn, vooral als je iets maakt voor een community of bedrijf. Het stelt je in staat om een gezonde, constructief community gedrag te ondersteunen, wat de stress van jou als onderhouder kleiner zal maken.
+
+Naast het beschrijven van de gedragsregels over hoe bijdragers zich moeten gedragen, beschrijft een code of conduct ook voor wie deze verwachtingen gelden, wanneer deze van toepassingen zijn en wat er moet gebeuren als er overtreding plaatsvindt. 
+
 ### CLI
 
 Voor dit onderdeel zal ik doorverwijzen naar een andere wiki pagina over [command line interface](https://github.com/YaraPrins/blok-tech/wiki/cli#command-line-interface)
