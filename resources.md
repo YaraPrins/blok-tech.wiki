@@ -7,6 +7,10 @@ Oh, en mijzelf natuurlijk, veel proberen (trial and error style).
 
 1. Git - About Version Control. (z.d.). Git-Scm. Geraadpleegd op 13 maart 2022, van https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 
+2. Git - A Short History of Git. (z.d.). Git Scm. Geraadpleegd op 22 maart 2022, van https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git
+
+2. Git - What is Git? (z.d.). Git Scm. Geraadpleegd op 22 maart 2022, van https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+
 ## Week 2
 
 ## Week 3
