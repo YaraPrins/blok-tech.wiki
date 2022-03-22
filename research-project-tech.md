@@ -22,7 +22,8 @@ Dit, was de geboorte van Git. Sinds het begin ervan, is Git gegroeid en gerijpt 
 
 Git is een VCS (version control system), met als grootste verschil tussen Git en andere VCSs, de manier hoe Git over data nadenkt. Andere VCSs denken over de data die ze bewaren als een set van bestanden en veranderingen die gemaakt zijn over een bepaalde tijdsperiode ( _delta-based version control_ ).
 
-![delta-based version control](https://user-images.githubusercontent.com/27287809/159523007-b8a2677c-bf5a-43c6-aca0-5a8776f338e1.png)
+![delta-based version control](https://user-images.githubusercontent.com/27287809/159540160-d6fd9d51-4a70-4027-b807-d30eccb472df.png)
+
 
 >
 > Delta-based version control
