@@ -111,12 +111,7 @@ Naast het beschrijven van de gedragsregels over hoe bijdragers zich moeten gedra
 
 Voor dit onderdeel zal ik doorverwijzen naar een andere wiki pagina over [command line interface](https://github.com/YaraPrins/blok-tech/wiki/cli#command-line-interface)
 
-
 ## Week 2
-
-### Soorten Licences
-
-### Community Files
 
 ### Style Research voor mijn app
 
@@ -127,7 +122,11 @@ Voor het inzien van mijn code en bewerken van mijn wiki of readme.md, gebruik ik
 
 ## Week 3
 
+### Dev Environment
+
 ### IDE
+
+De term IDE staat voor Integrated Development Environment. Het is een soort gereedschapsriem, met verschillende tools om software mee te schrijven in één omgeving. Het versimpelt software development door het tegelijk in staat stellen van deployment en management van verschillende tools. Zoals code editors, code libraries, compilers en test platforms. Een voorbeeld van een IDE die geschikt is voor web-based applicaties, is Visual Studio Code.
 
 ### Text Editor
 
