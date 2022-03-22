@@ -124,6 +124,10 @@ Voor het inzien van mijn code en bewerken van mijn wiki of readme.md, gebruik ik
 
 ### Dev Environment
 
+De developer environment bestaat niet alleen uit Code Editors, maar ook uit Build Tools, Linter/Formatters, en non-code tools. Eigenlijk houdt de developer invironment in, alles wat het leven van jou, als (web)developer, makkelijker maakt. Van je code editor personaliseren met verschillende thema's, fonts, lettergrootte of iconen, tot en met je eigen fysieke omgeving terwijl je aan het coderen bent (denk aan goede bureau stoel vs een houten stoel, genoeg / voldoende licht, hoogte van je stoel, welke muis, laptop/desktop, toetsenbord je gebruikt, etc), of bijvoorbeeld dat je genoeg drinkt en slaapt, of dat je genoeg pauzes neemt.
+
+Er wordt dus eigenlijk heel veel bedoeld met je developer environment, zolang alles bij elkaar er maar voor zorgt dat jij zo goed en zo fijn mogelijk werkt.
+
 ### IDE
 
 De term IDE staat voor Integrated Development Environment. Het is een soort gereedschapsriem, met verschillende tools om software mee te schrijven in één omgeving. Het versimpelt software development door het tegelijk in staat stellen van deployment en management van verschillende tools. Zoals code editors, code libraries, compilers en test platforms. Een voorbeeld van een IDE die geschikt is voor web-based applicaties, is Visual Studio Code.
@@ -138,9 +142,20 @@ Voor dit onderdeel zal ik doorverwijzen naar een andere wiki pagina over [lintin
 
 ### Formatters
 
+Een formatter is net als een linter, een extra toevoeging op je code editor. Het helpt met het behouden van een consistente coding stijl - eigenlijk een soort 'style guide' voor hoe je je code schrijft. Het kan bijvoorbeeld ook stilistische verbeteringen zijn, het formateren van je code maakt het namelijk leesbaarder.
+Voorbeelden van formatters zijn bijvoorbeeld editorconfig, wat zorgt dat de instellingen van iedereen waarmee je samenwerkt gelijk zijn, en zorgt dat je nooit wisselt tussen het gebruik van een `tab` of `spatie`.
+
+Bij linters en formatters moet er wel verteld worden welke regels er toegepast moeten worden. Dit kan handmatig, maar zijn ook genoeg templates te vinden om hier in te plakken.
+
 ### Non-code Tools
 
+Non-code tools zijn erg breed. Het kan software of een website zijn waar je niet in codeert maar die je uiteindelijk wel helpen voor het maken van je project (zoals Whimsical, Adobe Color, Excalidraw), tot aan je eigen omgeving en leefstijl (genoeg slaap, goede laptop en stoel, genoeg pauzes nemen etc.). 
+
 ### Build tools
+
+Build tools zijn toevoegingen die je gebruikt in je project, en worden meestal gebruikt voor het automatiseren of transformeren van code. Denk aan preproccesors, bundlers, postproccesors, compiling, ai, machine learning, etc.
+
+Met een buildtool zoals Sass, kan je niet alleen code nesten in CSS, maar zet hij vervolgens ook deze nieuwe scss bestanden (1 of meer), om naar één css bestand. 
 
 ## Week 4
 
