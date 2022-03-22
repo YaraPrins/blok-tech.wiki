@@ -243,4 +243,14 @@ Om het standaard gedrag van een event tegen te gaan, kan er gebruik gemaakt word
 
 ### Progressive Enhancement: What It Is, And How To Use It?
 
+### Coding Principles
+
+### Clean Code
+
 ## Week 4
+
+### Asynchronous JavaScript
+
+### JavaScript Promises
+
+### Async and Await
