@@ -333,11 +333,78 @@ Functie expressions worden niet gehoist.
 
 ### Object Literals
 
+Object Literals is een lijst van naam-waarde paren, verdeeld met komma's, die binnen twee {} staan.
+
+voorbeeld: 
+```
+{ 
+  name: "Yara", 
+  age: 24,
+  place: "Amsterdam"
+}
+```
+
+In JavaScript, verwijst de term "context" naar een object. Binnen een object, verwijst het keyword "this" naar dat object zelf, en geeft een interface aan de eigenschappen en methoden die bij dat object horen. Als er een functie wordt uitgevoerd, verwijst "this" naar het object waarin de functie wordt uitgevoerd.
+
+Voorbeelden:
+
+- Als er een functie uitgevoerd wordt in de globale context, verwijst "this" naar de global, of "window" object.
+- Als een functie een method is van een object, verwijst "this", naar dat object.
+- Als er een functie uitgevoerd wordt in een andere functie, verwijst "this" naar het object waarvan de context daarbinnen wordt uitgevoerd.
+
+Met Object Literals, heb je geen lokale variabelen, maar waardes van een object.
+
+Voorbeeld:
+
+```
+drink = 'wine';
+ 
+var foo = {
+    drink: "beer",
+    getDrink: function(){
+        return drink;
+    }    
+};
+ 
+console.log( foo.getDrink() ); // wine
+```
+
+In dit voorbeeld, geeft hij aan dat "wine" de waarde is van `foo.getDrink()`, terwijl deze wel de regel erboven is gedeclareerd. 
+
+Hij pakt niet deze nieuwe waarde, omdat in het object `foo` , is `drink` een eigenschap is van foo, en geen variabele. In een functie, wanneer er een verwijzing wordt gemaakt naar een variabelen, zoekt JavaScript naar de eerst volgende match in de scope chain die hij tegen komt. 
+
+`foo` heeft dus geen variabele genaamd "drink", maar wel een eigenschap. Omddat het geen variabelen is zoekt JavaScript dus verder tot hij wel een variabele tegenkomt van `drink`.
+
+Om de waarde van `drink: "beer"` te kunnen loggen, moeten we wat aanpassen in de code. Namelijk, in plaats van `return drink;`, moeten we ervan maken `return this.drink`, waarvan "this" dus verwijst naar het object "foo".
+
+Dit detail is belangrijk, omdat wanneer een functie uitgevoerd wordt, "this" verwijst naar _dat object_. 
+
+Object literals kunnen ook los gedefinieerd worden:
+
+```
+var drank = 'cola';
+var foo = {};
+
+foo.drank = "fanta";
+ 
+foo.getDrank = function(){
+        return this.drank; // 'this' verwijst naar het object "foo""
+    };
+ 
+console.log( foo.getDrank() ); // fanta
+```
+
+Op deze wijze voeg je dus niet in het object zelf de waarde, maar, met een verwijzing naar dat object, daarna.
+Ook kan je een object literal in een object literal zetten.
+
+
 ### Progressive Enhancement: What It Is, And How To Use It?
 
 > bronnen
 >
 > De Vries, D. A., & Spier, R. (z.d.-b). Front-End lab 3, 21–22. Github. Geraadpleegd op 23 maart 2022, van https://github.com/cmda-bt/fe-course-21-22/blob/main/slides/fe_lab-3-21-22.pdf
+>
+> JavaScript Object Literal. (z.d.). Dynamic Web Coding. Geraadpleegd op 23 maart 2022, van https://www.dyn-web.com/tutorials/object-literal/
 >
 > level of abstraction. (z.d.). TheFreeDictionary.com. Geraadpleegd op 23 maart 2022, van https://encyclopedia2.thefreedictionary.com/level+of+abstraction
 > 
