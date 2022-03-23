@@ -239,13 +239,111 @@ Om het standaard gedrag van een event tegen te gaan, kan er gebruik gemaakt word
 
 ### Coding Principles
 
+Coding principles zijn geen handleiding hoe je code moet schrijven, maar meer een leidraad om leesbare, herbruikbare en refactorability (kunnen modules aangepast worden zonder het systeem te breken) code te kunnen schrijven. Met coding principles kan je goede, "clean code" schrijven.
+
 ### Clean Code
 
+Voorbeelden van Clean Coding zijn onder andere:
+
+#### Variabelen
+- Gebruik betekenisvolle (en uitspreekbare) variabele namen
+- Gebruik dezelfde woordenschat voor hetzelfde type variabele
+- Gebruik zoekbare namen
+- Gebruik vanzelfsprekende namen voor variabele
+- Vermijdt Mental Mapping (iemands point of view perceptie, in dit geval van jou als programmeur)
+- Voeg geen onnodige context toe
+
+#### Functions
+- 2 of minder functie argumenten
+- functies zouden één ding moeten doen
+- de namen van functies zouden moeten doen wat ze zeggen
+- functies zouden maar één niveau van abstractie moeten hebben (de complexiteit van de functie, hoe hoger het niveau - hoe minder detail (bijv het hele systeem), hoe lager het niveau - hoe meer detail (bijv aparte objecten).
+- Verwijder dubbele code
+
+#### Kiss - Dry 
+
+Het verschil tussen een hele uitgebreide uitleg of iets dergelijks te geven, en in een paar zinnen hetzelfde kunnen opschrijven. Of ook iets meerdere malen herhalen (bijv. error melding) terwijl je eigenlijk met één groter 
+
 ### Scope & Hoisting
+
+#### Scope
+
+Scope bepaald de toegankelijkheid van variabelen in een JavaScript programma. JavaScript heeft een aantal scopes gedeclareerd:
+
+- Functional Scope
+- Global Scope
+- Block Scope
+
+Bij Functional Scope zijn de variabelen die binnen een functie gedeclareerd zijn, alleen daar toegankelijk of binnen andere functies die gedeclareerd zijn in die specifieke functie. Deze variabelen worden ook wel _local variables_ genoemd.
+
+voorbeeld:
+
+```
+function greeting() {
+ var helloWorld = "Hello World";
+ console.log(helloWorld);  Hello World
+}
+greeting();
+console.log(helloWorld);  variable  is not defined
+````
+
+In de Global Scope zijn de variabelen en functies die gedefinieerd zijn buiten een functional scope, in de global scope, en zijn dus _global variables/functions_. Deze kunnen door ieder stuk in het programma aangeroepen worden en kan door iedereen gebruikt/aangepast worden.
+
+Voor ES6 JavaScript bestond er niet zo iets als een Block Scope. Met de block scope zijn er twee nieuwe keywords toegevoegd: `let` en `const`, die het gedrag bepaald van de block scope.
+Als een variabelen gedefinieerd is in een block {} die gebruik maakt van `let` of `const`, kunnen deze niet bereikt worden buiten dat blok. Met var kan dat dus wel, als je een var declareert binnen een blok {}, kan deze ook hierbuiten worden aangeroepen (zie function scope).
+
+voorbeeld:
+
+```
+{
+ let getal = 70;
+}
+// getal kan hier niet worden gebruikt
+```
+vs
+```
+{
+ var getal = 24;
+}
+// getal kan hier wel worden gebruikt
+```
+
+#### Hoisting
+
+Met het begrijpen van het concept van Scopes, komen we bij het volgende concept: Hoisting.
+
+Hoisting wordt omschreven als een mechanisme waar declaraties van functies/variabelen in een programma, naar de top van hun scope worden gehesen, voordat de code uitgevoerd wordt.
+Dit betekend dat het niet uitmaakt waar in de scope het gedeclareerd wordt, omdat het allemaal naar de bovenkant wordt gehesen (globally of locally). 
+
+Dit kan doordat JavaScript de functie declaratie eerst in het geheugen zet, voordat hij een stuk code uitvoert. Dit zorgt ervoor dat je een functie kan gebruiken voordat je het declareert in je code. Een belangrijk stuk om nog te weten is dat JavaScript alleen de declaraties van een variabelen hoist, maar niet de toewijzingen aan daar aan.
+
+```
+cat="meow";
+console.log(cat); meow
+var cat;
+```
+maar dus niet
+```
+console.log(cat);  undefined
+var cat;
+cat = "meow";
+```
+
+Functie expressions worden niet gehoist.
 
 ### Object Literals
 
 ### Progressive Enhancement: What It Is, And How To Use It?
+
+> bronnen
+>
+> De Vries, D. A., & Spier, R. (z.d.-b). Front-End lab 3, 21–22. Github. Geraadpleegd op 23 maart 2022, van https://github.com/cmda-bt/fe-course-21-22/blob/main/slides/fe_lab-3-21-22.pdf
+>
+> level of abstraction. (z.d.). TheFreeDictionary.com. Geraadpleegd op 23 maart 2022, van https://encyclopedia2.thefreedictionary.com/level+of+abstraction
+> 
+> Mandwarya, A. (2019, 4 februari). Scope & Hoisting in JavaScript. HackerNoon. Geraadpleegd op 23 maart 2022, van https://hackernoon.com/scope-hoisting-in-javascript-19b991babc4f
+>
+
 
 ## Week 4
 
@@ -254,3 +352,4 @@ Om het standaard gedrag van een event tegen te gaan, kan er gebruik gemaakt word
 ### JavaScript Promises
 
 ### Async and Await
+
