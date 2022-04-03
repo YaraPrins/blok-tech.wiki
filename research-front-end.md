@@ -262,7 +262,9 @@ Voorbeelden van Clean Coding zijn onder andere:
 
 #### Kiss - Dry 
 
-Het verschil tussen een hele uitgebreide uitleg of iets dergelijks te geven, en in een paar zinnen hetzelfde kunnen opschrijven. Of ook iets meerdere malen herhalen (bijv. error melding) terwijl je eigenlijk met één groter 
+KISS (Keep It Simple Stupid) en DRY (Don't Repeat Yourself) zijn principles die elke developer wel zou moeten gebruiken in hun code. 
+
+Deze principes zorgen ervoor dat elke developer niet werk verricht die niet nodig is. Met KISS zorg je ervoor dat alle code (of uitleg) die je schrijft, zo simpel mogelijk gehouden wordt (maar wel nog steeds duidelijk is) en met DRY zorg je ervoor dat je niet steeds code opnieuw gaat schrijven als het op een betere manier kan.
 
 ### Scope & Hoisting
 
