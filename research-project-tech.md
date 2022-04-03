@@ -166,3 +166,4 @@ Met een buildtool zoals Sass, kan je niet alleen code nesten in CSS, maar zet hi
 ### Refactored code, before & after
 
 ### Deployment
+Voor dit onderdeel zal ik doorverwijzen naar een andere wiki pagina over [deployment](https://github.com/YaraPrins/blok-tech/wiki/deployment)
