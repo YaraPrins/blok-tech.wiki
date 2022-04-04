@@ -1,9 +1,6 @@
 # Research - Front-End Development
 
 ## Inhoudsopgave
-
-https://github.com/YaraPrins/blok-tech/wiki/research-front-end#es5---es6-en-later
-
 - [Week 1](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#week-1)
   - [ES5 - ES6 en later](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#es5---es6-en-later)
     - [Geschiedenis van ECMAScript](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#geschiedenis-van-escmascript)
