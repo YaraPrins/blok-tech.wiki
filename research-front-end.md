@@ -405,10 +405,11 @@ Ook kan je een object literal in een object literal zetten.
 Progressive Enhancement (PE) is het principe van het te beginnen met een ijzersterke basis, en daar dingen aan toevoegen die de User Experience (UX) verbeterd (enhancen), als je weet dat user-agents* die verbeteringen aankunnen.
 
 >
-> * 
+> -* 
 > "any software, acting on behalf of a user, which "retrieves, renders and facilitates end-user interaction with Web content"
 >
-> Wikipedia contributors. (2004, 25 februari). User agent. Wikipedia. Geraadpleegd op 4 april 2022, van https://en.wikipedia.org/wiki/User_agent
+> -- Wikipedia contributors. (2004, 25 februari). User agent. Wikipedia. Geraadpleegd op 4 april 2022, van https://en.wikipedia.org/wiki/User_agent
+>
 
 PE is eigenlijk het tegenovergestelde van Graceful Degradation (GD), in de zin van dat GD gaat van complex naar simplistisch, terwijl PE van simplistisch naar complex gaat.
 
@@ -419,7 +420,6 @@ De eerste laag moet schone, semantische HTML zijn. Dit zorgt dat tekst-gebaseerd
 De tweede laag is de CSS van je concept. Dit zorgt ervoor dat visueel-gebaseerde user-agents, de visuele weergave van de inhoud van je website te bekijken of te wijzigen.
 
 De derde laag is de JavaScript. Dit zorgt ervoor dat user-agents die er gebruik van kunnen maken, je een verbeterde bruikbaarheid aanbiedt.
-
 
 > bronnen
 >
@@ -433,7 +433,6 @@ De derde laag is de JavaScript. Dit zorgt ervoor dat user-agents die er gebruik 
 > 
 > Mandwarya, A. (2019, 4 februari). Scope & Hoisting in JavaScript. HackerNoon. Geraadpleegd op 23 maart 2022, van https://hackernoon.com/scope-hoisting-in-javascript-19b991babc4f
 >
-
 
 ## Week 4
 
