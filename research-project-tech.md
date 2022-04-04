@@ -2,6 +2,43 @@
 
 Veel van mijn research van Project Tech zal verspreidt staan over mijn wiki. Op deze pagina zal ik ook naar alle onderdelen linken (per week ingedeeld), maar zal ik ook mijn eigen onderzoek hier plaatsen (bijv. onderzoek naar mijn doelgroep), zodat alles ook op deze pagina mooi overzichtelijk komt te staan.
 
+
+## Inhoudsopgave
+- [Week 1]()
+  - []()
+    - []()
+    - []()
+  - []() 
+    - []()
+  - []()
+    - []()
+
+- [Week 2]()
+  - []()
+    - []()
+    - []()
+  - []() 
+    - []()
+  - []()
+    - []()
+
+- [Week 3]()
+  - []()
+    - []()
+    - []()
+  - []() 
+    - []()
+  - []()
+    - []()
+
+- [Week 4]()  - []()
+    - []()
+    - []()
+  - []() 
+    - []()
+  - []()
+    - []()
+
 ## Week 1
 
 ### Mijn Doelgroep
