@@ -228,12 +228,27 @@ Om het standaard gedrag van een event tegen te gaan, kan er gebruik gemaakt word
 
 ### Web APIs
 
+"Een web API is een Application Programming Interface voor een web server of een web browser. Het is een concept van web development, wat vaak gelimiteerd is tot de client-side van de web applicatie" - Wikipedia
+
+
+Application Programming Interfaces (API's) zijn constructs die in programmeertalen beschikbaar worden gesteld, om developers in staat te stellen makkelijker complexe functionaliteit te maken. Ze halen abstracte, complexere code van je weg en geven daar makkelijker te gebruiken syntax voor in de plaats.
+
+Er zijn twee soorten Web API's: Browser API's en Third Party API's. 
+
+- Browser API's zijn native en ingebouwd in je web browser om data weer te geven van de browser en het apparaat.
+
+- Third Party API's is vaak bedoeld om data op te halen. Het is dus data "fetchen" van een server.
+
 > bronnen
+>
+> De Vries, D. A., & Spier, R. (z.d.-b). Front-End lab 2, 21–22. GitHub. Geraadpleegd op 4 april 2022, van https://github.com/cmda-bt/fe-course-21-22/blob/main/slides/fe_lab-2-21-22.pdf
 >
 > MDN contributors. (2022a, februari 18). Introduction to the DOM - Web APIs | MDN. Mozilla Developer. Geraadpleegd op 18 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
 > 
 > MDN contributors. (2022b, maart 19). Introduction to events - Learn web development | MDN. Mozilla Developer. Geraadpleegd op 18 maart 2022, van https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events
 > 
+> Wikipedia contributors. (2022, 26 maart). Web API. Wikipedia. Geraadpleegd op 4 april 2022, van https://en.wikipedia.org/wiki/Web_API
+>
 
 ## Week 3
 
