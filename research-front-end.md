@@ -1,5 +1,50 @@
 # Research - Front-End Development
 
+## Inhoudsopgave
+
+https://github.com/YaraPrins/blok-tech/wiki/research-front-end#es5---es6-en-later
+
+- [Week 1](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#week-1)
+  - [ES5 - ES6 en later](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#es5---es6-en-later)
+    - [Geschiedenis van ECMAScript](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#geschiedenis-van-escmascript)
+    - [TC39](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#tc39)
+    - [ES Versions](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#tc39)
+    - [Herkomst van de naam JavaScript](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#herkomst-van-de-naam-javascript)
+    - [Backwards & Forwards Compatibility](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#backwards--forwards-compatibility)
+  - [ES6 JavaScript Features](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#es6-javascript-features) 
+    - [Var, let & Const](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#var-let--const)
+  - [JS Values, Types en Operators](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#js-values-types-en-operators)
+    - [Arithmetic | Rekenkunde](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#arithmetic--rekenkunde)
+    - [Strings](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#strings)
+    - [Boolean waardes](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#boolean-waardes)
+    - [Logical Operator](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#logical-operators)
+    - [Lege waardes](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#lege-waardes)
+    - [Automatic type conversion](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#automatic-type-conversion)
+  - [Progressive Enhancement](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#progressive-enhancement)
+  - [JavaScript Data Types](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#javascript-data-types)
+
+- [Week 2](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#week-2)
+  - [De Dom](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#de-dom)
+  - [Events](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#events)
+  - [Web APIs](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#web-apis)
+
+- [Week 3](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#week-3)
+  - [Coding Principles](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#coding-principles)
+  - [Clean Code](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#clean-code)
+    - [Variabelen](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#variabelen)
+    - [Functions](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#functions)
+    - [Kiss - Dry](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#kiss---dry)
+  - [Scope & Hoisting](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#scope--hoisting)
+    - [Scope](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#scope)
+    - [Hoisting](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#hoisting)
+  - [Object Literals](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#object-literals)
+  - [Progressive Enhancement: What It Is, And How To Use It?](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#object-literals)
+
+- [Week 4](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#week-4)
+  - [Asynchronous JavaScript](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#asynchronous-javascript)
+  - [JavaScript Promises](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#javascript-promises)
+  - [Async and Await](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#async-and-await)
+
 ## Week 1
 
 ### ES5 - ES6 en later
@@ -230,7 +275,7 @@ Om het standaard gedrag van een event tegen te gaan, kan er gebruik gemaakt word
 
 >
 > "Een web API is een Application Programming Interface voor een web server of een web browser. Het is een concept van web development, wat vaak gelimiteerd is tot de client-side van de web applicatie" 
-> -- Wikipedia
+> \- Wikipedia
 >
 
 
@@ -423,10 +468,10 @@ Ook kan je een object literal in een object literal zetten.
 Progressive Enhancement (PE) is het principe van het te beginnen met een ijzersterke basis, en daar dingen aan toevoegen die de User Experience (UX) verbeterd (enhancen), als je weet dat user-agents* die verbeteringen aankunnen.
 
 >
-> -* 
+> \* 
 > "any software, acting on behalf of a user, which "retrieves, renders and facilitates end-user interaction with Web content"
 >
-> -- Wikipedia contributors. (2004, 25 februari). User agent. Wikipedia. Geraadpleegd op 4 april 2022, van https://en.wikipedia.org/wiki/User_agent
+> \- Wikipedia contributors. (2004, 25 februari). User agent. Wikipedia. Geraadpleegd op 4 april 2022, van https://en.wikipedia.org/wiki/User_agent
 >
 
 PE is eigenlijk het tegenovergestelde van Graceful Degradation (GD), in de zin van dat GD gaat van complex naar simplistisch, terwijl PE van simplistisch naar complex gaat.
