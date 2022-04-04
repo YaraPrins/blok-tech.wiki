@@ -228,7 +228,10 @@ Om het standaard gedrag van een event tegen te gaan, kan er gebruik gemaakt word
 
 ### Web APIs
 
-"Een web API is een Application Programming Interface voor een web server of een web browser. Het is een concept van web development, wat vaak gelimiteerd is tot de client-side van de web applicatie" - Wikipedia
+>
+> "Een web API is een Application Programming Interface voor een web server of een web browser. Het is een concept van web development, wat vaak gelimiteerd is tot de client-side van de web applicatie" 
+> - Wikipedia
+>
 
 
 Application Programming Interfaces (API's) zijn constructs die in programmeertalen beschikbaar worden gesteld, om developers in staat te stellen makkelijker complexe functionaliteit te maken. Ze halen abstracte, complexere code van je weg en geven daar makkelijker te gebruiken syntax voor in de plaats.
