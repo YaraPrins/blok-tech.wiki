@@ -40,6 +40,8 @@
 - [Week 4](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#week-4)
   - [Asynchronous JavaScript](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#asynchronous-javascript)
   - [JavaScript Promises](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#javascript-promises)
+    - [De basis terminology van een Promise](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#de-basis-terminology-van-een-promise)
+    - [Syntax van een Promise](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#syntax-van-een-promise)
   - [Async and Await](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#async-and-await)
 
 ## Week 1
