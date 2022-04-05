@@ -666,6 +666,12 @@ Als laatste heb je ook nog iets als de `.finally()` methode, wat altijd werkt! H
 
 ### Async and Await
 
+Toen promises in JavaScript kwamen met ES6, loste promises een probleem op van asynchrone code (de callback hell). Maar, met promises kwamen er ook complexiteit mee, en ook syntax complexiteit. 
+
+Om de syntax van promises duidelijker te maken (door het synchroon te laten lijken en het zogenaamde 'promise chaining' tegen te gaan), kwamen ze in ES8 (ES2017) met Async & Await. Met Async en Await hebben we eigenlijk geen nieuwe functionaliteiten. Het is een andere manier om een asynchrone functie te schrijven die een promise returned. Het maakt dingen makkelijker te volgen. 
+
+
+
 > bronnen
 >
 > AggregateError - JavaScript | MDN. (2022, 4 februari). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AggregateError
