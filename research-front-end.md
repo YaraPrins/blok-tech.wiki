@@ -591,18 +591,24 @@ Het format van callbacks (callback hell) en het format van promises zien verschi
 
 Een promise in JavaScript lijkt eigenlijk op een belofte (promise) in het echte leven. Je verbindt je aan iets door te zeggen: "Ik beloof iets te doen", en die belofte heeft dan twee resultaten: De belofte is vervuld, het is opgelost, of die belofte is mislukt en wordt afgewezen.
 
-Heel simpel gekeken, zijn promises een beetje hetzelfde als event listeners, behalve dat:
+De life cycle van een promise ziet er als volgt uit (ik ga hieronder dieper in op wat de termen betekenen):
 
-- Een promise kan alleen één keer geslaagd zijn of gefaald. Het kan niet twee keer falen, en niet twee keer slagen. Het kan ook niet switchen van geslaagd naar gefaald en vice versa.
-- Als een promise geslaagd of gefaald is, en je voegt later een geslaagd/gefaald callback toe, zal de correcte callback gecalled worden, ook al heeft het event al eerder plaats genomen.
+<img src="https://user-images.githubusercontent.com/27287809/161767954-8604e00d-92a4-45b5-a7f6-a90ae977838e.png" width="200"/>
+
+>
+> bron afbeeldingen
+> 
+> Shaheb, J. (2021, 2 juni). JavaScript Async/Await Tutorial – Learn Callbacks, Promises, and Async/Await in JS by Making Ice Cream. freeCodeCamp.Org. Geraadpleegd op 5 april 2022, van https://www.freecodecamp.org/news/javascript-async-await-tutorial-learn-callbacks-promises-async-await-by-making-icecream/
+>
+
 
 #### De basis terminology van een Promise
 
 Een promise kan zijn:
 
+- **pending** \- Nog niet voldaan of afgewezen
 - **fulfilled** \- De actie die gerelateerd is aan de promise is geslaagd
 - **rejected** \- De actie die gerelateerd is aan de promise is gefaald
-- **pending** \- Nog niet voldaan of afgewezen
 - **settled** \- Voldaan of afgewezen
 
 #### Syntax van een Promise
@@ -617,6 +623,7 @@ let p = new Promise((resolve, reject) => {
   }
 })
 ```
+
 >
 > bron code
 >
@@ -631,14 +638,45 @@ In de `resolve` en `reject` kunnen we alles wat we willen mee geven, maar in dit
 
 In de code hierboven zal je altijd een `succes` terug krijgen, aangezien 1 + 1 altijd 2 is. Maar, als je de waarde van `a` veranderd (naar bijvoorbeeld `a = 1 + 2`), zal het altijd gaan naar `failed`.
 
+Je kan promises gebruiken door iets anders te doen als de promise `resolved` of `rejected` is.
 
+Als je iets wilt doen wanneer de promise `resolved` is, kan je gebruik maken van de `.then()` methode. Als je iets wilt doen wanneer de promise `rejected` is, kan je gebruik maken van de `.catch()` methode.
+
+Met `.then()` kan je dus iets doen _nadat_ de promise resolved is. Je kan bijvoorbeeld een bericht versturen in `.then()` met:
+
+```
+p.then((message) => {
+ console.log('This is in then then ' + message)
+}).catch((message) => {
+ console.log('This is the catch ' + message)
+})
+``` 
+
+>
+> bron code
+>
+> Web Dev Simplified. (2019, 17 januari). JavaScript Promises In 10 Minutes. YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=DHvZLI7Db8E&feature=youtu.be
+>
+
+Je kan `.then()` aan elkaar linken (chainen), dus wanneer de promised resolved is, doe dan dit, dan dit, dan dit, dan dit, etc. tot het een `.catch()` tegenkomt. Met de `.catch()` methode kan je als de promise rejected is (bijvoorbeeld een error message). 
+
+Als je meerdere promises tegelijkertijd wil laten draaien, kan je ook iets doen met `Promise.all`, `Promise.any` en `Promise.race`. Je kan namelijk met `Promise.all` iets laten returnen (in de vorm van een array), als alle promises resolved zijn. Met `Promise.any` maar het niet uit welke, zolang er maar één promise resolved is. Als er géén promises resolved zijn (en dus allemaal rejected), is de returende promise rejected met een `AggregateError` (meerdere errors in één). Met `Promise.race`, kan je iets returnen, zodra er één van de promises resolved of rejected is.
+
+Als laatste heb je ook nog iets als de `.finally()` methode, wat altijd werkt! Het maakt met die methode dus niet uit of de promise resolved of rejected is.
 
 ### Async and Await
 
-
 > bronnen
 >
+> AggregateError - JavaScript | MDN. (2022, 4 februari). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AggregateError
+>
 > Introducing asynchronous JavaScript - Learn web development | MDN. (z.d.). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing
+>
+> Promise.any() - JavaScript | MDN. (2022, 15 maart). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/any
+>
+> Promise.race() - JavaScript | MDN. (2021, 20 juli). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race
+>
+> Shaheb, J. (2021, 2 juni). JavaScript Async/Await Tutorial – Learn Callbacks, Promises, and Async/Await in JS by Making Ice Cream. freeCodeCamp.Org. Geraadpleegd op 5 april 2022, van https://www.freecodecamp.org/news/javascript-async-await-tutorial-learn-callbacks-promises-async-await-by-making-icecream/
 >
 > Web Dev Simplified. (2018, 27 december). Asynchronous Vs Synchronous Programming. YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=Kpn2ajSa92c&feature=youtu.be
 >
