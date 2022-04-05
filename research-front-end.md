@@ -675,11 +675,71 @@ Async & Await wordt daarom ook wel een "syntactic sugar"* genoemd.
 >
 > \* 
 >
-> "...syntax within a programming language that is designed to make things easier to read or to express. It makes the language "sweeter" for human use: things can be expressed more clearly, more concisely, or in an alternative style that some may prefer."
+> "... a syntax within a programming language that is designed to make things easier to read or to express. It makes the language "sweeter" for human use: things can be expressed more clearly, more concisely, or in an alternative style that some may prefer."
 >
 > \- Wikipedia
 >
 
+Je schrijft een async/await code door voor de functie naam `async` te zetten, en voor het gene wat je wilt returnen `await` te zetten. Bijvoorbeeld:
+
+```
+const doSomethingAsync = () => {
+  return new Promise(resolve => {
+    setTimeout(() => resolve('I did something'), 3000)
+  })
+}
+
+const doSomething = async () => {
+  console.log(await doSomethingAsync())
+}
+
+console.log('Before')
+doSomething()
+console.log('After')
+
+\\ Uitkomst:
+\\
+\\ Before
+\\ After
+\\ I did something
+```
+
+>
+> Bron code
+>
+> NodeJS Contributers. (z.d.). Modern Asynchronous JavaScript with Async and Await. NodeJS. Geraadpleegd op 5 april 2022, van https://nodejs.dev/learn/modern-asynchronous-javascript-with-async-and-await
+>
+
+In het stuk code hierboven zie je bij de uitkomst dat 'before' en 'after' eerst geladen worden en dan pas 'I did something'. Dit is omdat 'I did something' wordt gereturned in de async functie `doSomething()` In deze functie wordt met het keyword `async` laten weten dat het een asynchrone functie is, en zegt hij in die functie dat hij moet wachten met returnen, tot dat `doSomethingAsync()` gereturned is, die zelf een `setTimeout()` van 3 seconden heeft.
+
+Daarom worden eerst 'before' en 'after' gereturned, en daarna (dus na 3 seconden), pas de `doSomething()` functie.
+
+Een ander voorbeeld (met vergelijking tussen een normale asynchrone code met `.then()` en een async/await) is:
+
+```
+fetch('https://restcountries.eu/rest/v2/all')
+  .then(response => {
+    return response.json()
+  }).then(json => {
+  console.log(json)
+  }).catch(err => {
+  console.log('errors: ' + err.message)
+})
+
+
+\\ Hier een normale `.then()` code
+\\ Je fetched hier iets van de countries API
+\\ Wanneer die klaar is voer je een functie uit met .then()
+\\ Wanneer die klaar is voer je een functie uit met .then()
+\\ Wanneer er een error is voert hij de .catch uit
+```
+
+Om dit ze schrijven naar een async/await functie 
+
+```
+
+
+```
 
 
 > bronnen
@@ -687,6 +747,8 @@ Async & Await wordt daarom ook wel een "syntactic sugar"* genoemd.
 > AggregateError - JavaScript | MDN. (2022, 4 februari). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AggregateError
 >
 > Introducing asynchronous JavaScript - Learn web development | MDN. (z.d.). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing
+>
+> NodeJS Contributers. (z.d.). Modern Asynchronous JavaScript with Async and Await. NodeJS. Geraadpleegd op 5 april 2022, van https://nodejs.dev/learn/modern-asynchronous-javascript-with-async-and-await
 >
 > Promise.any() - JavaScript | MDN. (2022, 15 maart). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/any
 >
