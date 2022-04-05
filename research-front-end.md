@@ -670,6 +670,16 @@ Toen promises in JavaScript kwamen met ES6, loste promises een probleem op van a
 
 Om de syntax van promises duidelijker te maken (door het synchroon te laten lijken en het zogenaamde 'promise chaining' tegen te gaan), kwamen ze in ES8 (ES2017) met Async & Await. Met Async en Await hebben we eigenlijk geen nieuwe functionaliteiten. Het is een andere manier om een asynchrone functie te schrijven die een promise returned. Het maakt dingen makkelijker te volgen. 
 
+Async & Await wordt daarom ook wel een "syntactic sugar"* genoemd.
+
+>
+> \* 
+>
+> "...syntax within a programming language that is designed to make things easier to read or to express. It makes the language "sweeter" for human use: things can be expressed more clearly, more concisely, or in an alternative style that some may prefer."
+>
+> \- Wikipedia
+>
+
 
 
 > bronnen
