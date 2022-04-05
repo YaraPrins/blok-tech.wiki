@@ -508,7 +508,22 @@ Als de synchrone functie lang duurt, is het niet alleen vervelend voor de gebrui
 
 Dit willen we natuurlijk anders, we een langedurige operation kunnen starten door een functie te callen, wanneer we de functie (en dus daarmee de operation) starten willen we gelijk een return krijgen, zodat ons programma nog steeds beschikbaar is voor andere events, en we willen graag op de hoogte gehouden worden van de resultaten van de operation, wanneer het uiteindelijk klaar is.
 
-Wat hierboven is beschreven, kunnen we goed doen met asynchrone functies. Event handlers zijn eigenlijk ook een vorm van asynchrone functies: je geeft een functie mee (de event handler), die gecalled gaat worden, niet meteen, maar wanneer het event gebeurd. Als 'het event' de 'de asynchrone operation is klaar' is, dan kan je dat gebruiken om de gebruiker op de hoogte te stellen van het resultaat van de asynchrone functie call.
+Wat hierboven is beschreven, kunnen we goed doen met asynchrone functies.
+>
+> Synchrone code, regel per regel, van boven naar onder tot het klaar is (single-threaded).
+> Asynchrone code, regel per regel, van boven naar onder tot het een asynchrone operation tegen komt, en die uitvoert op een aparte 'zijdraad' (multi-threaded), terwijl hij doorgaat met de volgende code. Dit doet het voor elke asynchrone operation die hij tegenkomt. 
+>
+
+<img src="https://user-images.githubusercontent.com/27287809/161752132-b74af52b-8212-4ebd-a8ac-9709f596f227.png" width="300"/>
+<img src="https://user-images.githubusercontent.com/27287809/161752184-9e8168d4-5dc0-454e-ae5c-f796025cae4e.png" width="300"/>
+
+>
+> bron afbeeldingen
+> 
+> Shaheb, J. (2021, 2 juni). JavaScript Async/Await Tutorial – Learn Callbacks, Promises, and Async/Await in JS by Making Ice Cream. freeCodeCamp.Org. Geraadpleegd op 5 april 2022, van https://www.freecodecamp.org/news/javascript-async-await-tutorial-learn-callbacks-promises-async-await-by-making-icecream/
+>
+
+Event handlers zijn eigenlijk ook een vorm van asynchrone functies: je geeft een functie mee (de event handler), die gecalled gaat worden, niet meteen, maar wanneer het event gebeurd. Als 'het event' de 'de asynchrone operation is klaar' is, dan kan je dat gebruiken om de gebruiker op de hoogte te stellen van het resultaat van de asynchrone functie call.
 
 Een event handler is een bepaald type `callback`. Een callback is eigenlijk gewoon een functie die wordt doorgegeven aan een andere functie, met de verwachting dat de callback gecalled wordt op de juiste tijd. Callbacks waren eerst de belangrijkste manier om asynchrone functies te implementeren in JavaScript. Maar, een callback gebaseerde code kan moeilijk te begrijpen zijn wanneer de callback zelf een functie moet callen die een callback accepteerd. Moeilijk, ja ik weet het. Ik moest die zin ook drie keer lezen voordat ik hem een beetje begreep haha!
 
@@ -561,6 +576,61 @@ Dit zijn ook de redenen waarom moderne asynchrone API's geen gebruik maken van c
 
 ### JavaScript Promises
 
+Het format van callbacks (callback hell) en het format van promises zien verschillend uit:
+
+<img src="https://user-images.githubusercontent.com/27287809/161752765-1a03bb21-0259-49f5-9e48-c7dabb64dd6c.png" width="300"/>
+<img src="https://user-images.githubusercontent.com/27287809/161752813-73895022-f3aa-4623-b057-9d2c1c18c13f.png" width="300"/>
+
+>
+> bron afbeeldingen
+> 
+> Shaheb, J. (2021, 2 juni). JavaScript Async/Await Tutorial – Learn Callbacks, Promises, and Async/Await in JS by Making Ice Cream. freeCodeCamp.Org. Geraadpleegd op 5 april 2022, van https://www.freecodecamp.org/news/javascript-async-await-tutorial-learn-callbacks-promises-async-await-by-making-icecream/
+>
+
+Een promise in JavaScript lijkt eigenlijk op een belofte (promise) in het echte leven. Je verbindt je aan iets door te zeggen: "Ik beloof iets te doen", en die belofte heeft dan twee resultaten: De belofte is vervuld, het is opgelost, of die belofte is mislukt en wordt afgewezen.
+
+Heel simpel gekeken, zijn promises een beetje hetzelfde als event listeners, behalve dat:
+
+- Een promise kan alleen één keer geslaagd zijn of gefaald. Het kan niet twee keer falen, en niet twee keer slagen. Het kan ook niet switchen van geslaagd naar gefaald en vice versa.
+- Als een promise geslaagd of gefaald is, en je voegt later een geslaagd/gefaald callback toe, zal de correcte callback gecalled worden, ook al heeft het event al eerder plaats genomen.
+
+#### De basis terminology van een Promise
+
+Een promise kan zijn:
+
+- **fulfilled** \- De actie die gerelateerd is aan de promise is geslaagd
+- **rejected** \- De actie die gerelateerd is aan de promise is gefaald
+- **pending** \- Nog niet voldaan of afgewezen
+- **settled** \- Voldaan of afgewezen
+
+#### Syntax van een Promise
+
+```
+let p = new Promise((resolve, reject) => {
+  let a = 1 + 1
+  if (a == 2) {
+    resolve('success')
+  } else {
+    reject('failed')
+  }
+})
+```
+>
+> bron code
+>
+> Web Dev Simplified. (2019, 17 januari). JavaScript Promises In 10 Minutes. YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=DHvZLI7Db8E&feature=youtu.be
+>
+
+Hierboven zie je dat we een nieuwe variabelen `p` hebben aangemaakt, en die de waarde hebben gegeven van een nieuwe promise. Deze promise object krijgt een parameter  mee, wat een functie is, en deze functie krijgt twee parameters mee. Een `resolve` en een `reject`.
+
+In de functie (de parameter van de promise object), moeten we zeggen wat de promise precies is. We maken hier een variabelen aan genaamd `a`, waar we zeggen dat `a = 1 + 1`. Als `a` gelijk staat aan 2, moet de resolve afgaan (je krijgt dan een 'succes'), maar anders (als `a` niet gelijk staat aan 2), moet de reject af gaan ('failed').
+
+In de `resolve` en `reject` kunnen we alles wat we willen mee geven, maar in dit geval hebben we een string er in gezet met het bericht "succes" of "failed".
+
+In de code hierboven zal je altijd een `succes` terug krijgen, aangezien 1 + 1 altijd 2 is. Maar, als je de waarde van `a` veranderd (naar bijvoorbeeld `a = 1 + 2`), zal het altijd gaan naar `failed`.
+
+
+
 ### Async and Await
 
 
@@ -568,7 +638,7 @@ Dit zijn ook de redenen waarom moderne asynchrone API's geen gebruik maken van c
 >
 > Introducing asynchronous JavaScript - Learn web development | MDN. (z.d.). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing
 >
+> Web Dev Simplified. (2018, 27 december). Asynchronous Vs Synchronous Programming. YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=Kpn2ajSa92c&feature=youtu.be
 >
-> 
->
+> Web Dev Simplified. (2019, 17 januari). JavaScript Promises In 10 Minutes. YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=DHvZLI7Db8E&feature=youtu.be
 >
