@@ -4,40 +4,39 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
 
 ## Inhoudsopgave
 - [Week 1]()
-  - []()
-    - []()
-    - []()
-  - []() 
-    - []()
-  - []()
-    - []()
+  - [Node.js]()
+  - [NPM]() 
+  - [Modules]()
+  - [(dev)Dependencies]()
+  - [Versioning]()
 
 - [Week 2]()
-  - []()
-    - []()
-    - []()
-  - []() 
-    - []()
-  - []()
-    - []()
+  - [Routing]()
+  - [Static Files]() 
+  - [Templating & Templating Engines]()
+    - [Dynamic Info]()
+    - [Partials]()
+  - [Request, Response & Headers]()
+  - [Express]()
+  - [Middleware]()
+  - [Routes & Route Parameters]()
+    - [req.params]()
 
 - [Week 3]()
-  - []()
-    - []()
-    - []()
-  - []() 
-    - []()
-  - []()
-    - []()
+  - [HTTP]()
+  - [URL]()
+  - [Status Codes & Message]()
+  - [(Request) Methods]() 
+  - [Slug]()
+  - [Body]()
+  - [Body-Parser & Multer]()
+  - [Database (MongoDB)]()
+    - [Connecting to MongoDB]()
 
 - [Week 4]()  
-  - []()
-    - []()
-    - []()
-  - []() 
-    - []()
-  - []()
-    - []()
+  - [SQL & NoSQL]()
+  - [Data modelling]()
+  - [Crud]()
 
 ## Week 1
 
@@ -68,8 +67,6 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
 ### Express
 
 ### Middleware
-
-### (Request) Methods
 
 ### Routes & Route Parameters
 
