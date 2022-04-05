@@ -498,7 +498,77 @@ De derde laag is de JavaScript. Dit zorgt ervoor dat user-agents die er gebruik 
 
 ### Asynchronous JavaScript
 
+Asynchroon programmeren is een techniek waarmee het mogelijk is voor jouw programma om een mogelijk langdurige taak te starten, en dan in plaats van te moeten wachten tot die taak klaar is, in staat zijn om door te gaan met reageren op andere events terwijl die taak bezig is. Wanneer die taak compleet is, krijgt je programma een resultaat te zien.
+
+Veel functies van browsers kunnen mogelijk een lange tijd duren en zijn asynchroon: HTTP request doen met `fetch()`, toegang krijgen van de camera of microfoon van de gebruiker met `getUserMedia()`, of vragen of de gebruiker bestanden wilt selecteren met `showOpenFilePicker()`.
+
+Met synchroon programmeren wordt er één regel per keer gekeken wat er gedaan moet worden, en de volgende regel wordt pas gelezen als de vorige klaar is. Dit omdat iedere regel afhangt van het werk dat er gedaan is in de vorige regels.
+
+Als de synchrone functie lang duurt, is het niet alleen vervelend voor de gebruiker aangezien het een aantal seconden kan duren voordat je een response terug krijgt, maar ook erg onpraktisch. Terwijl de functie bezig is, is het programma volledig unresponsive. De gebruiker kan niets typen, klikken of iets anders doen.
+
+Dit willen we natuurlijk anders, we een langedurige operation kunnen starten door een functie te callen, wanneer we de functie (en dus daarmee de operation) starten willen we gelijk een return krijgen, zodat ons programma nog steeds beschikbaar is voor andere events, en we willen graag op de hoogte gehouden worden van de resultaten van de operation, wanneer het uiteindelijk klaar is.
+
+Wat hierboven is beschreven, kunnen we goed doen met asynchrone functies. Event handlers zijn eigenlijk ook een vorm van asynchrone functies: je geeft een functie mee (de event handler), die gecalled gaat worden, niet meteen, maar wanneer het event gebeurd. Als 'het event' de 'de asynchrone operation is klaar' is, dan kan je dat gebruiken om de gebruiker op de hoogte te stellen van het resultaat van de asynchrone functie call.
+
+Een event handler is een bepaald type `callback`. Een callback is eigenlijk gewoon een functie die wordt doorgegeven aan een andere functie, met de verwachting dat de callback gecalled wordt op de juiste tijd. Callbacks waren eerst de belangrijkste manier om asynchrone functies te implementeren in JavaScript. Maar, een callback gebaseerde code kan moeilijk te begrijpen zijn wanneer de callback zelf een functie moet callen die een callback accepteerd. Moeilijk, ja ik weet het. Ik moest die zin ook drie keer lezen voordat ik hem een beetje begreep haha!
+
+Dit is wel een veel voorkomende situatie, als je bijvoorbeeld een operation moet uitvoeren dat opgedeeld is in een reeks van asynchrone functies. 
+
+Bijvoorbeeld in deze operation:
+
+```
+function doStep1(init, callback) {
+  const result = init + 1;
+  callback(result);
+}
+
+function doStep2(init, callback) {
+  const result = init + 2;
+  callback(result);
+}
+
+function doStep3(init, callback) {
+  const result = init + 3;
+  callback(result);
+}
+
+function doOperation() {
+  doStep1(0, result1 => {
+    doStep2(result1, result2 => {
+      doStep3(result2, result3 => {
+        console.log(`result: ${result3}`);
+      });
+    });
+  });
+
+}
+
+doOperation();
+```
+
+>
+> bron code:
+> 
+> Introducing asynchronous JavaScript - Learn web development | MDN. (z.d.). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing
+>
+
+
+Omdat we callbacks callen in een callback, kan dit een diep geneste code worden (kijk maar bij `doOperations()`). Dit is veel lastiger om te lezen en te debuggen. Dit wordt ook wel een "callback hell" of "pyramid of doom" genoemd.
+
+Als we callbacks op deze manier nesten, kan het ook lastig zijn om met errors om te gaan. Je moet namelijk vaak error oplossen op elk level van de "pyramide", in plaats alleen op het hoogste level.
+
+Dit zijn ook de redenen waarom moderne asynchrone API's geen gebruik maken van callbacks, maar in plaats daarvan is de basis van asynchroon programmeren in JavaScript de `promise`.
+
 ### JavaScript Promises
 
 ### Async and Await
 
+
+> bronnen
+>
+> Introducing asynchronous JavaScript - Learn web development | MDN. (z.d.). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing
+>
+>
+> 
+>
+>
