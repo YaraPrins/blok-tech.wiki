@@ -727,24 +727,62 @@ fetch('https://restcountries.eu/rest/v2/all')
 })
 
 
-\\ Hier een normale `.then()` code
+\\ Hier een normale promise `.then()` chain code
 \\ Je fetched hier iets van de countries API
 \\ Wanneer die klaar is voer je een functie uit met .then()
 \\ Wanneer die klaar is voer je een functie uit met .then()
 \\ Wanneer er een error is voert hij de .catch uit
 ```
 
-Om dit ze schrijven naar een async/await functie 
+Om dit te schrijven naar een async/await functie zal het er zo uitzien:
 
 ```
+async function getData() {
+  const response = await fetch('https://restcountries.eu/rest/v2/all')
+  const data = await response.json()
+  return data
+}
 
-
+getData()
 ```
 
+oke... we hebben het omgeschreven naar een async/await functie, maar hoe zit dat dan met errors?
+
+dit kan je doen door je `await` code te wrappen in een `try` statement, en je error message te wrappen in een `catch` statement.
+
+Het voorbeeld van hierboven zal er dan zo uitzien:
+
+```
+async function getData() {
+  try {
+    const response = await fetch('https://restcountries.eu/rest/v2/all')
+    const data = await response.json()
+    return data
+  } catch (err) {
+    console.log(err)
+  }
+}
+
+getData()
+```
+
+>
+> bron code
+> 
+> Code with Ania Kubów. (2021, 29 augustus). Part 5: Async and Await. YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=2MJnTmoAdwI&feature=youtu.be
+>
+
+Op deze manier zeg je dat het een asynchrone functie is, moet wachten met het geven van de waarde aan de const, nadat het gene na de await klaar is, en dat die moet proberen om de promises te resolven (`try`). In het geval van de eerst zal het dus zijn, wacht met het geven van een waarde aan `const response`, tot de `fetch` klaar is.
+
+Als er ergens tijdens het proberen met `try` er een error op de try code komt, laat dan de `catch` afgaan met de error message. De statements`try` en `catch` komen altijd gepaard met elkaar.
 
 > bronnen
 >
 > AggregateError - JavaScript | MDN. (2022, 4 februari). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AggregateError
+>
+> Code with Ania Kubów. (2021, 29 augustus). Part 5: Async and Await. YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=2MJnTmoAdwI&feature=youtu.be
+>
+> Dev Ed. (2020, 28 maart). Async Javascript Tutorial For Beginners (Callbacks, Promises, Async Await). YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=_8gHHBlbziw&feature=youtu.be
 >
 > Introducing asynchronous JavaScript - Learn web development | MDN. (z.d.). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing
 >
@@ -756,7 +794,11 @@ Om dit ze schrijven naar een async/await functie
 >
 > Shaheb, J. (2021, 2 juni). JavaScript Async/Await Tutorial – Learn Callbacks, Promises, and Async/Await in JS by Making Ice Cream. freeCodeCamp.Org. Geraadpleegd op 5 april 2022, van https://www.freecodecamp.org/news/javascript-async-await-tutorial-learn-callbacks-promises-async-await-by-making-icecream/
 >
+> try. . .catch - JavaScript | MDN. (2022, 11 maart). MDN Web Docs. Geraadpleegd op 5 april 2022, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try. . .catch
+>
 > Web Dev Simplified. (2018, 27 december). Asynchronous Vs Synchronous Programming. YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=Kpn2ajSa92c&feature=youtu.be
 >
-> Web Dev Simplified. (2019, 17 januari). JavaScript Promises In 10 Minutes. YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=DHvZLI7Db8E&feature=youtu.be
+> Web Dev Simplified. (2019a, 17 januari). JavaScript Promises In 10 Minutes. YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=DHvZLI7Db8E&feature=youtu.be
 >
+> Web Dev Simplified. (2019b, 9 februari). JavaScript Async Await. YouTube. Geraadpleegd op 5 april 2022, van https://www.youtube.com/watch?v=V_Kr9OSfDeU&feature=youtu.be
+> 
