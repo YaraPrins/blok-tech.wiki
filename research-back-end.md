@@ -11,6 +11,7 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
     - [Updaten en taken uitvoeren](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#updaten-en-taken-uitvoeren)
   - [Modules](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#modules)
   - [Versioning](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#versioning)
+  - [Server opstarten met Express]()
 
 - [Week 2](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#week-2)
   - [Routing](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#routing)
@@ -97,7 +98,7 @@ Het downloaden van een package maakt in een `package.json` bestand automatisch e
 Je kan packages op verschillende manieren installeren, zoals met `--save-dev` ( `-D`), `--no-save`, `--save-optional` (`-O`) of `--no-optional`.
 
 >
-> Ook is er een optie om de package globaal op je computer te installeren, met `npm install -g <naam-module>`. 
+> Ook is er een optie om de package globaal op je computer te installeren, met `npm install -g <naam-module>`. Deze globale package komt daarom dus ook niet in je node_modules ze staan. 
 > Een package zou globaal geïnstalleerd moeten worden als het van een uitvoerbaar command voorziet, dat je kan uitvoeren in de Command Line Interface, en herbruikbaar is voor verschillende projecten.
 >
 
@@ -134,6 +135,24 @@ een goed voorbeeld is bijvoorbeeld dit:
 Het handige van dit voor jezelf, is dat je je code op kan delen in verschillende pakketjes, en deze dus kan exporteren en ergens anders weer hergebruiken. Zo blijft je code structuur geordend en raak jij zelf dus niet in de war als je vele regels aan code gaat schrijven. De andere reden om dit te gebruiken is dus vanwege het hergebruiken van andermans code, zodat jij dit zelf niet meer hoeft te doen - scheelt jou weer tijd!
 
 ### Versioning
+
+Bij het installeren van packages met NPM, die dan in je (dev)Dependencies komen te staan, komen ook nummers achter de naam van de package. Deze nummers worden ookwel _semver_ (semantic versioning) genoemd, en zijn het versienummer van die package.
+
+Versie nummers worden als volgt opgebouwd:
+
+"version": "^2.5.1", waarbij het eerste getal van die reeks (2), de _major_ update is, de middelste (5) de _minor_ update is, en de laatste (1) de _patch_ update.
+
+De `^` in die reeks houdt in dat het "die versie of later" moet zijn.
+
+Major updates houden in dat je iets toevoegt wat wellicht dingen kan breken, een grote verandering, het veranderd de API wat niet backwards-compatible is.
+
+Minor updates houden in dat je een nieuwe functionaliteit toevoegt, wat niets breekt, maar dus een nieuwe feature is voor je project.
+
+Patch updates houden in dat je geen nieuwe functionaliteiten toevoegt, het breekt niets, maar is bijvoorbeeld een kleine bug fix. 
+
+Elke keer als je een update doet, gaat het getal wat bij de update hoort omhoog met 1.
+
+### Server opstarten met Express
 
 ## Week 2
 
