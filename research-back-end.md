@@ -4,7 +4,7 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
 
 ## Inhoudsopgave
 - [Week 1](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#week-1)
-  - [Front-End vs Back-End]()
+  - [Front-End vs Back-End](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#front-end-vs-back-end)
   - [Node.js](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#nodejs)
   - [NPM](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#npm) 
   - [Modules](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#modules)
