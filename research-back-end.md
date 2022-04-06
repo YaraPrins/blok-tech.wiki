@@ -8,7 +8,7 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
   - [Node.js](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#nodejs)
   - [NPM](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#npm) 
     - [(dev)Dependencies](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#devdependencies)
-    - [Updaten en taken uitvoeren]()
+    - [Updaten en taken uitvoeren](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#updaten-en-taken-uitvoeren)
   - [Modules](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#modules)
   - [Versioning](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#versioning)
 
