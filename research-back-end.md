@@ -273,8 +273,6 @@ Templating Engines zorgen ervoor dat je een statische template bestand in je app
 
 ### Routes & Route Parameters
 
-#### req.params
-
 Je kan ook dynamisch een bepaalde route meegeven, als je bijvoorbeeld voor veel verschillende pagina's een route wilt aanmaken wat eigenlijk dezelfde pagina is met andere informatie. Bijvoorbeeld als je detailpagina's wilt aanmaken voor veel verschillende films, je wilt niet voor elke film een aparte route aanmaken. Dit kan simpeler door te werken met _route parameters_. 
 
 Route parameters zijn benoemde URL-segmenten die worden gebruikt om de waarden vast te leggen die zijn opgegeven op hun positie in de URL.
@@ -282,6 +280,8 @@ Route parameters zijn benoemde URL-segmenten die worden gebruikt om de waarden v
 Bijvoorbeeld:
 
 Dit kan je doen door bij de route `/home/:<naam>`, mee te geven, waarbij <naam> zelf gekozen kan zijn (bijvoorbeeld `/:id`, of `/:username`).
+
+#### req.params
 
 Je kan deze route parameter vervolgens accessen door middel van `req.params.<naam-parameter>` (in het geval van het voorbeeld zou dit dan zijn `req.params.id`.
 
