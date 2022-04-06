@@ -1,1 +1,1 @@
-# JavaScript Client-Side
+# JavaScript Concepts
