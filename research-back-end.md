@@ -11,10 +11,10 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
     - [Updaten en taken uitvoeren](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#updaten-en-taken-uitvoeren)
   - [Modules](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#modules)
   - [Versioning](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#versioning)
-  - [Server opstarten met Express](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#server-opstarten-met-express)
 
 - [Week 2](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#week-2)
   - [Servers](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#servers)
+    - [Server opstarten met Express](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#server-opstarten-met-express)
   - [Routing](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#routing)
   - [Static Files](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#static-files) 
   - [Templating & Templating Engines](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#templating--templating-engines)
@@ -153,7 +153,26 @@ Patch updates houden in dat je geen nieuwe functionaliteiten toevoegt, het breek
 
 Elke keer als je een update doet, gaat het getal wat bij de update hoort omhoog met 1.
 
-### Server opstarten met Express
+## Week 2
+
+### Servers
+
+Zoals eerder gezegd werken we bij Back-End Development aan de "server-side" van JavaScript. Maar, hoe werkt zo'n nou precies?
+
+Je hebt een browser, en deze vraagt iets op (hij doet een request), en gaat dan via wifi / internet kabel, naar een modem, naar een internet kabel naar je provider, en gaat hij over het internet, naar een webserver toe. Deze webserver geeft je een bepaalde response terug. De browser vraagt dus iets op (request) en de server serveert iets terug (response).
+
+<img src="https://user-images.githubusercontent.com/27287809/161983631-c00136fb-af7a-4fd2-b8bb-9552aaf24a51.png" width="600"/>
+
+>
+> Bron afbeelding
+>
+> Rouwhorst, S. (z.d.). Back-End lab 2, 21–22. GitHub. Geraadpleegd op 6 april 2022, van https://github.com/cmda-bt/be-course-21-22/blob/main/slides/be_lab-2_21-22.pdf
+>
+
+Je kan zelf een server schrijven door middel van bijvoorbeeld Express. Express is een framework, een NPM package, die het makkelijker maakt om je server te schrijven.
+
+
+#### Server opstarten met Express
 
 Om een server (die je uiteindelijk kan zien in je browswer) te kunnen opstarten heb je `npm` en `express` nodig. Ik heb hierboven al het een en ander verteld over NPM, en zal hier dus niet te veel bij stil staan. 
 
@@ -194,10 +213,6 @@ Hier staat met `app.get`, dat hij van de variabelen `app` (met de waarde van het
 Het laatste stuk van de code, `app.listen` maakt ook gebruik van een methode van Express, `.listen()`. Deze krijgt ook twee parameters mee, een port waarde (die hier gedeclareerd is als 3000), en een functie. In deze functie wordt er in dit geval iets naar de console verstuurd met `console.log`, waarbij je schrijft: "Example app listening on port 3000". 
 
 Deze 3000 staat niet echt in de code, maar is wel wat er uitkomt als je dit uitvoert. Het stukje van deze code maakt gebruik van zogenaamde `template literals`, en kan je herkennen aan `${}` met tussen de {} een naam van een variabelen. Als deze variabelen dan veranderd, veranderd dit stukje code dus ook gelijk mee (stel je zegt `port = 4000`, dan zegt hij dus ook in de `console.log`: "listening on port 4000").
-
-## Week 2
-
-### Servers
 
 ### Routing
 
