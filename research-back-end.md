@@ -7,8 +7,9 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
   - [Front-End vs Back-End](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#front-end-vs-back-end)
   - [Node.js](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#nodejs)
   - [NPM](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#npm) 
+    - [(dev)Dependencies]()
+    - [Updaten en taken uitvoeren]()
   - [Modules](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#modules)
-  - [(dev)Dependencies](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#devdependencies)
   - [Versioning](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#versioning)
 
 - [Week 2](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#week-2)
@@ -43,13 +44,94 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
 
 ### Front-End vs Back-End
 
+In de wereld van Web Development zijn de talen HTML, CSS en JavaScript onmisbaar. Maar, er is bij JavaScript een verdeling te maken tussen front-end JavaScript, en back-end JavaScript.
+
+Front-end JavaSript richt zich meer op de client-side van de code (code wat de gebruiker, de client, uiteindelijk gaat zien en mee kan interacteren) en back-end JavaScript richt zich op de server-side van de code (code wat de gebruiker niet meteen ziet, en gaat om het communiceren met servers en databases en dergelijke).
+
+Om JavaScript te gebruiken heb je een compiler nodig, wat vaak je webbrowser is. Maar, er zijn ook manieren om JavaScript zonder browsers te kunnen gebruiken, zoals met Node.js
+
 ### Node.js
+
+Node.js is gebouwd op de V8 JavaScript engine van Chrome, en is een non-browser environment die het makkelijker maakt om (bijvoorbeeld) je server te schrijven. Het is een open-source, cross-platform run-time environment voor het uitvoeren van JavaScript code, specifiek voor de server-side kant.
+
+Omdat Node.js op je eigen computer draait, kan je werken met je filesystem en kan je bijvoorbeeld ook bestanden aanmaken. Je kan dus ook als het waren praten met dingen die op je computer staan. Dit kan dus ook bijvoorbeeld je network zijn, je bluetooth, wi-fi, etc.
+
+Je hoeft met Node.js, omdat het een non-browser environment is, niet te werken met de developer tools in je browser, maar kan je werken met de terminal die op je computer staat.
+
+Hieronder een mooi schema te zien met wat verschillen tussen de browser JS en node JS:
+
+<img src="https://user-images.githubusercontent.com/27287809/161957663-c61778a1-289b-4a86-91a2-9d5eb79e8d28.png" width="600"/>
+
+>
+> Bron afbeelding
+>
+> Rouwhorst, S. (z.d.). Back-End lab 1, 21–22. GitHub. Geraadpleegd op 6 april 2022, van https://github.com/cmda-bt/be-course-21-22/blob/main/slides/be_lab-1_21-22.pdf
+>
+
+Je kan dus bijvoorbeeld met JavaScript in de browser dingen ophalen via de DOM (document object model), maar met node kan je dat niet, want er is geen DOM om dingen in op te halen (aangezien je niet in de browser werkt). Andersom, kan je dingen uit je FileSystem ophalen met node, maar niet met de browser.
+
+Het voordeel van het gebruiken van Node.js voor Back-End Development is dat veel developers weten hoe JavaScript werkt, dus als je iets voor de server wilt schrijven, pik je dat snel op omdat je de taal al kent. JavaScript is ook een snelle taal, en is event-based en is ook non-blocking (later meer over die termen). 
+
+Met het installeren van Node.js, komt ook automatisch NPM erbij kijken.
 
 ### NPM
 
+NPM staat voor Node Package Manager en is dus (zoals de naam het al zegt) de package manager voor Node.JS. Je krijgt bij NPM een command line client (ook genaamd npm), en een online database van packages, genaamd de NPM Registry.
+
+Packages (of modules in het Nederlands), kunnen zelf geschreven worden, maar kunnen ook ergens anders vandaan gehaald worden. Deze staan dus allemaal in de NPM Registry.
+
+NPM heeft voor die registry ook hun eigen website genaamd [npmjs.com](https://www.npmjs.com/), en hier kan je ook oneindig veel packages vinden die je met een `npm install` command in je terminal kan downloaden.
+
+De broncode die bij (veel van) die packages hoort staat op GitHub.
+
+In een Node.JS project worden alle packages die gebruikt worden opgeslagen in een `package.json` bestand (die in de root van je project staat), onder de namen `dependency` of `devDependency`.
+
+Om een package te installeren met NPM gebruik je in je terminal de command `npm install <naam-module>`. Als een project een `package.json` bestand heeft, kan je alle packages die daar in staan downloaden via `npm install`.
+
+Het downloaden van een package maakt in een `package.json` bestand automatisch een `node_modules` map aan, als hij niet al bestaat.
+
+(om een package.json bestand aan te maken, gebruik je de commands `npm innit` of `npm init -y` als je alle vragen met ja wilt beantwoorden en dus snel een bestand wilt aanmaken.)
+
+#### (dev)Dependencies
+
+Je kan packages op verschillende manieren installeren, zoals met `--save-dev` ( `-D`), `--no-save`, `--save-optional` (`-O`) of `--no-optional`.
+
+>
+> Ook is er een optie om de package globaal op je computer te installeren, met `npm install -g <naam-module>`. 
+> Een package zou globaal geïnstalleerd moeten worden als het van een uitvoerbaar command voorziet, dat je kan uitvoeren in de Command Line Interface, en herbruikbaar is voor verschillende projecten.
+>
+
+Met `--save-dev` installeert hij de package als _devDependency_, met `--no-save` installeert hij de package, maar voegt hem niet toe aan de _dependencies_ in `package.json`, met `--save-optional` installeert hij de package en voegt hij hem toe in `package.json` onder _optionalDependencies_, en `--no-optional` zorgt het ervoor dat er geen dependencies worden geïnstalleerd die optioneel zijn.
+
+Het verschil tussen _devDependencies_ en _dependencies_ is dat de eerste development tools bevat, zoals een testing library, terwijl de laatste gebundeld is met de app in productie.
+
+Met de _optionalDependencies_ is het zo dat build failures van de dependency er niet voor zorgen dat de installatie zal mislukken.  
+
+#### Updaten en taken uitvoeren
+
+Om packages te updaten kan je de commands `npm update` invoeren om bij iedere package te kijken of er updates beschikbaar zijn, of met `npm update <naam-module>` om voor één specifieke package te kijken.
+
+Om een taak uit te voeren gebruik je het command `npm run <taak-naam>`
+
 ### Modules
 
-### (dev)Dependencies
+Zoals eerder gezegd kunnen packages (modules) gemaakt worden door jouzelf, of door iemand anders. Als ze gemaakt zijn door iemand anders is deze package waarschijnlijk terug te vinden in het [NPM Registry](https://www.npmjs.com/) en kan je deze bekijken en staat er uitgelegd hoe je deze moet installeren en gebruiken.
+
+Over het algemeen, om een package te gebruiken in jouw eigen project (of je eigen package voor verschillende projecten), moet je die package gaan `requiren`. Dit houdt in dat je eigenlijk tegen jouw project zegt, voordat je dit project uitvoert, _moet_ ik deze packages kunnen gebruiken.
+
+Om packages te kunnen laten gebruiken door andere mensen, moet jij dan die package ook exporteren ( met `<module>.exports = sum`), zodat andere hem kunnen requiren (met `const sum = require('./sum.js')`). 
+
+een goed voorbeeld is bijvoorbeeld dit:
+
+<img src="https://user-images.githubusercontent.com/27287809/161970828-63f03bd7-d6fb-4c8a-9a34-488229263aa7.png" width="600"/>
+
+>
+> Bron afbeelding
+>
+> Rouwhorst, S. (z.d.). Back-End lab 1, 21–22. GitHub. Geraadpleegd op 6 april 2022, van https://github.com/cmda-bt/be-course-21-22/blob/main/slides/be_lab-1_21-22.pdf
+>
+
+Het handige van dit voor jezelf, is dat je je code op kan delen in verschillende pakketjes, en deze dus kan exporteren en ergens anders weer hergebruiken. Zo blijft je code structuur geordend en raak jij zelf dus niet in de war als je vele regels aan code gaat schrijven. De andere reden om dit te gebruiken is dus vanwege het hergebruiken van andermans code, zodat jij dit zelf niet meer hoeft te doen - scheelt jou weer tijd!
 
 ### Versioning
 
