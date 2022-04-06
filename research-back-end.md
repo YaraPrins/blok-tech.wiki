@@ -14,6 +14,7 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
   - [Server opstarten met Express](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#server-opstarten-met-express)
 
 - [Week 2](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#week-2)
+  - [Servers](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#servers)
   - [Routing](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#routing)
   - [Static Files](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#static-files) 
   - [Templating & Templating Engines](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#templating--templating-engines)
@@ -168,7 +169,7 @@ const app = express()
 const port = 3000
 ```
 
-Met die eerste regel zeg je dus tegen je `server.js` dat je je code alleen kan gebruiken, als je express hebt geïnstalleerd. Vervolgens geef je met de tweede regel aan de variabelen `app` een bepaalde waarde mee vanuit Express genaamd `express()`, en geef je in de derde regel aan de variabelen `port` een waarde mee van 3000. 
+Met die eerste regel zeg je dus tegen je `server.js` dat je je code alleen kan gebruiken, als je express hebt geïnstalleerd. Vervolgens geef je met de tweede regel aan de variabelen `app` een bepaald object mee vanuit Express genaamd `express()`, en geef je in de derde regel aan de variabelen `port` een waarde mee van 3000. 
 
 Laten we het volgende stuk code schrijven:
 
@@ -188,7 +189,7 @@ app.listen(port, () => {
 > Express “Hello World” example. (z.d.). Express. Geraadpleegd op 6 april 2022, van https://expressjs.com/en/starter/hello-world.html
 >
 
-Hier staat met `app.get`, dat hij van de variabelen `app` (met de waarde van `express()`), een bepaalde methode moet uitvoeren genaamd `.get()`. Vervolgens laat je weten wat hij precies moet doen daarmee, en in dit geval geef je in de parameters van deze methode twee dingen mee, de eerste (`'/'`) is de route van de URL in je webbrowser. Als er alleen een / staat, houdt dit in dat hij iets moet doen met de root url. De tweede parameter is een functie, die zelf twee parameters mee krijgt van `req` en `res` (van `request` en `response`). Deze functie zegt vervolgens dat hij iets moet versturen, namelijk "hello world!".
+Hier staat met `app.get`, dat hij van de variabelen `app` (met de waarde van het object `express()`), een bepaalde methode moet uitvoeren genaamd `.get()`. Vervolgens laat je weten wat hij precies moet doen daarmee, en in dit geval geef je in de parameters van deze methode twee dingen mee, de eerste (`'/'`) is de route van de URL in je webbrowser. Als er alleen een / staat, houdt dit in dat hij iets moet doen met de root url. De tweede parameter is een functie, die zelf twee parameters mee krijgt van `req` en `res` (van `request` en `response`). Deze functie zegt vervolgens dat hij iets moet versturen, namelijk "hello world!".
 
 Het laatste stuk van de code, `app.listen` maakt ook gebruik van een methode van Express, `.listen()`. Deze krijgt ook twee parameters mee, een port waarde (die hier gedeclareerd is als 3000), en een functie. In deze functie wordt er in dit geval iets naar de console verstuurd met `console.log`, waarbij je schrijft: "Example app listening on port 3000". 
 
@@ -196,9 +197,9 @@ Deze 3000 staat niet echt in de code, maar is wel wat er uitkomt als je dit uitv
 
 ## Week 2
 
+### Servers
+
 ### Routing
-
-
 
 ### Static Files
 
