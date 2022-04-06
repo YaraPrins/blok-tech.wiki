@@ -11,7 +11,7 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
     - [Updaten en taken uitvoeren](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#updaten-en-taken-uitvoeren)
   - [Modules](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#modules)
   - [Versioning](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#versioning)
-  - [Server opstarten met Express]()
+  - [Server opstarten met Express](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#server-opstarten-met-express)
 
 - [Week 2](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#week-2)
   - [Routing](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#routing)
@@ -154,9 +154,51 @@ Elke keer als je een update doet, gaat het getal wat bij de update hoort omhoog 
 
 ### Server opstarten met Express
 
+Om een server (die je uiteindelijk kan zien in je browswer) te kunnen opstarten heb je `npm` en `express` nodig. Ik heb hierboven al het een en ander verteld over NPM, en zal hier dus niet te veel bij stil staan. 
+
+Om überhaupt iets te kunnen doen met een server, NPM of Express, hebben we een nieuw JavaScript document nodig, laten we die `server.js` noemen. Met het openen van deze server.js kan je ook een `package.json`aanmaken door `npm innit` te typen (dit is ervan uitgaand dat je NPM al hebt geïnstalleerd).
+
+Express is een package van NPM die we kunnen installeren met `npm install express`. Na dit gedaan te hebben zie je dat je bij je `package.json` onder _dependencies_ express hebt staan, en dat er een `node_modules` map is aangemaakt.
+
+In je `server.js` bestand kan je vervolgens de volgende code schrijven om express te requiren en te kunnen gebruiken:
+
+```
+const express = require('express')
+const app = express()
+const port = 3000
+```
+
+Met die eerste regel zeg je dus tegen je `server.js` dat je je code alleen kan gebruiken, als je express hebt geïnstalleerd. Vervolgens geef je met de tweede regel aan de variabelen `app` een bepaalde waarde mee vanuit Express genaamd `express()`, en geef je in de derde regel aan de variabelen `port` een waarde mee van 3000. 
+
+Laten we het volgende stuk code schrijven:
+
+```
+app.get('/', (req, res) => {
+  res.send('Hello World!')
+})
+
+app.listen(port, () => {
+  console.log(`Example app listening on port ${port}`)
+})
+```
+
+>
+> Bron code
+>
+> Express “Hello World” example. (z.d.). Express. Geraadpleegd op 6 april 2022, van https://expressjs.com/en/starter/hello-world.html
+>
+
+Hier staat met `app.get`, dat hij van de variabelen `app` (met de waarde van `express()`), een bepaalde methode moet uitvoeren genaamd `.get()`. Vervolgens laat je weten wat hij precies moet doen daarmee, en in dit geval geef je in de parameters van deze methode twee dingen mee, de eerste (`'/'`) is de route van de URL in je webbrowser. Als er alleen een / staat, houdt dit in dat hij iets moet doen met de root url. De tweede parameter is een functie, die zelf twee parameters mee krijgt van `req` en `res` (van `request` en `response`). Deze functie zegt vervolgens dat hij iets moet versturen, namelijk "hello world!".
+
+Het laatste stuk van de code, `app.listen` maakt ook gebruik van een methode van Express, `.listen()`. Deze krijgt ook twee parameters mee, een port waarde (die hier gedeclareerd is als 3000), en een functie. In deze functie wordt er in dit geval iets naar de console verstuurd met `console.log`, waarbij je schrijft: "Example app listening on port 3000". 
+
+Deze 3000 staat niet echt in de code, maar is wel wat er uitkomt als je dit uitvoert. Het stukje van deze code maakt gebruik van zogenaamde `template literals`, en kan je herkennen aan `${}` met tussen de {} een naam van een variabelen. Als deze variabelen dan veranderd, veranderd dit stukje code dus ook gelijk mee (stel je zegt `port = 4000`, dan zegt hij dus ook in de `console.log`: "listening on port 4000").
+
 ## Week 2
 
 ### Routing
+
+
 
 ### Static Files
 
