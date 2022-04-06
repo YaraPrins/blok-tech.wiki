@@ -171,6 +171,7 @@ Je hebt een browser, en deze vraagt iets op (hij doet een request), en gaat dan 
 
 Je kan zelf een server schrijven door middel van bijvoorbeeld Express. Express is een framework, een NPM package, die het makkelijker maakt om je server te schrijven.
 
+Een HTTP server bestaat uit twee delen, namelijk de `header` en de `body` (niet te verwarren met de header en body van een HTML bestand), maar hier ga ik later nog op in.
 
 #### Server opstarten met Express
 
@@ -208,17 +209,57 @@ app.listen(port, () => {
 > Express “Hello World” example. (z.d.). Express. Geraadpleegd op 6 april 2022, van https://expressjs.com/en/starter/hello-world.html
 >
 
-Hier staat met `app.get`, dat hij van de variabelen `app` (met de waarde van het object `express()`), een bepaalde methode moet uitvoeren genaamd `.get()`. Vervolgens laat je weten wat hij precies moet doen daarmee, en in dit geval geef je in de parameters van deze methode twee dingen mee, de eerste (`'/'`) is de route van de URL in je webbrowser. Als er alleen een / staat, houdt dit in dat hij iets moet doen met de root url. De tweede parameter is een functie, die zelf twee parameters mee krijgt van `req` en `res` (van `request` en `response`). Deze functie zegt vervolgens dat hij iets moet versturen, namelijk "hello world!".
+Hier staat met `app.get`, dat hij van de variabelen `app` (met de waarde van het object `express()`), een bepaalde methode moet uitvoeren genaamd `.get()`. Vervolgens laat je weten wat hij precies moet doen daarmee, en in dit geval geef je in de parameters van deze methode twee dingen mee, de eerste (`'/'`) is de path (of route) van de URL in je webbrowser. Als er alleen een / staat, houdt dit in dat hij iets moet doen met de root url. De tweede parameter is een callback en in dit geval is dat een functie, die zelf twee parameters mee krijgt van `req` en `res` (van `request` en `response`). Deze functie zegt vervolgens dat hij iets moet versturen, namelijk "hello world!".
 
-Het laatste stuk van de code, `app.listen` maakt ook gebruik van een methode van Express, `.listen()`. Deze krijgt ook twee parameters mee, een port waarde (die hier gedeclareerd is als 3000), en een functie. In deze functie wordt er in dit geval iets naar de console verstuurd met `console.log`, waarbij je schrijft: "Example app listening on port 3000". 
+Het laatste stuk van de code, `app.listen` maakt ook gebruik van een methode van Express, `.listen()`. Deze krijgt ook twee parameters mee, een port waarde (die hier gedeclareerd is als 3000), en callback (een functie). In deze functie wordt er in dit geval iets naar de console verstuurd met `console.log`, waarbij je schrijft: "Example app listening on port 3000". 
 
 Deze 3000 staat niet echt in de code, maar is wel wat er uitkomt als je dit uitvoert. Het stukje van deze code maakt gebruik van zogenaamde `template literals`, en kan je herkennen aan `${}` met tussen de {} een naam van een variabelen. Als deze variabelen dan veranderd, veranderd dit stukje code dus ook gelijk mee (stel je zegt `port = 4000`, dan zegt hij dus ook in de `console.log`: "listening on port 4000").
 
+Je kan ook methodes gebruiken om bijvoorbeeld iets te versturen (`.put()`) of te verwijderen (`.delete()`). Dit zijn HTTP Methods (later meer over dit onderwerp).
+
 ### Routing
+
+Ik had het hiervoor al eventjes over de route van de server (in het voorbeeld hierboven stond bijvoorbeeld `app.get('/',`, waarvan '/' de route of path is). Je kan op verschillende manieren deze route aangeven, zoals bijvoorbeeld `/movies`, waar als iemand dan in hun URL balk `localhost:<portnummer>/movies` in typt, dat je dan daar iets mee gebeurd. 
+
+Je kan ook aparte routes maken voor wanneer er pagina niet bestaat (met een status 404 pagina), of als de server even niet werkt (een status 500 pagina).
+
+Bijvoorbeeld:
+
+```
+app.use(function (req, res, next) {
+  res.status(404).send('Sorry! Can\'t find that!')
+});
+```
+
+of 
+
+```
+app.use((err, req, res, next) => {
+  console.error(err.stack)
+  res.status(500).send('Something broke!')
+})
+
+```
 
 ### Static Files
 
+Statische bestanden zijn bestanden die niet veranderen (zoals een HTML bestand). Deze bestanden stuur je gelijk naar de client en hoeft er niets meer te gebeuren.
+
+In je mappen structuur van je project maak je (op de hoogte van je `server.js`) een map aan genaamd 'static' of 'public', en hier zet je dan je statische bestanden, zoals je `.html` of `.css` bestanden.
+
+Vervolgens kan je in je `server.js` aangeven door middel van Express, dat je een mapje hebt met statische bestanden, en dat hij daar in moet gaan zoeken als hij een statische HTML pagina wilt laten zien. Dit doe je door dit te schrijven:
+
+`app.use('/static', express.static('static'));`
+
+Met dit regeltje zeg je dus dat Express alle bestanden die in het mapje 'static' staan, statische bestanden zijn en deze vanaf dat mapje moet serveren. Afbeeldingen zijn ook voorbeelden van statische bestanden, en omdat je die bestanden in een static map zet, blijft de server die serveren. Je hoeft daar verder niets meer mee te doen en om die reden kan je die bestanden ook in de HTML gebruiken. 
+
 ### Templating & Templating Engines
+
+Templating is een manier van dynamische data te schrijven voor jouw code. Dit kan gedaan worden door Templating Engines, zoals Pug, Handlebars, EJS en nog meer.
+
+Templating Engines zorgen ervoor dat je een statische template bestand in je applicatie kan gebruiken, en vervangt variabelen in een template file met echte waardes, vervolgens transformeert hij de template in een HTML bestand die weer verstuurd wordt naar de gebruiker.
+
+
 
 #### Dynamic Info
 
@@ -233,6 +274,16 @@ Deze 3000 staat niet echt in de code, maar is wel wat er uitkomt als je dit uitv
 ### Routes & Route Parameters
 
 #### req.params
+
+Je kan ook dynamisch een bepaalde route meegeven, als je bijvoorbeeld voor veel verschillende pagina's een route wilt aanmaken wat eigenlijk dezelfde pagina is met andere informatie. Bijvoorbeeld als je detailpagina's wilt aanmaken voor veel verschillende films, je wilt niet voor elke film een aparte route aanmaken. Dit kan simpeler door te werken met _route parameters_. 
+
+Route parameters zijn benoemde URL-segmenten die worden gebruikt om de waarden vast te leggen die zijn opgegeven op hun positie in de URL.
+
+Bijvoorbeeld:
+
+Dit kan je doen door bij de route `/home/:<naam>`, mee te geven, waarbij <naam> zelf gekozen kan zijn (bijvoorbeeld `/:id`, of `/:username`).
+
+Je kan deze route parameter vervolgens accessen door middel van `req.params.<naam-parameter>` (in het geval van het voorbeeld zou dit dan zijn `req.params.id`.
 
 ## Week 3
 
