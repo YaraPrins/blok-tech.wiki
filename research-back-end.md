@@ -259,6 +259,8 @@ Templating is een manier van dynamische data te schrijven voor jouw code. Dit ka
 
 Templating Engines zorgen ervoor dat je een statische template bestand in je applicatie kan gebruiken, en vervangt variabelen in een template file met echte waardes, vervolgens transformeert hij de template in een HTML bestand die weer verstuurd wordt naar de gebruiker.
 
+
+
 #### Dynamic Info
 
 #### Partials
