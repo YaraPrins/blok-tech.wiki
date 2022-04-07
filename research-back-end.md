@@ -159,7 +159,7 @@ Elke keer als je een update doet, gaat het getal wat bij de update hoort omhoog 
 
 Zoals eerder gezegd werken we bij Back-End Development aan de "server-side" van JavaScript. Maar, hoe werkt zo'n nou precies?
 
-Je hebt een browser, en deze vraagt iets op (hij doet een request), en gaat dan via wifi / internet kabel, naar een modem, naar een internet kabel naar je provider, en gaat hij over het internet, naar een webserver toe. Deze webserver geeft je een bepaalde response terug. De browser vraagt dus iets op (request) en de server serveert iets terug (response).
+Je hebt een browser, en deze vraagt iets op (hij doet een request), en gaat dan via wifi / internet kabel, naar een modem, naar een internet kabel naar je provider, en gaat hij over het internet, naar een webserver toe. Deze webserver geeft je een bepaalde response terug. De browser vraagt dus iets op (request) en de server serveert iets terug (response). Servers zijn eigenlijk machines die ergens in de wereld staan, die continu aan het wachten is op requests van een client.
 
 <img src="https://user-images.githubusercontent.com/27287809/161983631-c00136fb-af7a-4fd2-b8bb-9552aaf24a51.png" width="600"/>
 
@@ -259,13 +259,37 @@ Templating is een manier van dynamische data te schrijven voor jouw code. Dit ka
 
 Templating Engines zorgen ervoor dat je een statische template bestand in je applicatie kan gebruiken, en vervangt variabelen in een template file met echte waardes, vervolgens transformeert hij de template in een HTML bestand die weer verstuurd wordt naar de gebruiker.
 
-
-
 #### Dynamic Info
 
 #### Partials
 
 ### Request, Response & Headers
+
+Eerder sprak ik al een beetje over het communiceren tussen de browser en de server, waarbij de browser een request doet ("ik heb een index.html nodig!") en waarbij hij dan over het internet naar een server toe gaat en die geeft dan een response ("oké! Hier heb je een index.html"). Dit communiceren tussen de client en de server gaat door middel van HTTP.
+
+Onderwater ziet dat er een beetje zo uit:
+
+Tijdens het maken van een request kunnen er een aantal dingen meegestuurd worden. Zoals de taal waarin de request geschreven is, wat de host is (de url waar je iets opvraagt), en eventueel de geaccepteerde taal.
+
+<img src="https://user-images.githubusercontent.com/27287809/162181965-fe0aaae7-a1cb-451e-b100-e419e474e6c6.png" width="600"/>
+
+>
+> Bron afbeelding
+>
+> Blok Tech. (2020, 4 december). Request & Response (http) - be(). YouTube. Geraadpleegd op 6 april 2022, van https://www.youtube.com/watch?v=IS3HRyUXJX0&feature=youtu.be
+>
+
+Met de response komen er ook een flink aantal dingen terug. De response wordt opgedeeld in twee delen, de `header` en de `footer`. In de header krijg je de status code, de datum waarop dat verstuurd wordt, wanneer het voor het laatst bewerkt is, hoe veel bytes de content heeft (content-length) en wat het bestandstype is (content-type).
+
+De body van de response die je terug krijgt, is dan echt het gene wat je terug krijgt - zoals bijvoorbeeld de HTML of CSS.
+
+<img src="https://user-images.githubusercontent.com/27287809/162182793-e2c87270-57f1-4f3f-800c-655bded33e72.png" width="600"/>
+
+>
+> Bron afbeelding
+>
+> Blok Tech. (2020, 4 december). Request & Response (http) - be(). YouTube. Geraadpleegd op 6 april 2022, van https://www.youtube.com/watch?v=IS3HRyUXJX0&feature=youtu.be
+>
 
 ### Express
 
@@ -289,7 +313,27 @@ Je kan deze route parameter vervolgens accessen door middel van `req.params.<naa
 
 ### HTTP
 
+HTTP staat voor Hypertext Transfer Protocol. HTTP is dus de manier hoe bijvoorbeeld HTML, CSS en dergelijke verstuurd worden. Het is erg goed in tekst gebaseerde bestandstypes, maar ook erg goed met afbeeldingen en videos.
+
 ### URL
+
+Om de bestandstypes van het HTTP op te vragen, heb je een URL nodig. URL staat voor Uniform Resource Locator, en is dus een referentie naar het bestand wat je nodig hebt.
+
+Een voorbeeld hoe zo'n URL is opgebouwd:
+
+<img src="https://user-images.githubusercontent.com/27287809/162179241-39aa687a-b272-4f12-83aa-bac3490ac54c.png" width="600"/>
+
+>
+> Bron afbeelding
+>
+> Rouwhorst, S. (z.d.). Back-End lab 3, 21–22. GitHub. Geraadpleegd op 6 april 2022, van https://github.com/cmda-bt/be-course-21-22/blob/main/slides/be_lab-3_21-22.pdf
+>
+
+Het eerste gedeelte is het gedeelte waar de server op leeft. Dat gedeelte bestaat uit het protocol (HTTP of HTTPS als je een beveiligde verbinding hebt), een (sub)domein, en een portnummer, maar dit portnummer wordt vaak weg gelaten. 
+
+Daarna kom je op het gedeelte van de route, wat bestaat uit het pad en eventueel een query (als je bijvoorbeeld iets aan het zoeken bent). 
+
+Als laatste heb je soms ook nog het browser gedeelte, met een fragment, wat je vaak ziet als je ergens op klikt wat gelinkt is naar een `id` op die pagina.
 
 ### Status Codes & Message
 
