@@ -375,13 +375,39 @@ Deze categorieën hebben ook allemaal hun eigen bereik aan codes. Hieronder een 
 
 Er zijn een aantal verschillende soorten HTTP Methods: Create, Read, Update, Delete (CRUD).
 
-Create methodes zijn bijvoorbeeld: `PUT` of `POST`, bij Read is dat bijvoorbeeld `GET`, Update heeft `PATCH`, en Delete `DELETE`.
+Create methodes zijn `PUT` of `POST`, bij Read is dat `GET`, Update heeft `PATCH`, en Delete `DELETE`.
+
+Met `PUT` of `POST` verstuur je iets naar de server, zoals bijvoorbeeld een formulier of een bestand, met `GET` haal je iets op van de server (html pagina, afbeelding, etc). Met `DELETE` verwijder je iets van de server.
+
+Het concept wat we gewend zijn met GET, is redelijk hetzelfde met andere HTTP methodes. Als je bijvoorbeeld een formulier hebt waarbij je iets kan toevoegen of versturen, moet je in je `form` tag, vertellen dat het een POST methode is, (met `method=post`). Dit zorgt ervoor dat je een POST request kan sturen. Bij het stukje `action=/` zet je dan de route waar hij dit naartoe moet versturen.
+
+Met het gebruiken van een formulier die je met POST verstuurd, zijn de `name` attributen van een invoerveld extra belangrijk, aangezien wat je daaraan hebt mee gegeven, dat zijn de dingen die je op kan vragen in je server.
+
+Vervolgens kan je in je server (bijvoorbeeld `server.js`), bij het stukje `express()`, een `post` route toevoegen, door middel van `.post('/', add` waarbij de gewenste route geschreven wordt achter de / . 
+
+De `add` in dat stukje is een functie, waarbij je schrijft wat er precies moet gebeuren. In deze functie wordt er gekeken naar wat er in het `req` object staat, (`req.body` met de hulp van body-parser, met achter de req.body, de attributen die je hebt aangegeven in de invoervelden van het formulier - wat er achter de `name=` stukken komt).
+
+Het `req` object heeft erg veel informatie, maar daarin staat onder andere de `body`, en in die `body` staat de informatie die is ingevoerd in het formulier.
+
+Dit ging vooral over het uploaden van stukken tekst (invoervelden van formulieren bijvoorbeeld), maar als je bestanden wilt versturen heb je daar Multer voor nodig. Je moet, om Multer te gebruiken, je formulier een klein beetje aanpassen. Je moet namelijk naast de `name` en `method` attribuut, ook het `enctype` attribuut meegeven, en bij je inputtype moet je `file` neer zetten, en wat voor soort bestand er dan geaccepteerd wordt (zoals bijvoorbeeld `accept=image/`). Met het gebruiken van Multer kan je dan ook gebruik maken van `req.file`, ipv `req.body`. Later nog meer over Body-Parser en Multer.
  
 ### Slug
+
+Slug zorgt voor een leesbare variant van je routes, zodat je niet bijvoorbeeld " watch?v=OO4FD_W1d8Y&ab_ " in je url hebt staan, maar bijvoorbeeld " video-form-post-be() ". Dit is veel beter te lezen en te begrijpen. 
+
+>
+> "Slug makes a string (such as a title) URL safe"
+>
+> \- Rouwhorst, S. (z.d.). Back-End lab 3, 21–22. GitHub. Geraadpleegd op 6 april 2022, van https://github.com/cmda-bt/be-course-21-22/blob/main/slides/be_lab-3_21-22.pdf
+>
+
+Slug zorgt er ook voor dat je geen JavaScript in een invoerveld kan invoeren. Het schoont dus ook een beetje je invoervelden op.
 
 ### Body
 
 ### Body-Parser & Multer
+
+Body-parser zorgt ervoor dat je data uit je formulieren kan halen, door middel van het opsplitsen (parsen) van die inkomende data.
 
 ### Database (MongoDB)
 
