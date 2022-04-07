@@ -291,6 +291,20 @@ De body van de response die je terug krijgt, is dan echt het gene wat je terug k
 > Blok Tech. (2020, 4 december). Request & Response (http) - be(). YouTube. Geraadpleegd op 6 april 2022, van https://www.youtube.com/watch?v=IS3HRyUXJX0&feature=youtu.be
 >
 
+De content-types (bestandstypes), worden ook wel "MIME Types" genoemd. Een Mime type kan dus bijvoorbeeld zijn "text/html", of "text/css", maar ook "image/jpeg" of ""video/mp4".
+
+>
+> Verschillende soorten MIME Types:
+>
+
+| Type | Subtype |
+|:---|---|
+| Text | text/plain, text/html, text/javascript, ... |
+| Image | image/jpeg, image/png, ... |
+| Audio | audio/webm, audio.ogg, ... |
+| Video | video/webm, video.ogg, ... |
+| Application | application/pdf, application/octet-stream, ... |
+
 ### Express
 
 ### Middleware
@@ -336,6 +350,26 @@ Daarna kom je op het gedeelte van de route, wat bestaat uit het pad en eventueel
 Als laatste heb je soms ook nog het browser gedeelte, met een fragment, wat je vaak ziet als je ergens op klikt wat gelinkt is naar een `id` op die pagina.
 
 ### Status Codes & Message
+
+Een HTTP response kan verschillende statuscodes bevatten, waarvan 200 het meest voorkomende is. Een status code van 200 betekend namelijk dat het een succes is, het is allemaal OK.
+
+Er zijn vijf categorieën aan status codes:
+
+- Information
+- Success
+- Redirect
+- Client error
+- Server error
+
+Deze categorieën hebben ook allemaal hun eigen bereik aan codes. Hieronder een klein schemaatje met wat voorbeelden er achter.
+
+| Categorie | Bereik | Voorbeeld |
+|:---|---|---|
+| Information | 1.. | 101 Switching Protocols |
+| Success | 2.. | 200 OK, 201 Created |
+| Redirect | 3.. | 301 Moved Permanently |
+| Client error | 4.. | 400 Bad Request, 404 Not Found |
+| Server error | 5.. | 500 Internal Server Error |
 
 ### (Request) Methods
 
