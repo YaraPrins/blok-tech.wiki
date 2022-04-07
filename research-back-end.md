@@ -373,6 +373,10 @@ Deze categorieën hebben ook allemaal hun eigen bereik aan codes. Hieronder een 
 
 ### (Request) Methods
 
+Er zijn een aantal verschillende soorten HTTP Methods: Create, Read, Update, Delete (CRUD).
+
+Create methodes zijn bijvoorbeeld: `PUT` of `POST`, bij Read is dat bijvoorbeeld `GET`, Update heeft `PATCH`, en Delete `DELETE`.
+ 
 ### Slug
 
 ### Body
