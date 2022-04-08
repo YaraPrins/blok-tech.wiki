@@ -477,19 +477,40 @@ Dit is dan op dit moment een tijdelijke oplossing voor het opslaan van deze film
 
 Multer is een Node.js middleware voor het gebruiken van een multipart/form-data, wat voornamelijk gebruikt wordt voor het uploaden van bestanden.
 
+Met het gebruiken van Multer moet je een map aanmaken waar alle uploads naar toe gaan, in bijvoorbeeld je static folder (met bijv. de naam upload).
+
 Zoals eerder al gezegd bij moet je, om Multer te gebruiken, je formulier een klein beetje aanpassen als dat je normaal gewend bent. Je moet namelijk naast de name en method attribuut, ook het enctype attribuut meegeven, en bij je inputtype moet je file neer zetten, en wat voor soort bestand er dan geaccepteerd wordt (zoals bijvoorbeeld accept=image/). Met het gebruiken van Multer kan je dan ook gebruik maken van req.file, ipv req.body. 
 
-Met het gebruiken van Multer moet je een map aanmaken waar alle uploads naar toe gaan. 
+Om Multer te gebruiken moet je die eerst requiren boven aan je server met `const multer = require('multer');`.
 
+Daarna moet de storage gemanaged worden. Als je bijvoorbeeld een cover afbeelding wilt uploaden voor een film, kan je dit doen via
 
+```
+const upload = multer({dest: 'static/upload/'})
 
+express()
+  ...
+  .post('/', upload.single('cover'), add)
+  ...
 
+function add (req, res) {
+   ...
+   data.push({
+      ...
+      cover: req.file ? req.file.filename : null,
+      ...
+   })
+}
 
+...
+    
+```
 
+`dest` staat in dit geval voor destination, en is dus de plek waar Multer zijn bestanden moet neer gaan zetten. Als je meerdere bestanden wilt uploaden kan je in plaats van `upload.single('cover')`, `upload.array('cover', [maxCount])` gebruiken. Voor het uploaden van verschillende soorten bestanden kan je gebruik maken van `.fields(fields)`, waarbij `fields` die tussen de haakjes staat een array van objecten is, met een naam en eventueel een `maxCount`.
 
+Als je alleen tekst velden accepteert, kan je gebruik maken van `.none()`, en als er een bestand wordt geüpload wordt er een error gestuurd met de code `LIMIT_UNEXPECTED_FILE`. Wanneer je alle soorten bestanden kan accepteren kan je gebruik maken van `.any()`. 
 
-
-
+Ook kan je met Multer voorwaarde meegeven van de bestanden die geüpload worden, zoals bijvoorbeeld de max grootte van de naam en een max aan bestandsgrootte.
 
 ### Database (MongoDB)
 
