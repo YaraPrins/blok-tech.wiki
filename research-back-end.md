@@ -532,6 +532,8 @@ Ook kan je met Multer voorwaarde meegeven van de bestanden die geüpload worden,
 
 ### Database (MongoDB)
 
+Er zijn twee soorten databases, relational en non-relational. Relational databases worden ook wel SQL databases genoemd, en non-relational databases worden ook wel NoSQL genoemd. Later meer over deze termen.
+
 #### Connecting to MongoDB
 
 >
@@ -543,6 +545,46 @@ Ook kan je met Multer voorwaarde meegeven van de bestanden die geüpload worden,
 ## Week 4
 
 ### SQL & NoSQL
+
+SQL staat voor Structured Query Language, en is een manier om met Relational Database Management Systems (RDBMS) om te gaan. NoSQL staat voor Not Only SQL, en is non-relational.
+
+In SQL wordt er gebruikt gemaakt van een bepaalde standaard syntax, zoals insert, update, delete, select en meer. De data is weergegeven in een tabel, met rijen en kolommen en de data is gerelateerd aan elkaar door middel van keys. Het is dus allemaal met elkaar gelinkt en daar komt de naam relational ook vandaan. Een voorbeeld van een stukje SQL kan zijn:
+
+`SELECT id, name, price FROM products`
+
+Deze tabellen staan vaak vast in een bepaald schema, die bepaald worden door zogenaamde fields (kolommen, ofwel de naam van die kolom aan data) en elke nieuwe toevoeging ook wel Records genoemd (rijen) komen onder die namen van die kolom te staan. 
+
+Hierdoor is het ook vaak lastig om na het bepalen van het schema de data nog te veranderen. Je kan dus niet zomaar een  field (kolom) meer of minder doen. Als je een extra field wilt maken voor een record, moeten alle records ook een waarde krijgen voor die field, en als die geen echte waarde heeft, moet je een waarde van `null` meegeven.
+
+Zo'n database structuur kan er zo uitzien: 
+
+<img src="https://user-images.githubusercontent.com/27287809/162511463-9d38d734-2617-4a34-b436-8dd8afdb7cb9.png" width="600"/>
+
+>
+> Bron afbeelding
+>
+> Academind. (2018, 25 juli). SQL vs NoSQL or MySQL vs MongoDB. YouTube. Geraadpleegd op 8 april 2022, van https://www.youtube.com/watch?v=ZS_kXvOeQ5Y&feature=youtu.be
+>
+
+Vaak zijn er met een relational database, meerdere schema's die een bepaalde relatie hebben met elkaar. Deze relatie wordt bepaald door een `id`, en wordt ook wel de key genoemd.
+
+Hoe meerdere database structures met elkaar kunnen werken is bijvoorbeeld te zien op deze afbeelding:
+
+<img src="https://user-images.githubusercontent.com/27287809/162515391-a94d1c7d-c4b4-45e5-8749-d5e57bce5929.png" width="600"/>
+
+>
+> Bron afbeelding
+>
+> Admin AfterAcademy. (2019, 17 december). What is a Schema? AfterAcademy. Geraadpleegd op 8 april 2022, van https://afteracademy.com/blog/what-is-a-schema
+>
+
+Er kan op meerdere manieren een relatie worden gedeclareerd, zoals een _one-to-one_, _one-to-many_, of een _many-to-many_.
+
+NoSQL is eigenlijk het tegenovergestelde van SQL. Het volgt niet die standaard SQL syntax, en maken zich niet zo veel zorgen over relational data. Met MongoDB bijvoorbeeld wordt alles opgeslagen in collections en in die collections zit een document, in plaats van een tabel, en dit document heeft JSON data. 
+
+Deze documenten hoeven niet hetzelfde schema aan te houden. Je kan ook meerdere documenten hebben in een collectie, met verschillende fields. Eigenlijk, is er dus geen schema in een NoSQL database. Een nadeel hiervan kan zijn dat je zelf soms niet weet of de data die je hebt ingevoerd de voor jouw correcte format gebruikt, maar eigenlijk is dit niet erg aangezien het erg flexibel te gebruiken is.
+
+In een NoSQL database is er ook niet zo iets als relations (soort van, dit kan je handmatig nog aangeven), maar staat eigenlijk alles wat je nodig hebt op één plek.  
 
 ### Data modelling
 
