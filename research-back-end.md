@@ -32,7 +32,6 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
   - [Status Codes & Message](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#status-codes--message)
   - [(Request) Methods](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#request-methods) 
   - [Slug](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#slug)
-  - [Body](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#body)
   - [Body-Parser & Multer](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#body-parser--multer)
   - [Database (MongoDB)](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#database-mongodb)
     - [Connecting to MongoDB](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#connecting-to-mongodb)
@@ -40,7 +39,7 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
 - [Week 4](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#week-4)  
   - [SQL & NoSQL](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#sql--nosql)
   - [Data modelling](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#data-modelling)
-  - [Crud](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#crud)
+  - [CRUD](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#crud)
 
 ## Week 1
 
@@ -432,7 +431,9 @@ Dit ging vooral over het uploaden van stukken tekst (invoervelden van formuliere
  
 ### Slug
 
-Slug zorgt voor een leesbare variant van je routes, zodat je niet bijvoorbeeld " watch?v=OO4FD_W1d8Y&ab_ " in je url hebt staan, maar bijvoorbeeld " video-form-post-be() ". Dit is veel beter te lezen en te begrijpen. 
+Een slug is het laatste gedeelte van de URL, wat een unieke string aan karakters bevat en die de bron identificeert die door die web server geserveerd wordt. Het is dus een unieke identificatie voor die bron. Een slug maakt altijd gebruik van een limited charset, die alleen maar kleine letters en cijfers gebruikt en gebruikt maakt van `-` in plaats van spaties.
+
+Sommige websites maken gebruik van een random gegenereerde set aan tekens, maar een slug kan ook een leesbare variant zijn van je route. Bijvoorbeeld als je "dfasd12kdjs00-123kd" in je url hebt staan, je dit ook kan schrijven als bijvoorbeeld "blog-about-slug-2022". Dit is veel beter te lezen en te begrijpen. 
 
 >
 > "Slug makes a string (such as a title) URL safe"
@@ -442,11 +443,11 @@ Slug zorgt voor een leesbare variant van je routes, zodat je niet bijvoorbeeld "
 
 Slug zorgt er ook voor dat je geen JavaScript in een invoerveld kan invoeren. Het schoont dus ook een beetje je invoervelden op.
 
-### Body
-
 ### Body-Parser & Multer
 
-Body-parser zorgt ervoor dat je data uit je formulieren kan halen, door middel van het opsplitsen (parsen) van die inkomende data.
+#### Body-Parser
+
+Body-parser is een Node.js middleware, en zorgt ervoor dat je data uit je formulieren kan halen, door middel van het opsplitsen (parsen) van die inkomende data. Dit opsplitsen
 
 ### Database (MongoDB)
 
@@ -458,4 +459,4 @@ Body-parser zorgt ervoor dat je data uit je formulieren kan halen, door middel v
 
 ### Data modelling
 
-### Crud
+### CRUD
