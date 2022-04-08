@@ -532,9 +532,69 @@ Ook kan je met Multer voorwaarde meegeven van de bestanden die geüpload worden,
 
 ### Database (MongoDB)
 
-Er zijn twee soorten databases, relational en non-relational. Relational databases worden ook wel SQL databases genoemd, en non-relational databases worden ook wel NoSQL genoemd. Later meer over deze termen.
+Er zijn twee soorten databases, relational en non-relational. Relational databases worden ook wel SQL databases genoemd, en non-relational databases worden ook wel NoSQL genoemd. Later meer over deze termen. Een van de meest bekende NoSQL databases is MongoDB, en ik ga hier dan ook gebruik van maken voor dit project.
+
+Mongo komt van het woord 'humongous', wat enorm betekend. Het is een open-source, cross-platform document-oriented database programma. MongoDB maakt gebruik van JSON-achtige documenten met een data structuur wat bestaat uit een field en value paar. De values van velden kunnen andere documenten bevatten, maar ook arrays, of arrays aan documenten. 
 
 #### Connecting to MongoDB
+
+Om MongoDB te kunnen gebruiken heb je eerst een MongoDB account nodig. Dit kan je doen via (de website van MongoDB)[https://www.mongodb.com/cloud/atlas/register1]. Na het aanmaken van dit account kan er een organisatie worden aangemaakt, en vervolgens kan je een (gratis) cluster aan maken. Met het maken van dit cluster worden er een aantal dingen gevraagd, zoals bij welke cloud provider & regio je het wilt (aan te raden zo dicht mogelijk van waar je woont), de rest staat meestal al goed, maar je kan wel eventueel nog de naam aanpassen van het cluster. 
+
+Na het aanmaken van dit cluster moet je je IP adres 'whitelisten', om aan te geven aan Mongo dat het IP adres waar je nu op zit veilig is om de database mee te gebruiken. Dit doe je door op het kopje 'Network Access' te drukken, en vervolgens op de groene knop '+ Add IP Adress' te klikken. Je kan dan vervolgens het IP adres invoeren en eventueel een comment bij zetten (ook kan je aangeven of dit IP adres tijdelijk gewhitelist moet worden of niet).
+
+Om de verbinding te maken met de database, heb je nog een username en wachtwoord nodig, die je kan aanmaken onder het kopje 'Database Access'. Hierbij kan je een nieuwe database gebruiker toevoegen door op de groene knop '+ add new database user' te drukken.
+Vervolgens kan je de manier van authenticatie kiezen (ik gebruik wachtwoord), en kan je in de invoervelden je gebruikersnaam en wachtwoord invoeren voor die gebruiker. Ook kan je bepalen welke rol deze gebruiker heeft (atlas admin, read and write to any database, only read any database, of een custom rol). Na dit gedaan te hebben scroll je naar onder, en druk je op de knop 'add user'.
+
+Als je wilt verbinden met jouw database, druk je bij het kopje Database, bij het overzicht van jou cluster, op het knopje 'connect'. Vervolgens kies je op welke manier je je database wilt verbinden (in mijn geval is dat via Connect Your Application). Je krijgt vervolgens de optie te zien wat voor driver je gebruikt en welke versie (in mijn geval Node.JS met versie 4.0 of later), en zie je een bepaalde string aan code.
+
+Deze code ziet er zo uit:
+
+`mongodb+srv://<username>:<password>@<clustername>...`
+
+Deze code plak je vervolgens in een apart bestandje genaamd `.env`, wat een onzichtbaar bestand gaat zijn in je applicatie map. De _username_, _password_ en _clusername_ stukken moeten wel nog even toegevoegd worden, want dat zijn de data die jij net zelf hebt aangemaakt. 
+
+Dit regeltje stop je vervolgens in een variabelen bijvoorbeeld genaamd `DB_URI`, en maak je ook een variabelen bijvoorbeeld genaamd `DB_NAME` met als waarde de naam van je database.
+
+Vervolgens installeer je in je server.js , het npm package `dotenv`, die je vervolgens bovenaan required en gelijk toevoegen van het bestand met `const dotenv = require('dotenv').config();`
+
+Hierna kunnen de variabelen die in `.env` staan gebruikt worden door middel van `proces.env.<naamvariabelen>`.
+
+Om vervolgens daadwerkelijk verbinding te maken met MongoDB, heb je het npm package mongodn nodig, door `npm install mongodb` te typen. Deze moet je ook requiren. Daarna kan je een (asynchrone) functie schrijven genaamd `connectDB`, waarin je dit zegt:
+
+```
+async function connectDB() {
+   const uri = process.env.DB_URI
+   const options = { useUnifiedTopology: true};
+   const client = new MongoClient(uri, options)
+   await cient.connect();
+   db = await client.db(process.env.DB_Name)
+}
+```
+
+Vervolgens kan je die verbinding laten aanroepen en testen door dit regeltje code:
+
+```
+connectDB()
+  .then(() => {
+    //if succesfull connection is made, show a message
+    console.log('We have a connection to MongoDB!');
+  })
+  .catch( error => {
+    //if connection is failed, show errors
+    console.log(error);
+  })
+
+```
+
+>
+> Bron code
+>
+> Blok Tech. (2022, 27 januari). MongoDB Connection - be(). YouTube. Geraadpleegd op 8 april 2022, van https://www.youtube.com/watch?v=FNJkd2aDOy0&feature=youtu.be
+> 
+
+!!! Stop je `.env` bestand in je `.gitignore` als je werkt met GitHub !! je wilt namelijk niet dat iedereen zo maar in je database komt.
+
+Dit ging vooral over het verbinden met jouw applicatie, maar je kan op de laatste stappen na, zo ook verbinding maken met de GUI van MongoDB, genaamd MongoDB Atlas.
 
 >
 > Bronnen
