@@ -477,6 +477,18 @@ Dit is dan op dit moment een tijdelijke oplossing voor het opslaan van deze film
 
 Multer is een Node.js middleware voor het gebruiken van een multipart/form-data, wat voornamelijk gebruikt wordt voor het uploaden van bestanden.
 
+Zoals eerder al gezegd bij moet je, om Multer te gebruiken, je formulier een klein beetje aanpassen als dat je normaal gewend bent. Je moet namelijk naast de name en method attribuut, ook het enctype attribuut meegeven, en bij je inputtype moet je file neer zetten, en wat voor soort bestand er dan geaccepteerd wordt (zoals bijvoorbeeld accept=image/). Met het gebruiken van Multer kan je dan ook gebruik maken van req.file, ipv req.body. 
+
+Met het gebruiken van Multer moet je een map aanmaken waar alle uploads naar toe gaan. 
+
+
+
+
+
+
+
+
+
 
 
 ### Database (MongoDB)
