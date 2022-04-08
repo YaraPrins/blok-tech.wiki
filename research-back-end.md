@@ -33,6 +33,9 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
   - [(Request) Methods](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#request-methods) 
   - [Slug](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#slug)
   - [Body-Parser & Multer](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#body-parser--multer)
+    -[Body-Parser](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#body-parser)
+    -[Multer](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#multer)
+
   - [Database (MongoDB)](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#database-mongodb)
     - [Connecting to MongoDB](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#connecting-to-mongodb)
 
@@ -321,7 +324,7 @@ Tijdens het maken van een request kunnen er een aantal dingen meegestuurd worden
 > Blok Tech. (2020, 4 december). Request & Response (http) - be(). YouTube. Geraadpleegd op 6 april 2022, van https://www.youtube.com/watch?v=IS3HRyUXJX0&feature=youtu.be
 >
 
-Met de response komen er ook een flink aantal dingen terug. De response wordt opgedeeld in twee delen, de `header` en de `footer`. In de header krijg je de status code, de datum waarop dat verstuurd wordt, wanneer het voor het laatst bewerkt is, hoe veel bytes de content heeft (content-length) en wat het bestandstype is (content-type).
+Met de response komen er ook een flink aantal dingen terug. De response wordt opgedeeld in twee delen, de `header` en de `body`. In de header krijg je de status code, de datum waarop dat verstuurd wordt, wanneer het voor het laatst bewerkt is, hoe veel bytes de content heeft (content-length) en wat het bestandstype is (content-type).
 
 De body van de response die je terug krijgt, is dan echt het gene wat je terug krijgt - zoals bijvoorbeeld de HTML of CSS.
 
@@ -447,7 +450,32 @@ Slug zorgt er ook voor dat je geen JavaScript in een invoerveld kan invoeren. He
 
 #### Body-Parser
 
-Body-parser is een Node.js middleware, en zorgt ervoor dat je data uit je formulieren kan halen, door middel van het opsplitsen (parsen) van die inkomende data. Dit opsplitsen
+Met het maken van een formulier (met de methode POST) kan je wanneer je de formulieren invult en op 'verstuur' of 'send' of iets dergelijks drukt, kan je die ingevulde informatie ophalen door de informatie op te splitsen (te parsen). Tijdens het versturen met POST komt namelijk die informatie in de request body te staan als een soort string. Deze string is met de Node.js middleware Body-parser weer op te splitsen in leesbare, bruikbare data.
+
+Je kan de informatie die je hebt gekregen van je POST request, ophalen door gebruik te maken van `req.body`. 
+
+Bijvoorbeeld, je hebt een formulier voor het toevoegen van films, waarbij je de invoervelden hebt van; naam van de film, jaartal van uitkomen, checkbox lijstje van genres die je kan aantikken, en een korte beschrijving van die film.
+
+Wanneer je deze informatie hebt ingevuld en op de voeg toe knop drukt, verstuurt de web browser een POST naar de server, met de informatie die je net hebt ingevuld. 
+
+Je kan deze vervolgens ophalen uit de request body door in de route waar je heen wilt met je POST request, een variabele aan te maken voor jouw film (bijv `let movie`). 
+
+In deze variabele kan je vervolgens werken met `req.body` met daar achter de naam van het bijhorende invoerveld 
+
+```
+let movie = {
+  name: req.body.name,
+  year: req.body.year,
+  categories: req.body.categories,
+  storyline: req.body.storyline
+}
+```
+
+Om deze nieuwe film toe te kunnen voegen aan je lijst, zet je na deze variabelen movie, de naam van het object waar je bestaande films al in staan (zoals `movies`), en hier geef je `.push` aan mee, met wat je wilt pushen aan dat object ( `movies.push(movie);`).
+
+Dit is dan op dit moment een tijdelijke oplossing voor het opslaan van deze film, want wanneer je jouw server stopt en herstart, is de net toegevoegde film weer weg. Hierom wordt er gewerkt met databases, zoals MongoDB (later hier meer over).
+
+#### Multer
 
 ### Database (MongoDB)
 
