@@ -155,6 +155,12 @@ Patch updates houden in dat je geen nieuwe functionaliteiten toevoegt, het breek
 
 Elke keer als je een update doet, gaat het getal wat bij de update hoort omhoog met 1.
 
+>
+> Bronnen
+>
+> 
+>
+
 ## Week 2
 
 ### Servers
@@ -362,6 +368,12 @@ Dit kan je doen door bij de route `/home/:<naam>`, mee te geven, waarbij <naam> 
 
 Je kan deze route parameter vervolgens accessen door middel van `req.params.<naam-parameter>` (in het geval van het voorbeeld zou dit dan zijn `req.params.id`.
 
+>
+> Bronnen
+>
+> 
+>
+
 ## Week 3
 
 ### HTTP
@@ -506,6 +518,12 @@ function add (req, res) {
     
 ```
 
+>
+> Bron code
+>
+> Rouwhorst, S. (z.d.-b). Back-End Lab 3, 21–22. GitHub. Geraadpleegd op 8 april 2022, van https://github.com/cmda-bt/be-course-21-22/blob/main/slides/be_lab-3_21-22.pdf
+>
+
 `dest` staat in dit geval voor destination, en is dus de plek waar Multer zijn bestanden moet neer gaan zetten. Als je meerdere bestanden wilt uploaden kan je in plaats van `upload.single('cover')`, `upload.array('cover', [maxCount])` gebruiken. Voor het uploaden van verschillende soorten bestanden kan je gebruik maken van `.fields(fields)`, waarbij `fields` die tussen de haakjes staat een array van objecten is, met een naam en eventueel een `maxCount`.
 
 Als je alleen tekst velden accepteert, kan je gebruik maken van `.none()`, en als er een bestand wordt geüpload wordt er een error gestuurd met de code `LIMIT_UNEXPECTED_FILE`. Wanneer je alle soorten bestanden kan accepteren kan je gebruik maken van `.any()`. 
@@ -516,6 +534,12 @@ Ook kan je met Multer voorwaarde meegeven van de bestanden die geüpload worden,
 
 #### Connecting to MongoDB
 
+>
+> Bronnen
+>
+> 
+>
+
 ## Week 4
 
 ### SQL & NoSQL
@@ -523,3 +547,11 @@ Ook kan je met Multer voorwaarde meegeven van de bestanden die geüpload worden,
 ### Data modelling
 
 ### CRUD
+
+
+
+>
+> Bronnen
+>
+> 
+>
