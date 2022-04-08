@@ -280,8 +280,6 @@ Als je niet gebruik maakt van de `next` functie in je middleware, blijft je web 
 
 De enige plek waar je geen `next` hoeft te gebruiken is bij middleware waar je een response terug stuurt
 
-<!-- zoals bij `app.get` of bij een 404 pagina (aangezien dit altijd onderaan je code staat en hij dus niet verder hoeft te kijken). -->
-
 Het gave van middleware is dat je ook gebruik kan maken van je `req` of `res` parameters, door die in je middleware code te accessen
 
 ### Static Files
@@ -476,6 +474,10 @@ Om deze nieuwe film toe te kunnen voegen aan je lijst, zet je na deze variabelen
 Dit is dan op dit moment een tijdelijke oplossing voor het opslaan van deze film, want wanneer je jouw server stopt en herstart, is de net toegevoegde film weer weg. Hierom wordt er gewerkt met databases, zoals MongoDB (later hier meer over).
 
 #### Multer
+
+Multer is een Node.js middleware voor het gebruiken van een multipart/form-data, wat voornamelijk gebruikt wordt voor het uploaden van bestanden.
+
+
 
 ### Database (MongoDB)
 
