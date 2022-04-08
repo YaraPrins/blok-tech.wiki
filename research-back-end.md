@@ -41,8 +41,6 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
 
 - [Week 4](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#week-4)  
   - [SQL & NoSQL](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#sql--nosql)
-  - [Data modelling](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#data-modelling)
-  - [CRUD](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#crud)
 
 ## Week 1
 
@@ -645,12 +643,6 @@ NoSQL is eigenlijk het tegenovergestelde van SQL. Het volgt niet die standaard S
 Deze documenten hoeven niet hetzelfde schema aan te houden. Je kan ook meerdere documenten hebben in een collectie, met verschillende fields. Eigenlijk, is er dus geen schema in een NoSQL database. Een nadeel hiervan kan zijn dat je zelf soms niet weet of de data die je hebt ingevoerd de voor jouw correcte format gebruikt, maar eigenlijk is dit niet erg aangezien het erg flexibel te gebruiken is.
 
 In een NoSQL database is er ook niet zo iets als relations (soort van, dit kan je handmatig nog aangeven), maar staat eigenlijk alles wat je nodig hebt op één plek.  
-
-### Data modelling
-
-### CRUD
-
-
 
 >
 > Bronnen
