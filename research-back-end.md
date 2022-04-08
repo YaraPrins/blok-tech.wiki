@@ -14,15 +14,15 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
 
 - [Week 2](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#week-2)
   - [Servers](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#servers)
+    - [Express](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#express)
     - [Server opstarten met Express](https://github.com/YaraPrins/blok-tech/wiki/research-back-end#server-opstarten-met-express)
   - [Routing](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#routing)
+  - [Middleware](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#middleware)
   - [Static Files](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#static-files) 
   - [Templating & Templating Engines](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#templating--templating-engines)
     - [Dynamic Info](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#dynamic-info)
     - [Partials](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#partials)
   - [Request, Response & Headers](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#request-response--headers)
-  - [Express](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#express)
-  - [Middleware](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#middleware)
   - [Routes & Route Parameters](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#routes--route-parameters)
     - [req.params](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#reqparams)
 
@@ -169,9 +169,11 @@ Je hebt een browser, en deze vraagt iets op (hij doet een request), en gaat dan 
 > Rouwhorst, S. (z.d.). Back-End lab 2, 21–22. GitHub. Geraadpleegd op 6 april 2022, van https://github.com/cmda-bt/be-course-21-22/blob/main/slides/be_lab-2_21-22.pdf
 >
 
-Je kan zelf een server schrijven door middel van bijvoorbeeld Express. Express is een framework, een NPM package, die het makkelijker maakt om je server te schrijven.
-
 Een HTTP server bestaat uit twee delen, namelijk de `header` en de `body` (niet te verwarren met de header en body van een HTML bestand), maar hier ga ik later nog op in.
+
+#### Express
+
+Je kan zelf een server schrijven door middel van bijvoorbeeld Express. Express is een framework, een NPM package, die het makkelijker maakt om (bijvoorbeeld) je server te schrijven.
 
 #### Server opstarten met Express
 
@@ -241,6 +243,45 @@ app.use((err, req, res, next) => {
 
 ```
 
+### Middleware
+
+Middleware is een functie of programma, wat gaat runnen tussen het moment dat de server de request van de client binnen krijgt, en het moment dat de server een response terug stuurt van die request.
+
+<img src="https://user-images.githubusercontent.com/27287809/162433626-25cae495-9eab-4f21-9163-668e61c705da.png" width="600"/>
+
+>
+> Bron afbeelding
+>
+> TheNetNinja. (2020, 23 juni). Node.js Crash Course Tutorial #8 - Middleware. YouTube. Geraadpleegd op 8 april 2022, van https://www.youtube.com/watch?v=_GJKAs7A0_4&feature=youtu.be
+>
+
+Je kan meerdere stukken middleware hebben in de tijd tussen de request en de response. Vaak wordt de `app.use(func)` gebruikt om middleware mee te runnen, maar in principe is de `app.get('/', func)` ook een stuk middleware, aangezien dit ook een functie is die zich afspeelt tussen de request en de response.
+Het verschil tussen de `app.get` en `app.use` zit hem in dat bij `app.get` er alleen een functie uitgevoerd wordt voor een `get` request voor een bepaalde route, en de `app.use` wordt voor elke soort request gebruikt voor alle routes, inclusief `post` requests.
+
+Middleware wordt in onze code ook (zoals we al gewend zijn) van boven naar beneden gelezen en wordt dus ook van boven naar beneden uitgevoerd. Volgorde maakt dus uit in dit geval! Middleware blijft doorgaan met lezen tot het proces verlaten wordt, of wanneer er een response wordt mee gegeven.
+
+Bijvoorbeeld je hebt de volgende middleware staan wanneer je een `request` doet naar de route '/' :
+
+```
+\\ Request naar de route '/'
+
+app.use(func)
+app.get('/', func)
+app.use(func)
+```
+
+Bij dit stuk code, wordt alleen de eerste twee stukken middleware uitgevoerd. Dit omdat wanneer hij van boven naar onder leest, de eerste `app.use` tegenkomt, die uitvoert, naar de volgende gaat, wat een `app.get` is. Deze `app.get` matched de route van de request, en hierin wordt een response mee gegeven. Hierbij eindigt dan de middleware bij dat stuk. De laatste middleware van `app.use` wordt daarom niet uitgevoerd.
+
+Om naar de volgende stuk middleware te komen moet je iets extra's toevoegen in de parameters van je middleware, genaamd `next`, wat een functie is binnenin Express. Met `next` geef je aan dat na dit stuk middleware, de volgende middleware gebruikt moet worden. Je geeft dus een extra parameter mee aan je middleware (na `req` en `res`), en vervolgens aan het einde van je stuk middleware code, roep je die aan door `next()` te schrijven.
+
+Als je niet gebruik maakt van de `next` functie in je middleware, blijft je web browser hangen, aangezien hij niet weet waar hij vervolgens heen moet gaan of wat hij moet doen. 
+
+De enige plek waar je geen `next` hoeft te gebruiken is bij middleware waar je een response terug stuurt
+
+<!-- zoals bij `app.get` of bij een 404 pagina (aangezien dit altijd onderaan je code staat en hij dus niet verder hoeft te kijken). -->
+
+Het gave van middleware is dat je ook gebruik kan maken van je `req` of `res` parameters, door die in je middleware code te accessen
+
 ### Static Files
 
 Statische bestanden zijn bestanden die niet veranderen (zoals een HTML bestand). Deze bestanden stuur je gelijk naar de client en hoeft er niets meer te gebeuren.
@@ -251,7 +292,7 @@ Vervolgens kan je in je `server.js` aangeven door middel van Express, dat je een
 
 `app.use('/static', express.static('static'));`
 
-Met dit regeltje zeg je dus dat Express alle bestanden die in het mapje 'static' staan, statische bestanden zijn en deze vanaf dat mapje moet serveren. Afbeeldingen zijn ook voorbeelden van statische bestanden, en omdat je die bestanden in een static map zet, blijft de server die serveren. Je hoeft daar verder niets meer mee te doen en om die reden kan je die bestanden ook in de HTML gebruiken. 
+Met dit regeltje middleware zeg je dus dat Express alle bestanden die in het mapje 'static' staan, statische bestanden zijn en deze vanaf dat mapje moet serveren. Afbeeldingen zijn ook voorbeelden van statische bestanden, en omdat je die bestanden in een static map zet, blijft de server die serveren. Je hoeft daar verder niets meer mee te doen en om die reden kan je die bestanden ook in de HTML gebruiken. 
 
 ### Templating & Templating Engines
 
@@ -305,11 +346,7 @@ De content-types (bestandstypes), worden ook wel "MIME Types" genoemd. Een Mime 
 | Image | image/jpeg, image/png, ... |
 | Audio | audio/webm, audio.ogg, ... |
 | Video | video/webm, video.ogg, ... |
-| Application | application/pdf, application/octet-stream, ... |
-
-### Express
-
-### Middleware
+| Application | application/pdf, application/octet-stream, ... | 
 
 ### Routes & Route Parameters
 
