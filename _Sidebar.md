@@ -1,5 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/YaraPrins/blok-tech/wiki/concept)
+* [Conceptualisatie & Variatie](https://github.com/YaraPrins/blok-tech/wiki/Conceptualisatie-&-Variaties)
 * [Job Stories](https://github.com/YaraPrins/blok-tech/wiki/story)
 * [Requirements](https://github.com/YaraPrins/blok-tech/wiki/requirements)
 * [Interface](https://github.com/YaraPrins/blok-tech/wiki/interface)
