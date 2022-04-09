@@ -1,20 +1,31 @@
 # Concept
 
-Ik heb mijn Concept in eerste instantie gemaakt in Adobe XD, aangezien ik ook een stukje vormgeving erbij wilde hebben. Ook was ik nadat ik het al gemaakt had, op de hoogte dat het de bedoeling was dat alles in één repository moest staan, zonder sub-mapjes of iets dergelijks. Om deze reden heb ik besloten om alles wat ik gemaakt heb in Adobe XD (Req list, job stories, concept, features, brainstorm) als afbeelding in te voegen bij de wiki.
+![Custom Size – 4](https://user-images.githubusercontent.com/27287809/162569566-6fb90956-bcc7-44df-b37e-651a816fd577.png)
 
-Dus, hierbij de afbeelding voor mijn Concept (en Brainstorm).
+<img src="https://user-images.githubusercontent.com/27287809/162573528-72a10bc6-d8f2-4c1d-856a-48064ae83e6c.png" width="400" align="right"/> 
 
-## Afbeeldingen
-### Brainstorm
-![Afbeelding Brainstorm concept](https://github.com/YaraPrins/blok-tech/blob/4b3bc2c07714067fb43423c0f4bf11897b664599/Assets/img/Custom%20Size%20%E2%80%93%203.png)
+Tijdens de eerste werkgroep van dit project, heb ik een brainstorm sessie gehad met een mindmap, waarbij ik alles opschreef waar ik aan dacht bij "Matching App". Dit heb ik toen in het midden van mijn papier gezet, en vervolgens heb ik steeds woorden hier omheen geschreven die ik daarmee associeerde. Vervolgens heb ik om deze woorden ook allemaal worden gezet die ik weer daarbij associeerde, en zo kwam ik op een woordweb van veel verschillende dingen die uiteindelijk allemaal te maken hebben met een matching applicatie. 
 
-### Concept
-![Afbeelding geschreven concept](https://github.com/YaraPrins/blok-tech/blob/4b3bc2c07714067fb43423c0f4bf11897b664599/Assets/img/Custom%20Size%20%E2%80%93%204.png)
-![Afbeelding Wireflow Concept](https://github.com/YaraPrins/blok-tech/blob/4b3bc2c07714067fb43423c0f4bf11897b664599/Assets/img/Custom%20Size%20%E2%80%93%2014.png)
+De concepten die ik heb bedacht voor een matching applicatie zijn:
 
-### Variaties / iteraties
-![Afbeelding Variaties / Iteraties concept](https://github.com/YaraPrins/blok-tech/blob/4b3bc2c07714067fb43423c0f4bf11897b664599/Assets/img/Custom%20Size%20%E2%80%93%2015.png)
+* Match Dungeons & Dragons speler met DM (spelleider)
+* Match Dungeons & Dragons speler met speler / groep
 
-# Aangepast concept / feature
+* Match mensen met planten
+* Match mensen met mensen gebaseerd op muziek
+* Match mensen met mensen gebaseerd op films/series
+* Match mensen met mensen gebaseerd op games
 
-Ik heb uiteindelijk er niet voor gekozen om de feature uit te werken met het liken van muziek, maar ik heb dit veranderd naar het aangeven van de muziekvoorkeuren van de persoon (dit te doen bij het maken van een account).
+* Match mensen met muziek
+* Match mensen met films/series
+* Match mensen met games
+
+## Keuze concept en feature
+
+Uiteindelijk heb ik gekozen voor het matchen van mensen met nieuwe muziek. De feature die ik hiervoor uit wil werken is het liken of 'not interested' functie van die app. Het lijkt me namelijk super gaaf om dit uit te kunnen werken, ook voor eventuele latere projecten.
+
+## Aangepast concept en feature
+
+Uiteindelijk ben ik wel bij hetzelfde concept gebleven, maar heb ik er niet voor gekozen om de feature uit te werken met het liken van muziek. Dit heb ik veranderd naar het aangeven van de muziekvoorkeuren van de persoon (dit te doen bij het maken van een account). Ik merkte namelijk dat het uitwerken van deze like functie erg lastig was en ik vaak vast liep. Toen op aanraden van de docent ben ik dan overgestapt naar deze andere feature.
+
+
