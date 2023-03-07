@@ -36,6 +36,8 @@ Veel van mijn research van Project Tech zal verspreidt staan over mijn wiki. Op 
 
 ### Mijn Doelgroep
 
+Mijn doelgroep zullen mensen zijn die opzoek zijn naar nieuwe muziek. Deze doelgroep kan ontzettend varieren qua leeftijd, maar zal waarschijnlijk een leeftijdsdoelgroep hebben van 8 - 75 jaar (jonger en ouder is het niet zeker of ze met de technologie om kunnen gaan).
+
 ### Version Control
 
 Voor dit onderdeel zal ik doorverwijzen naar een andere wiki pagina over [version control](https://github.com/YaraPrins/blok-tech/wiki/git#version-control)
