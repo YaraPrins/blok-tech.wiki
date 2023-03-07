@@ -193,6 +193,8 @@ Met een buildtool zoals Sass, kan je niet alleen code nesten in CSS, maar zet hi
 
 ### Clean Code
 
+Voor dit onderdeel zal ik doorverwijzen naar een andere wiki pagina over [Clean Code](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#clean-code)
+
 ### Design Patterns
 
 ### Refactored code, before & after
