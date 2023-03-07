@@ -35,7 +35,6 @@ Een gedeelte van mijn research van Back-End Development zal verspreidt staan ove
   - [Body-Parser & Multer](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#body-parser--multer)
     -[Body-Parser](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#body-parser)
     -[Multer](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#multer)
-
   - [Database (MongoDB)](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#database-mongodb)
     - [Connecting to MongoDB](https://github.com/YaraPrins/blok-tech/wiki/research-back-end/#connecting-to-mongodb)
 
