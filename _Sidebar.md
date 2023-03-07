@@ -26,7 +26,7 @@
 ## Client-side
 * [Progressive Enhancement](https://github.com/YaraPrins/blok-tech/wiki/progressive-enhancement)
 * [API's Research](https://github.com/YaraPrins/blok-tech/wiki/api-research)
-* [Client-Side Component](https://github.com/YaraPrins/blok-tech/wiki/client-side-component)
+* [Client-Side Component](https://github.com/YaraPrins/blok-tech/wiki/component)
 
 ## Meta 
 * [Feedback](https://github.com/YaraPrins/blok-tech/wiki/feedback)
