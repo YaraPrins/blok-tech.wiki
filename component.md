@@ -1,1 +1,1 @@
-# Component
+# Client Side Component
