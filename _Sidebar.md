@@ -24,6 +24,8 @@
 * [Database structure](https://github.com/YaraPrins/blok-tech/wiki/database)
 
 ## Client-side
+* [JavaScript concepts](https://github.com/YaraPrins/blok-tech/wiki/javascript)
+* [Component](https://github.com/YaraPrins/blok-tech/wiki/component)
 * [Progressive Enhancement](https://github.com/YaraPrins/blok-tech/wiki/progressive-enhancement)
 * [API's Research](https://github.com/YaraPrins/blok-tech/wiki/api-research)
 * [Client-Side Component](https://github.com/YaraPrins/blok-tech/wiki/client-side-component)
