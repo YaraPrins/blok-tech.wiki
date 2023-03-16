@@ -30,5 +30,9 @@ navigator.geolocation.getCurrentPosition(position => {
   locationLat.value = lat;
   locationLong.value = long;
 });
-``
+```
+
+en hoe dit er uiteindelijk uit kwam te zien op mijn applicatie
+
+![image](https://user-images.githubusercontent.com/27287809/225684879-ce11f199-c65e-494b-b08b-9757e247551f.png)
 
