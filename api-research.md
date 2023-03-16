@@ -15,4 +15,20 @@ Uiteindelijk hadden ze de problemen met de server opgelost en kon ik aan de slag
 Na de hulp en mening van mijn begeleider te hebben ingeschakelt, ben ik overgestapt van API. Ik ga nu niet meer de gegevens ophalen van de artiesten en de nummers om te laten zien in mijn matcher, maar ik laat nu een geolocation api zien bij het sign up gedeelte van mijn applicatie. Dit werd uiteindelijk ook mijn derde laag van de progressive enhancement.
 
 Dit ging ontzettend snel en ik begreep hier meteen alles van. Ik maakte gebruik van een [youtube tutorial](https://youtu.be/3ls013DBcww) die haarfijn uitlegde hoe je deze API kon gebruiken. Na een klein beetje zelf tweaken was me dit allemaal erg snel gelukt om te maken.
+`
+De code die ik gebruikt heb in mijn JavaScript
+
+```
+const locationFieldset = document.querySelector('.location');
+const locationLong = document.querySelector('.location div #long');
+const locationLat = document.querySelector('.location div #lat');
+
+navigator.geolocation.getCurrentPosition(position => {
+  const lat = position.coords.latitude;
+  const long = position.coords.longitude;
+
+  locationLat.value = lat;
+  locationLong.value = long;
+});
+``
 
