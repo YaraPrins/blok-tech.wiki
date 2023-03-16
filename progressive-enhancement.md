@@ -39,7 +39,7 @@ De derde laag is de JavaScript. Dit zorgt ervoor dat user-agents die er gebruik 
 
 ## Implementatie PE bij Musicr
 
-De progressive enhancement die ik heb geimplementeerd bij mijn applicatie Musicr is voor het gedeelte van een account aanmaken (de 'sign up pagina'). Bij de eerste laag, de html laag, gebruik ik niet alleen de standaard `<form>` tags met de bijhordende `<fieldsets>`, `<labels>' en `<inputs>` maar gebruik ik daarbij een aantal attributen, zoals `type`, `value`, `minlength`, `maxlength` en `require`. Hierbij kan je dus zonder de tweede en derde laag nog steeds gebruik maken van de inschrijf velden.
+De progressive enhancement die ik heb geimplementeerd bij mijn applicatie Musicr is voor het gedeelte van een account aanmaken (de 'sign up pagina'). Bij de eerste laag, de html laag, gebruik ik niet alleen de standaard `<form>` tags met de bijhordende `<fieldsets>`, `<labels>` en `<inputs>` maar gebruik ik daarbij een aantal attributen, zoals `type`, `value`, `minlength`, `maxlength` en `require`. Hierbij kan je dus zonder de tweede en derde laag nog steeds gebruik maken van de inschrijf velden.
 
 De tweede laag van mijn PE is de CSS laag, waarbij ik gebruik maak van de pseudo-classes zoals `:valid` en `:active`. Hierbij zou je meteen feedback terug krijgen van de browser waar je bent, en of de gegevens die je hebt ingevuld valide zijn voor het formulier.
 
