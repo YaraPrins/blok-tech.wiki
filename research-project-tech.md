@@ -28,8 +28,6 @@ Veel van mijn research van Project Tech zal verspreidt staan over mijn wiki. Op 
 
 - [Week 4](https://github.com/YaraPrins/blok-tech/wiki/research-project-tech#week-4)  
   - [Clean Code](https://github.com/YaraPrins/blok-tech/wiki/research-project-tech#clean-code)
-  - [Design Patterns](https://github.com/YaraPrins/blok-tech/wiki/research-project-tech#design-patterns) 
-  - [Refacctored code, before & after](https://github.com/YaraPrins/blok-tech/wiki/research-project-tech#refactored-code-before--after)
   - [Deployment](https://github.com/YaraPrins/blok-tech/wiki/research-project-tech#deployment)
 
 ## Week 1
@@ -194,10 +192,6 @@ Met een buildtool zoals Sass, kan je niet alleen code nesten in CSS, maar zet hi
 ### Clean Code
 
 Voor dit onderdeel zal ik doorverwijzen naar een andere wiki pagina over [Clean Code](https://github.com/YaraPrins/blok-tech/wiki/research-front-end#clean-code)
-
-### Design Patterns
-
-### Refactored code, before & after
 
 ### Deployment
 Voor dit onderdeel zal ik doorverwijzen naar een andere wiki pagina over [deployment](https://github.com/YaraPrins/blok-tech/wiki/deployment)
